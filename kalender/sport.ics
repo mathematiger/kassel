@@ -1,0 +1,375 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kassel-was-los//DE
+X-WR-CALNAME:Kassel: Sport
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:83c67d445a2183255d625ebb07af58d21b7ae40b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T190000Z
+SUMMARY:MT Melsungen – Rhein-Neckar Löwen (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:6668cc10c35e0ff32eb1d5d6b5cf77779c83cd84@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T160000Z
+SUMMARY:Kassel Huskies – Lausitzer Füchse (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b686032503682057a3b5959fd53d788fb7d78024@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T183000Z
+SUMMARY:Kassel Huskies – Starb. Rosenheim (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4a8109d4e57999d27d0eb5d0be334c82379de14a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T160000Z
+SUMMARY:Kassel Huskies – Bietigheim (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fa1d6dc94cd875ac7cfa87e298f11fd0da628581@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T183000Z
+SUMMARY:Kassel Huskies – EV Landshut (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:27633abec5ba40e7920f4a96e028b75350c1f5f2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T160000Z
+SUMMARY:Kassel Huskies – Blue Devils Weiden (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5b29ed244e5413392f3b50faa7d345c1be87d2c1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T183000Z
+SUMMARY:Kassel Huskies – Dresdner Eislöwen (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:305936ac89a8ff185cda6433fae171226b5aa67d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T160000Z
+SUMMARY:Kassel Huskies – EHC Freiburg (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:975301b22a56b64ee2513c0cd4ab78493f9fbab7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T160000Z
+SUMMARY:Kassel Huskies – EC Bad Nauheim (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f4dce8e9ab3784f0b7a5f8f0cc00c0a44dda4b51@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T183000Z
+SUMMARY:Kassel Huskies – Memmingen Indians (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:103c60f84c6120d1504bfca60bd840461268959a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270218T174500Z
+SUMMARY:MT Melsungen – Füchse Berlin (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:091b2b574b84da2be650d3f6da5f788a347f688d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T140000Z
+SUMMARY:MT Melsungen – HBW Balingen-Weilstetten (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0abccdccf2ab809c5f8a0edbc8a35aad04c818@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T160000Z
+SUMMARY:Kassel Huskies – Eisb. Regensburg (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ec43f4c030fd7309193cc929726cb1fd3b9013@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270223T183000Z
+SUMMARY:Kassel Huskies – Bietigheim (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:537fb2800314d0880282ac8b276cc51fdcae827e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T183000Z
+SUMMARY:Kassel Huskies – Ravensburg TS (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b2ac241b8cf4bcb64dec4a19fc14a2e30e8e4b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T130000Z
+SUMMARY:KSV Hessen Kassel - TSV Steinbach Haiger
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-tsv-steinbach-haiger-auestadion-274204/
+END:VEVENT
+BEGIN:VEVENT
+UID:2122e3d69e771d8d409955d4c5e294f82923d567@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T194500Z
+SUMMARY:MT Melsungen – Veszprem KC (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:ec9b800197f4cd6395af66e716eabeec9904e174@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270306T190000Z
+SUMMARY:MT Melsungen – Füchse Berlin (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:43560be1727ae3663d43cd14ea51615d088c4f3a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T160000Z
+SUMMARY:Kassel Huskies – Düsseldorfer EG (Eishockey\, DEL2)
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.hessenschau.de/sport/ergebnisse-tabellen/eishockey-108~te
+ am_id-62.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee445d6ce376b480f7a83d16f50e21786ce9f59@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T130000Z
+SUMMARY:KSV Hessen Kassel - FSV Frankfurt
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-fsv-frankfurt-auestadion-274205/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4a090b299c5a77ed17dae902630de61561d5df@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270325T180000Z
+SUMMARY:MT Melsungen – ThSV Eisenach (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:9232420ebc87c7e5b0f907b4de79d39bdeabb1f4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270327T130000Z
+SUMMARY:KSV Hessen Kassel - FC 08 Homburg
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-fc-08-homburg-auestadion-274206/
+END:VEVENT
+BEGIN:VEVENT
+UID:78c55d27849c1a4f2c36d4772b8e9f133c510d54@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270403
+SUMMARY:Herkules-Marathon
+LOCATION:Ort siehe Link\, Kassel
+URL:https://my.raceresult.com/429798/
+END:VEVENT
+BEGIN:VEVENT
+UID:36ed55e277a6babe88d4f21ec1dc8b6fb28b496d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T120000Z
+SUMMARY:10. Volkslauf des WVC Kassel
+LOCATION:WVC Kassel\, Auedamm 23\, Kassel
+URL:https://nordhessencup.de/terminkalender?calendar=nhc2&mode=details&id
+ =1358
+END:VEVENT
+BEGIN:VEVENT
+UID:92fd9eeed64145e12e5cb9d5026a3c85378269e7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270417T120000Z
+SUMMARY:KSV Hessen Kassel - 1. FC Kaiserslautern II
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-1-fc-kaiserslautern-ii-auestadion-274207/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc16ab2aa972c99c75cb64e2d4c1566f7a11a1c4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T170000Z
+SUMMARY:MT Melsungen – HSG Wetzlar (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:d2abfba79d0790ee04d57c26caa1b27ce8ccffb7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270430T151500Z
+SUMMARY:6. LSG-Waldauer-Wiesen-Lauf
+LOCATION:Sportplatz Waldauer Wiesen\, Kassel
+URL:https://nordhessencup.de/terminkalender?calendar=nhc2
+END:VEVENT
+BEGIN:VEVENT
+UID:ba569bcaa1e17aed210f3abd85d503c76e84d6c8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270501T120000Z
+SUMMARY:KSV Hessen Kassel - FC-Astoria Walldorf
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-fc-astoria-walldorf-auestadion-274208/
+END:VEVENT
+BEGIN:VEVENT
+UID:d92c563eeadc22bbd62a7caec4bdc991801b5a0b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270504T160000Z
+SUMMARY:3. Charity-Lauf des PSV Grün-Weiß Kassel
+LOCATION:Ort siehe Link\, Kassel
+URL:https://www.runme.de/deutschland/charity-lauf-des-psv-gruen-weiss-kas
+ sel-e-v-/
+END:VEVENT
+BEGIN:VEVENT
+UID:6aa9a23e09b90089c61376b487b6f5188e6995a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270508T120000Z
+SUMMARY:KSV Hessen Kassel - VfR Aalen
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-vfr-aalen-auestadion-274209/
+END:VEVENT
+BEGIN:VEVENT
+UID:b144c8d1b997c9627d05225d9ec185d04d1911bb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270513T170000Z
+SUMMARY:MT Melsungen – VfL Gummersbach (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:1fe975376ad5eebdaa016f180441f573fb711f7d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270515T120000Z
+SUMMARY:KSV Hessen Kassel - Stuttgarter Kickers
+LOCATION:Auestadion\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ksv-hessen-ka
+ ssel-stuttgarter-kickers-auestadion-274210/
+END:VEVENT
+BEGIN:VEVENT
+UID:484ea97f089b84378f0b7dffe0df6d8e29cf1aeb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270516T130000Z
+SUMMARY:MT Melsungen - SG Flensburg-Handewitt
+LOCATION:Rothenbach-Halle Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mt-melsungen-
+ sg-flensburg-handewitt-rothenbach-halle-kassel-274242/
+END:VEVENT
+BEGIN:VEVENT
+UID:c90727a199465d093ce0283f9a9f95e12a6a985b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270529T170000Z
+SUMMARY:MT Melsungen – HC Erlangen (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:edf74db6e2210721c833db942ca39e10086cbbcb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270530T070000Z
+SUMMARY:45. Wehlheider Volkslauf
+LOCATION:Buchenau-Kampfbahn\, Kassel
+URL:https://nordhessencup.de/terminkalender?calendar=nhc2
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c1a0c2e69b8370cb76d9e832d93c4a9bb814c6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270605
+SUMMARY:MT Melsungen – SG Flensburg-Handewitt (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:81371539864710128023a5976a7fcfb74372179d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270606T130000Z
+SUMMARY:MT Melsungen – THW Kiel (Handball)
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.mt-melsungen.de/spiele/spielplan
+END:VEVENT
+BEGIN:VEVENT
+UID:411d8aa2c9860661e76b05786db5bbbca967beaf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270829T050000Z
+SUMMARY:Kasseler Radtourenfahrt (RTF)
+LOCATION:Uni-Bootshaus\, Am Auedamm 27a\, Kassel
+URL:https://radsport-events.de/Termine-Hobby-und-Jedermannrennen/kalender
+ .php?kal_Aktion=detail&kal_Nummer=3143
+END:VEVENT
+BEGIN:VEVENT
+UID:27ef9ee5cccacfe43f532a8a8e57c8455daa3e7b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270905T083000Z
+SUMMARY:Kasseler Frauenlauf
+LOCATION:Ort siehe Link\, Kassel
+URL:https://www.runme.de/deutschland/kasseler-frauenlauf/
+END:VEVENT
+BEGIN:VEVENT
+UID:516f71189619867b36ca34f5f82eef08b641a51f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270911T083000Z
+SUMMARY:38. Herkules-Berglauf
+LOCATION:Ort siehe Link\, Kassel
+URL:https://www.runme.de/deutschland/kasseler-herkules-berglauf/
+END:VEVENT
+BEGIN:VEVENT
+UID:621c924cf4f9c483c39d3acfd2aee6ada4fe6014@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270924T130000Z
+SUMMARY:Kassel Marathon: Bambini-Lauf
+LOCATION:Ort siehe Link\, Kassel
+URL:https://kassel-marathon.de/programmuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:148c1b49d8d8fc43e9f683f883f258290bfafe87@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270925T103000Z
+SUMMARY:Kassel Marathon: Mini-Marathon\, Walking und Firmenlauf
+LOCATION:Ort siehe Link\, Kassel
+URL:https://kassel-marathon.de/programmuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:c6542193c6823c6ecb65714fbe09dad8197f1920@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270926T073000Z
+SUMMARY:Kassel Marathon: Marathon\, Halbmarathon und Staffel
+LOCATION:Ort siehe Link\, Kassel
+URL:https://kassel-marathon.de/programmuebersicht/
+END:VEVENT
+END:VCALENDAR

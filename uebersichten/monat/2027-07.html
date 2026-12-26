@@ -1,0 +1,90 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juli 2027</title><style>:root{color-scheme:light dark;--g:light-dark(#fafbf9,#14181a);--t:light-dark(#1b2326,#e6eae8);
+--m:light-dark(#57646a,#a3b0b3);--l:light-dark(#17617f,#86cbe6);--r:light-dark(#d5dcd8,#333d40);
+--f:light-dark(#eef2ee,#1d2426)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--g);color:var(--t);font:17px/1.5 system-ui,sans-serif}
+main{max-width:50rem;margin:auto;padding:1rem 1.1rem 4rem;overflow-wrap:anywhere}
+nav{border-bottom:1px solid var(--r)}
+nav div{display:flex;flex-wrap:wrap;gap:0 1.3rem;max-width:50rem;margin:auto;padding:.2rem 1.1rem}
+nav a{padding:.55rem 0;text-decoration:none;white-space:nowrap}
+nav div:first-child a{font-weight:650}
+nav div+div{font-size:.95rem;gap:0 1.1rem;padding-bottom:.4rem}
+nav [aria-current]{color:var(--t);box-shadow:inset 0 -3px var(--l)}
+nav div+div [aria-current]{font-weight:650;box-shadow:inset 0 -2px var(--t)}
+a{color:var(--l)}h1{font-size:1.9rem;line-height:1.2;margin:.8rem 0 .3rem}
+h1+p{color:var(--m);margin:0 0 1rem}h2{font-size:1.35rem;margin:2.4rem 0 .6rem}
+ul{list-style:none;margin:0;padding:0}
+.termine h3{margin:1.4rem 0 0;padding:.5rem 0 .3rem;font-size:1.05rem;border-top:3px solid var(--l)}
+.js main:not(.fertig) .termine{visibility:hidden}
+.termine>section{content-visibility:auto;contain-intrinsic-size:auto 300px}
+.termine h4{margin:1rem 0 .3rem;font-size:.95rem;color:var(--m)}
+.termine li{display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:0 .7rem;
+padding:.55rem 0;border-top:1px solid var(--r);align-items:baseline}
+[hidden]{display:none!important}
+time{font-weight:600;font-variant-numeric:tabular-nums}
+.termine span{display:block;color:var(--m);font-size:.9rem}
+.termine i{font-style:normal;font-size:.78rem;padding:.1rem .5rem;border-radius:.4rem;
+background:var(--f)}
+.konzert{background:light-dark(#e6e0fb,#3a3163)!important}
+.kirche{background:light-dark(#dfe9f7,#24405c)!important}
+.markt{background:light-dark(#fbe3d6,#5a2f1a)!important}
+.sport{background:light-dark(#d5eef0,#17474d)!important}
+.kurs{background:light-dark(#fbeccb,#503c12)!important}
+.lesung{background:light-dark(#e2f0d6,#2d4620)!important}
+.buehne{background:light-dark(#f8dde8,#542740)!important}
+.club{background:light-dark(#fbdfec,#5a2440)!important}
+.kino{background:light-dark(#fbeccb,#533d10)!important}
+.demo{background:light-dark(#f3e2c9,#4d3a1c)!important}
+.genuss{background:light-dark(#f6dbe0,#55202c)!important}
+.treff{background:light-dark(#d8f0ea,#164a41)!important}
+.karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:.7rem}
+.karten li{background:var(--f);border-radius:.6rem;padding:.8rem 1rem}
+.karten i{font-style:normal;font-size:.78rem;font-weight:600;margin-left:.3rem;padding:.1rem .5rem;
+border:1px solid var(--m);border-radius:.4rem;white-space:nowrap}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem .7rem;margin:.35rem 0 0;
+font-size:.92rem}dt{color:var(--m)}dd{margin:0}
+.fristen time{white-space:nowrap}
+.fristen li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.7rem;padding:.55rem 0;
+border-top:1px solid var(--r)}
+.wahl{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0}
+.wahl button,.wahl input{font:inherit;font-size:.92rem;min-height:2.75rem;padding:.3rem .8rem;
+border:1px solid var(--r);border-radius:.5rem;background:transparent;color:var(--t)}
+.wahl small{opacity:.7;margin-left:.3rem}.wahl button{cursor:pointer}.wahl .leer{color:var(--m)}
+.wahl button[aria-pressed=true]{background:var(--t);color:var(--g);border-color:var(--t)}
+details{border-top:1px solid var(--r);margin-top:.5rem}
+summary{cursor:pointer;padding:.65rem 0;font-weight:600;color:var(--l)}
+details[open]>summary{color:var(--t)}
+main>details>summary,main>section>details>summary{font-size:1.1rem}
+details h4{margin:.5rem 0 0;font-size:.95rem}
+details dl{margin:0 0 .8rem}dl div{display:contents}
+.spruenge{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+:focus-visible{outline:3px solid var(--l);outline-offset:2px}
+.text ul{list-style:disc;padding-left:1.2rem}.text li{margin:.35rem 0}.text em{opacity:.75}
+.text h4{margin:1.8rem 0 .4rem;font-size:1.1rem}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.45rem .7rem .45rem 0;
+border-bottom:1px solid var(--r);overflow-wrap:normal}td:first-child{white-space:nowrap}
+#zahl,.leer{color:var(--m)}
+footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid var(--r);color:var(--m);
+font-size:.9rem}
+@media(max-width:40rem){h1{font-size:1.55rem}
+.wahl{flex-wrap:nowrap;overflow-x:auto;margin-right:-1.1rem;padding-right:1.1rem}
+.wahl>*{flex:none}.wahl[aria-label^=Orte]{flex-wrap:wrap;margin-right:0;padding:0}
+.termine li{grid-template-columns:3.4rem minmax(0,1fr)}
+.termine i{grid-column:2;justify-self:start;margin-top:.25rem}
+table{font-size:.85rem}th,td{padding-right:.45rem;hyphens:auto}}
+:root{--l:light-dark(#0b5d57,#7fd0c6);}</style></head><body><nav aria-label="Menü"><div><a href="../../index.html">Termine</a><a href="../../prog.html">Themen</a><a href="../../lokale.html">Orte</a><a href="../../abo.html">Mehr</a></div></nav><main><h1>Juli 2027</h1><div class="text"><h2 id="musik">Musik</h2>
+<div class="t"><table><tr><th>Tag</th><th>Zeit</th><th>Was</th><th>Wo</th></tr><tr><td>Do 01.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-272636/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Do 01.07.</td><td>19:30</td><td><a target="_blank" rel="noopener" href="https://www.kassel.de/veranstaltungskalender.php">Liedfett</a> · Singer-Songwriter, Pop, Punk</td><td>Kulturzelt Kassel</td></tr><tr><td>Do 01.07.</td><td>20:00</td><td><a target="_blank" rel="noopener" href="https://www.kassel.de/veranstaltungskalender.php">The Movement + The Mono Maniacs</a></td><td>Goldgrube</td></tr><tr><td>Sa 03.07.</td><td>20:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/open-air-gimme-gimme-party-die-mitsing-show-mit-den-groessten-hits-von-abba-herkules-panorama-kassel-288216/">Open Air - Gimme Gimme Party - Die Mitsing Show mit den grössten Hits von Abba</a> · Pop, Disco</td><td>Herkules Panorama</td></tr><tr><td>Di 06.07.</td><td>19:30</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/queen-of-sax-summer-2027-tour-candy-dulfer-kulturzelt-kassel-kassel-291589/">Candy Dulfer – Candy Dulfer – Queen of Sax Summer 2027 Tour</a> · Funk, Soul, Jazz</td><td>Kulturzelt Kassel</td></tr><tr><td>Mi 07.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-293191/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Do 08.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-272637/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Di 13.07.</td><td>19:30</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/amistat-plus-support-ryan-harris-amistat-ryan-harris-kulturzelt-kassel-kassel-291590/">Amistat, Ryan Harris – Amistat plus Support Ryan Harris</a> · Folk, Pop, Singer-Songwriter</td><td>Kulturzelt Kassel</td></tr><tr><td>Mi 14.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-293192/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Do 15.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-272638/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Do 15.07.</td><td>19:30</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/les-yeux-dla-tte-kulturzelt-kassel-kassel-291591/">Les Yeux d’la Tête – Les Yeux d’la Tête</a> · Chanson, Rock, Klezmer</td><td>Kulturzelt Kassel</td></tr><tr><td>Fr 16.07.</td><td>18:00, 20:00</td><td><a target="_blank" rel="noopener" href="https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/">MEGA 80er</a> · 80er, Party</td><td>Messe Kassel</td></tr><tr><td>Fr 16.07.</td><td>20:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/live-in-kassel-breakdown-of-sanity-kulturzentrum-faerberei-279403/">Breakdown of Sanity – Live in Kassel</a> · Metalcore</td><td>Kulturzentrum Färberei</td></tr><tr><td>Sa 17.07.</td><td>18:45</td><td><a target="_blank" rel="noopener" href="https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/">Unheilig – Meilenweit Tour - Das Liebe Glaube Monster Finale</a> · Rock, Pop</td><td>Messe Kassel</td></tr><tr><td>Mi 21.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-293193/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Mi 21.07.</td><td>20:00</td><td><a target="_blank" rel="noopener" href="https://goldgrubekassel.de/veranstaltung/the-avengers-special-guest-goldgrube-kassel/">The Avengers + Special Guest</a></td><td>Goldgrube</td></tr><tr><td>Do 22.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-272639/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>So 25.07.</td><td>20:00</td><td><a target="_blank" rel="noopener" href="https://goldgrubekassel.de/veranstaltung/moscow-death-brigade-special-guest-goldgrube-kassel-2/">Moscow Death Brigade + Special Guest</a></td><td>Goldgrube</td></tr><tr><td>Mi 28.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-293194/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr><tr><td>Do 29.07.</td><td>16:00</td><td><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/after-work-party-joes-garage-kassel-kassel-272640/">After Work Party</a> · Charts, Party</td><td>Joe&#x27;s Garage Kassel</td></tr></table></div>
+<h2 id="veranstaltungen">Veranstaltungen</h2>
+<p><b>Sa 03.07.</b></p>
+<ul><li><b>18:30</b> <a target="_blank" rel="noopener" href="https://www.schluckspecht.de/veranstaltungen/samstag-03-07-2027-grillweinprobe">Grillweinprobe</a> · Weinzentrum Oberzwehren · <em>Genuss</em></li></ul>
+<p><b>Mo 05.07.</b></p>
+<ul><li><a target="_blank" rel="noopener" href="https://www.schluckspecht.de/veranstaltungen/kooperationen/montag-05-07-2027-yoga-meets-wein">Yoga meets Wein</a> · Markthalle Kassel · <em>Genuss</em></li></ul>
+<p><b>Sa 17.07.</b></p>
+<ul><li><b>16:30</b> <a target="_blank" rel="noopener" href="https://www.kasselstadtrundfahrtreisebuero.de/sonderfahrten/weintour-der-stadtrundfahrt/">Weintour im Cabriobus: Wein und Kunst zur documenta</a> · Parkplatz Ottoneum · <em>Genuss</em></li></ul>
+<p><b>Mo 19.07.</b></p>
+<ul><li><a target="_blank" rel="noopener" href="https://www.schluckspecht.de/veranstaltungen/kooperationen/montag-19-07-2027-yoga-meets-wein">Yoga meets Wein</a> · Markthalle Kassel · <em>Genuss</em></li></ul>
+<p><b>Fr 30.07.</b></p>
+<ul><li><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-heimat-und-wasserfest-1-tag-auedamm-288675/">Zissel 2027 – Heimat- und Wasserfest (1. Tag)</a> · Auedamm · <em>Fest</em></li></ul>
+<p><b>Sa 31.07.</b></p>
+<ul><li><a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-heimat-und-wasserfest-2-tag-auedamm-288676/">Zissel 2027 – Heimat- und Wasserfest (2. Tag)</a> · Auedamm · <em>Fest</em></li></ul></div></main></body></html>

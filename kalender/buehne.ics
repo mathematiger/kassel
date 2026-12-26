@@ -1,0 +1,4238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kassel-was-los//DE
+X-WR-CALNAME:Kassel: Theater, Shows und Comedy
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:50ced7c30a056ecd2754f32c1ce020ee71c0b4b4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=902c6f82caa2a6cb0f3d926d7127b6
+ 5d
+END:VEVENT
+BEGIN:VEVENT
+UID:1aabdebd40cb277bb71cd2e97ad5398d61ac0703@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=902c6f82caa2a6cb0f3d926d7127b6
+ 5d
+END:VEVENT
+BEGIN:VEVENT
+UID:f5edf8f51b4198f15f4cccdf670527b2038776ab@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T143000Z
+SUMMARY:Simsas Weihnachten
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=514604fff433267f759da8bc23a073
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:31fba60e935f6fe68c2e5415ee27b45e44723f7f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T180000Z
+SUMMARY:Elias
+LOCATION:Staatstheater Kassel – Interim\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=4b48ffad2a6a20834524e4c36281f1
+ 38
+END:VEVENT
+BEGIN:VEVENT
+UID:d00fac3540acedf0b2027e9722faa69993a26fe0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T133000Z
+SUMMARY:Musikalische Geschichten zu Weihnachten für die ganze Familie
+LOCATION:tif\, Kassel
+URL:https://wasgehtapp.de/index.php?ort=Kassel&radius=20&region=05&select
+ _ort=1&x=9.54018&y=51.3091
+END:VEVENT
+BEGIN:VEVENT
+UID:54056de5666ea368aba1aed5a52d9faffedc77c9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T140000Z
+SUMMARY:Musikalische Geschichten zu Weihnachten für die ganze Familie
+LOCATION:tif\, Kassel
+URL:https://wasgehtapp.de/index.php?ort=Kassel&radius=20&region=05&select
+ _ort=1&x=9.54018&y=51.3091
+END:VEVENT
+BEGIN:VEVENT
+UID:af456607e9a20c445fab35873f5499f60e8abc17@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T153000Z
+SUMMARY:Musikalische Geschichten zu Weihnachten für die ganze Familie
+LOCATION:tif\, Kassel
+URL:https://wasgehtapp.de/index.php?ort=Kassel&radius=20&region=05&select
+ _ort=1&x=9.54018&y=51.3091
+END:VEVENT
+BEGIN:VEVENT
+UID:97b7206bf4f6b5d729fa3a84f8323ea98ce8f0f9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a08e2944f1b9af24fdc81549cf2e82
+ 58
+END:VEVENT
+BEGIN:VEVENT
+UID:4bd0b6ea33789f421fd8fb33f98f79b8ed034bb1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a08e2944f1b9af24fdc81549cf2e82
+ 58
+END:VEVENT
+BEGIN:VEVENT
+UID:4afa6719d2ab08d936515b83403b9e091ec215d4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T150000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5857853def2b8847b44d379a2e3ba7
+ 00
+END:VEVENT
+BEGIN:VEVENT
+UID:3164c5b6ee114103eefc68cb5a748f0bb8214ee0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T170000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5857853def2b8847b44d379a2e3ba7
+ 00
+END:VEVENT
+BEGIN:VEVENT
+UID:aedadc11f9615c22c9a7772c842d230116657a76@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T180000Z
+SUMMARY:Mozart_Requiem: Selig sind die Toten
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=abd8385d2c33c1e406c7c538e879f8
+ bf
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3b87a40a53bff664b0781393cc170026af0c4d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261224T130000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=be3c5747947d71127692d4cc97fb3b
+ 16
+END:VEVENT
+BEGIN:VEVENT
+UID:694e76855900735c02186d30c6963fd16ed8fc2b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a4b9c6abcb4a156d75f60b62e12dd3
+ 1b
+END:VEVENT
+BEGIN:VEVENT
+UID:00264113ea341223e7f59c8a43cae2d191fb5396@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a4b9c6abcb4a156d75f60b62e12dd3
+ 1b
+END:VEVENT
+BEGIN:VEVENT
+UID:6957a96f7ea62a6ff7c3e08aa7879dd4409bd09b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a4b9c6abcb4a156d75f60b62e12dd3
+ 1b
+END:VEVENT
+BEGIN:VEVENT
+UID:14694a2526ea63a9ca40fc07dcba5c1b67b53284@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T150000Z
+SUMMARY:Mozart_Requiem: Selig sind die Toten
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5dcd7b39912b2378cc8cf94b503c4a
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:b9a439dfcdad965c99c6a6274164b9f840b534cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T150000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=97dc78f4960ae534f90aa186f4b2bc
+ 35
+END:VEVENT
+BEGIN:VEVENT
+UID:a7a9edccd036141a9461e143562abff5a67fdaa1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T170000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=97dc78f4960ae534f90aa186f4b2bc
+ 35
+END:VEVENT
+BEGIN:VEVENT
+UID:85f9c6fe020df842130201d2805c66266646e568@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9cac6e25fd18e8f0f5f51822cdcb24
+ 69
+END:VEVENT
+BEGIN:VEVENT
+UID:dc3955082290e19ebd70d82854d019c33d3f480e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9cac6e25fd18e8f0f5f51822cdcb24
+ 69
+END:VEVENT
+BEGIN:VEVENT
+UID:36fa182abeb9639cc0cad909a8187e7846108c2f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9cac6e25fd18e8f0f5f51822cdcb24
+ 69
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e757f631ecd1c4844a543386daa578f08d44fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T170000Z
+SUMMARY:Hänsel und Gretel
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=31954d5a66722c70685c2ec842c18f
+ 86
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c799298ae24a01787b92eead7fd8d40ceac21f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T180000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=51a86fbbbca40781d4454ccebc10dc
+ e3
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6f1235485d1deb1a467b6874c717dd96560928@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T183000Z
+SUMMARY:Revolution ist machbar\, Herr Nachbar! (UA)
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=05ab9e50282f6725f4b558fbbab866
+ ac
+END:VEVENT
+BEGIN:VEVENT
+UID:29ac4f9340cdaeb1fafd307157a6762c1feba42c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c83a52cea4fdd49398779100338653
+ 23
+END:VEVENT
+BEGIN:VEVENT
+UID:2dac215c7d904d269a9e359cbedc1dc44173b165@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c83a52cea4fdd49398779100338653
+ 23
+END:VEVENT
+BEGIN:VEVENT
+UID:2d62f752f95e7b05c5ff90f1751b737f636c7bdb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c83a52cea4fdd49398779100338653
+ 23
+END:VEVENT
+BEGIN:VEVENT
+UID:41806cb26ca4431d64b0f03b7bfd03ebf0101f91@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T130000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=86e7a4c1898fc4a5477a0eb2b3304b
+ cd
+END:VEVENT
+BEGIN:VEVENT
+UID:f4703ee1fee0f624a4710b69ff117cd525fa2af8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T153000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=86e7a4c1898fc4a5477a0eb2b3304b
+ cd
+END:VEVENT
+BEGIN:VEVENT
+UID:5fb59c1f7dd9077b84d29d7876d019c73b77677e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T160000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=9eab121716cc9976580257753ad624
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc2e91401f28c5d8fbe07d84a322e97db89ddab@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T170000Z
+SUMMARY:BOMMFORZIO präsentiert: Die Wunderübung
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2a1c684ed15bd6aeef88bb1839d8a0
+ f2
+END:VEVENT
+BEGIN:VEVENT
+UID:cb33973a4b985c97d61a9a83b2b403d8f7427e65@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T170000Z
+SUMMARY:Let’s talk about Trance – Transmuted Symphony – Andrea Peñ
+ a\, TANZ_KASSEL
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lets-talk-abo
+ ut-trance-transmuted-symphony-andrea-pea-tanzkassel-tif-theater-im-frider
+ icianum-kassel-290915/
+END:VEVENT
+BEGIN:VEVENT
+UID:f88d682646c528b54a7a25b57bcc5460f184696e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T180000Z
+SUMMARY:Der fliegende Holländer – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-fliegende
+ -hollaender-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-
+ 290904/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7b29cb3c684aaecb3f33d4837e992a1d29ecf96@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T183000Z
+SUMMARY:Bernd Gieseking – Ab dafür! Der satirische Jahresrückblick
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ab-dafuer-der
+ -satirische-jahresrueckblick-bernd-gieseking-suedfluegel-am-kulturbahnhof
+ -kassel-286291/
+END:VEVENT
+BEGIN:VEVENT
+UID:45b850df4c388379498011043ac7f759ea5dd7a4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bcbec61299190f9be31e70a4fd5a85
+ a3
+END:VEVENT
+BEGIN:VEVENT
+UID:437eb8a31190d9960cded8fa93ccc47d9b0e5423@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T163000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bcbec61299190f9be31e70a4fd5a85
+ a3
+END:VEVENT
+BEGIN:VEVENT
+UID:35847902dc82b3a1c6355b35568a0086f1233c22@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bcbec61299190f9be31e70a4fd5a85
+ a3
+END:VEVENT
+BEGIN:VEVENT
+UID:0a62142e57ca593305e5c7210c22a1677e4c2da8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T160000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=f0bddcf61daf6487d1d874d44533f4
+ eb
+END:VEVENT
+BEGIN:VEVENT
+UID:79f3e6214f1f71acbae90e475e3748f2e80dda40@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=558461923060ba0f30c962fce5e0cc
+ aa
+END:VEVENT
+BEGIN:VEVENT
+UID:be2acef52de31cbb756527055aa824141addbb3c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=558461923060ba0f30c962fce5e0cc
+ aa
+END:VEVENT
+BEGIN:VEVENT
+UID:3c9d202dfdb12d00b02978076921c733294d4b23@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T160000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=d65814b88cfb30fadefc69a7510610
+ 90
+END:VEVENT
+BEGIN:VEVENT
+UID:82f59095012a0fe126b1b2a7bc1654442d47907a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T191500Z
+SUMMARY:Staatszirkus – Kommunistische Revuen von Nicolaus A. Huber
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/staatszirkus-
+ kommunistische-revuen-von-nicolaus-a-huber-tif-theater-im-fridericianum-k
+ assel-290916/
+END:VEVENT
+BEGIN:VEVENT
+UID:94d612db2e6f1846c66fbbe54dcb222fd553565f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T193000Z
+SUMMARY:Raccoon Comedy das Open Mic
+LOCATION:Stadtcafé Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e6a102e42ef3df04e5a694a890edd8
+ 0a
+END:VEVENT
+BEGIN:VEVENT
+UID:ed93869c5c8620e67c4c4880b4788954ac13146d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=25ab3cc60dafa3a9ac21d0e2eb7307
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:f33cc4607cd2aed89bfd66df7d7e04993556dff0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T133000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=25ab3cc60dafa3a9ac21d0e2eb7307
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:bea45d8a42abe74204c4f909b48586a795932726@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=25ab3cc60dafa3a9ac21d0e2eb7307
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:c6a6594de1691f6f4c4f8b3a1e3fac4829934e5e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=25ab3cc60dafa3a9ac21d0e2eb7307
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:2648e7607d2de050bd744912374dbc4fc51e9f8c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T200000Z
+SUMMARY:Pre-Silvestergala 2026 – Simply The Best – Romana Reiff\, Ann
+ emarie Reuter\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/pre-silvester
+ gala-2026-simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-al
+ ina-umbach-bar-seibert-kassel-285282/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfbb15cb435122dfc58b109c40361d333d5a3ef2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T140000Z
+SUMMARY:Die Fledermaus
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0dea7bec6b8106971ea5d6ee9a6ab9
+ 7f
+END:VEVENT
+BEGIN:VEVENT
+UID:c3bc3961c0d17003df3de0293d0f6cf7488dba9c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T183000Z
+SUMMARY:Die Fledermaus
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0dea7bec6b8106971ea5d6ee9a6ab9
+ 7f
+END:VEVENT
+BEGIN:VEVENT
+UID:44e49d9ad79137fe949c75c8190bc40f6a37a817@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=af2f635d461f851d7e65bf5ee9604b
+ 8a
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e9a9e2944868912b60afc51ddac166f9760596@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=af2f635d461f851d7e65bf5ee9604b
+ 8a
+END:VEVENT
+BEGIN:VEVENT
+UID:e7d8c0433e821e3545eea213096f9ff80a2faae6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T140000Z
+SUMMARY:Last Day – die etwas andere Silvestershow – Schauspiel Staats
+ theater Kassel
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/last-day-die-
+ etwas-andere-silvestershow-schauspiel-staatstheater-kassel-schauspielhaus
+ -staatstheater-kassel-kassel-281454/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e98ea354ae626de7404b13fa8b2c62b54ccc8a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T183000Z
+SUMMARY:Last Day – die etwas andere Silvestershow – Schauspiel Staats
+ theater Kassel
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/last-day-die-
+ etwas-andere-silvestershow-schauspiel-staatstheater-kassel-schauspielhaus
+ -staatstheater-kassel-kassel-281454/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc213fc5f6a05047d2aa6a240a9c0012468d7b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T144500Z
+SUMMARY:"Same Procedure As Every Year" Die Dinner For One Silvester
+LOCATION:TIC - Theater im Centrum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8340c89f9ef8857317ecad8dc25a2a
+ dd
+END:VEVENT
+BEGIN:VEVENT
+UID:180c75c41a92a486d9a33ae85c0bfd7d9195d455@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T171500Z
+SUMMARY:"Same Procedure As Every Year" Die Dinner For One Silvester
+LOCATION:TIC - Theater im Centrum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8340c89f9ef8857317ecad8dc25a2a
+ dd
+END:VEVENT
+BEGIN:VEVENT
+UID:93162caab7b8c05bde361af5d2846f3349d3e4b7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T194500Z
+SUMMARY:"Same Procedure As Every Year" Die Dinner For One Silvester
+LOCATION:TIC - Theater im Centrum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8340c89f9ef8857317ecad8dc25a2a
+ dd
+END:VEVENT
+BEGIN:VEVENT
+UID:6ba0c1ec8f7b0b4670c995f8b10f9cb1800df6da@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T221500Z
+SUMMARY:"Same Procedure As Every Year" Die Dinner For One Silvester
+LOCATION:TIC - Theater im Centrum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8340c89f9ef8857317ecad8dc25a2a
+ dd
+END:VEVENT
+BEGIN:VEVENT
+UID:32ffed06ef1a9be0e15d385daa5846c15d4b362d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T150000Z
+SUMMARY:Bommforzio präsentiert: Der schwarze Hering – Eine Farce Noir 
+ Eine Kriminalkomödie von Christoph St
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e7e6d533c3de5932982241fc489486
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:d186b6b625e4d95b6b18b81502a5276706975fa6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T190000Z
+SUMMARY:Bommforzio präsentiert: Der schwarze Hering – Eine Farce Noir 
+ Eine Kriminalkomödie von Christoph St
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e7e6d533c3de5932982241fc489486
+ f1
+END:VEVENT
+BEGIN:VEVENT
+UID:d58d1340a2ae9df055d9e83601ac4604a9d48219@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T150000Z
+SUMMARY:Season 5: Let's Talk about Blossom & Decay
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b3bb2beaac41eb9bd096a38bf74506
+ be
+END:VEVENT
+BEGIN:VEVENT
+UID:226cfec31591b369a3fdf08c2e3d027856f84701@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T191500Z
+SUMMARY:Season 5: Let's Talk about Blossom & Decay
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b3bb2beaac41eb9bd096a38bf74506
+ be
+END:VEVENT
+BEGIN:VEVENT
+UID:32410d3ee52f9a7ce8cc2dab1e23422febd33924@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270101T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b0b0721b7f0b8126558543a634ddf2
+ e0
+END:VEVENT
+BEGIN:VEVENT
+UID:06de1540d5fbaf8b8eadf75e6134cd9ab3fec328@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e3e2c316d40f6c9f345b6dbc3ec9c7
+ 31
+END:VEVENT
+BEGIN:VEVENT
+UID:2ed1ab0e59cf768099e081d355f6f0b6f4a8e7c4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e3e2c316d40f6c9f345b6dbc3ec9c7
+ 31
+END:VEVENT
+BEGIN:VEVENT
+UID:f18b19ea9446380e7f2a56a56e61ff2b0f0836dc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e3e2c316d40f6c9f345b6dbc3ec9c7
+ 31
+END:VEVENT
+BEGIN:VEVENT
+UID:01ed5c06d9a912f5402878eabdfc1d9ca8b30fa1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T130000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1e13c2ea865eb3d16dbf8d609cbb1c
+ 2a
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0efd22680b5f98337822e0f91a50d3775c4f04@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T153000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1e13c2ea865eb3d16dbf8d609cbb1c
+ 2a
+END:VEVENT
+BEGIN:VEVENT
+UID:c1bb1164f514d696d9113a6e4e38b1754f1ff0bf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T170000Z
+SUMMARY:Last Day – die etwas andere Silvestershow – Schauspiel Staats
+ theater Kassel
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/last-day-die-
+ etwas-andere-silvestershow-schauspiel-staatstheater-kassel-schauspielhaus
+ -staatstheater-kassel-kassel-288761/
+END:VEVENT
+BEGIN:VEVENT
+UID:ce110dde01ea43292836906f80e1f8955b50b8e1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T183000Z
+SUMMARY:Bernd Gieseking – Ab dafür! Der satirische Jahresrückblick
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ab-dafuer-der
+ -satirische-jahresrueckblick-bernd-gieseking-suedfluegel-am-kulturbahnhof
+ -kassel-286292/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac5eb71185a8dd832e06b329c7e1c51c8c52ea3a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T191500Z
+SUMMARY:Season 5: Let's Talk about Blossom & Decay
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=eec80a8b46dc5d75dcd4a40f8f66fe
+ 47
+END:VEVENT
+BEGIN:VEVENT
+UID:b31ca29190fe61303dbc98aceeb6cd3af951951d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T100000Z
+SUMMARY:Theater Laku Paka: Kleiner Vogel\, flieg
+LOCATION:Kulturhaus Dock 4 - Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=119d89598dcb86c8e1656f8ea84a9a
+ 7c
+END:VEVENT
+BEGIN:VEVENT
+UID:b0f1ca0eedde33dac5ae3c9d05b2fcdb77138816@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=52c8ca5d1d654da7b66dd1493ac45b
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:5c5d9e6c62ad40095b8505dffbad740c85331f4b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=52c8ca5d1d654da7b66dd1493ac45b
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:a2b1b3137c06c52939e4ba16879919f626bec332@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=52c8ca5d1d654da7b66dd1493ac45b
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:8e02b37770f6b780348754f56a68043c390e3fe3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T143000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ac1175ea7983fb5a138cbb0114b410
+ 3d
+END:VEVENT
+BEGIN:VEVENT
+UID:f3626e0000031ad1b1cb182241828356509a7284@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T170000Z
+SUMMARY:Revolution ist machbar\, Herr Nachbar! (UA)
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=46e770633e783718b4855285e6174a
+ f7
+END:VEVENT
+BEGIN:VEVENT
+UID:52842bf96a7c17f6ead4c349a50bb911df61466b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T183000Z
+SUMMARY:Bernd Gieseking – Ab dafür! Der satirische Jahresrückblick
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ab-dafuer-der
+ -satirische-jahresrueckblick-bernd-gieseking-suedfluegel-am-kulturbahnhof
+ -kassel-286293/
+END:VEVENT
+BEGIN:VEVENT
+UID:dfd7c3fd0cf5aa936491b3510aa73b0f51c60e96@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270104T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d468f5be5648e3ec1577da329bc00f
+ af
+END:VEVENT
+BEGIN:VEVENT
+UID:78d9517034ff34f916f168824c8a8fbb79ceb048@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270104T170000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d468f5be5648e3ec1577da329bc00f
+ af
+END:VEVENT
+BEGIN:VEVENT
+UID:4edeb1151f72111cb4bca6639b2e81167b1c18cb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270104T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d468f5be5648e3ec1577da329bc00f
+ af
+END:VEVENT
+BEGIN:VEVENT
+UID:368f5d2512e0820d89f28bf7a835f656052fc0cb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270104T183000Z
+SUMMARY:Bernd Gieseking – Ab dafür! Der satirische Jahresrückblick
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ab-dafuer-der
+ -satirische-jahresrueckblick-bernd-gieseking-suedfluegel-am-kulturbahnhof
+ -kassel-286294/
+END:VEVENT
+BEGIN:VEVENT
+UID:0993100181bc397733d18f160da9ed0431ad3ff0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270105T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f8a39bf41e5fed091c595d4665c65f
+ 61
+END:VEVENT
+BEGIN:VEVENT
+UID:7671eb0dcfaeb1a871198dc58c586cf22251240a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270105T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f8a39bf41e5fed091c595d4665c65f
+ 61
+END:VEVENT
+BEGIN:VEVENT
+UID:483a4c2fb25a010d715b29e93d773b1a6ddaa874@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270105T183000Z
+SUMMARY:Bernd Gieseking – Ab dafür! Der satirische Jahresrückblick
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ab-dafuer-der
+ -satirische-jahresrueckblick-bernd-gieseking-suedfluegel-am-kulturbahnhof
+ -kassel-286295/
+END:VEVENT
+BEGIN:VEVENT
+UID:b83de62060e9ae831863ac3e1e78b87448faf554@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1cd8795075742406f4fbc53dde832e
+ 7e
+END:VEVENT
+BEGIN:VEVENT
+UID:60415cec219891c5b55dcc83d886cf158c21c7b6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1cd8795075742406f4fbc53dde832e
+ 7e
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf94ffbbefaaab8ad57cba3f9d19ceb1657ff27@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel - 
+ Zusatzshow
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1cd8795075742406f4fbc53dde832e
+ 7e
+END:VEVENT
+BEGIN:VEVENT
+UID:b4129c6c4dfe25061981be12541ae4e28de37c01@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T190000Z
+SUMMARY:König der Löwen - Live in Concert - Cinema Festival Symphonics
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=069e603b4f244f162b22e9e7f80256
+ e1
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8c134447e2757c630fbd94b5078098642f4997@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270107T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=db9d01abec9ceef4780a067fbb99f1
+ 68
+END:VEVENT
+BEGIN:VEVENT
+UID:6a626d62002d77fc9a36da692a82078a3b6cd592@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270107T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=db9d01abec9ceef4780a067fbb99f1
+ 68
+END:VEVENT
+BEGIN:VEVENT
+UID:972932e3bfad2cce770e25f0646a39c8f6c0bf21@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bdcfacf23efd4ac25286482e4d1de3
+ cc
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5c5559dca0c96c679375804e9cfef041ab267a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bdcfacf23efd4ac25286482e4d1de3
+ cc
+END:VEVENT
+BEGIN:VEVENT
+UID:42edbe04963df0ca64c32fd693507ed64655c692@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T180000Z
+SUMMARY:Eiskönigin 1 & 2 - Musik-Show auf Eis
+LOCATION:Kongress Palais Kassel - Stadthalle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=4574bfe6c85bb921e8192b4d33d48d
+ 1a
+END:VEVENT
+BEGIN:VEVENT
+UID:9bd7c5022a8df70efe8a6d224caebe8642c6672a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T180000Z
+SUMMARY:Kriminal Dinner: Das Escape Dinner – Das Kriminal Dinner
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-das-escape-dinner-das-kriminal-dinner-waldgaststaette-hohes-gras-kasse
+ l-271614/
+END:VEVENT
+BEGIN:VEVENT
+UID:a52068e8c437f850933aee51ede75d7feaa42c40@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T183000Z
+SUMMARY:Bommforzio präsentiert: Der schwarze Hering – Eine Farce Noir 
+ Eine Kriminalkomödie von Christoph St
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=58a591145f3d9a647ff8f00a882b44
+ db
+END:VEVENT
+BEGIN:VEVENT
+UID:c7cc22ab45581f329b7eb7fde85ef35ac0042d8d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T183000Z
+SUMMARY:Piero Masztalerz\, Axel Garbelmann\, DJ Bond – Deutscher Cartoo
+ npreis 2026 – Preisverleihung
+LOCATION:Südflügel am Kulturbahnhof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/deutscher-car
+ toonpreis-2026-preisverleihung-piero-masztalerz-axel-garbelmann-dj-bond-s
+ uedfluegel-am-kulturbahnhof-kassel-290176/
+END:VEVENT
+BEGIN:VEVENT
+UID:7351be0864bd884bafb387bfe0b54ec5f3928328@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3d8558f3dc77ae7b795cc893fcb450
+ 43
+END:VEVENT
+BEGIN:VEVENT
+UID:874dfce40dead1a21394c7eec2dc33ba6e1f5d85@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3d8558f3dc77ae7b795cc893fcb450
+ 43
+END:VEVENT
+BEGIN:VEVENT
+UID:de8cafd3f08277ed421f6a2d8e69bf3c3e7e466c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3d8558f3dc77ae7b795cc893fcb450
+ 43
+END:VEVENT
+BEGIN:VEVENT
+UID:575d6c1ec8249e1bab0f76b17de1a8c7bb4226fd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T130000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1af09f7366048283f1482d7eb7a5f3
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:63e903886510d323e638b0c1247dcfb9eeb252a4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T153000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1af09f7366048283f1482d7eb7a5f3
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:2537b1c31b8c983f839b1c5e12c1bfef99d4cf35@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T160000Z
+SUMMARY:DEMIROOMS x KOLORLESS - Malen ohne Farben
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/demirooms-x-k
+ olorless-malen-ohne-farben-tif-theater-im-fridericianum-kassel-292114/
+END:VEVENT
+BEGIN:VEVENT
+UID:0797a5cd12a0718fd6d1390af04c789482975207@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T183000Z
+SUMMARY:Bommforzio präsentiert: Der schwarze Hering – Eine Farce Noir 
+ Eine Kriminalkomödie von Christoph St
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ef003dfdfded15977b91e1db9a0f4c
+ 29
+END:VEVENT
+BEGIN:VEVENT
+UID:41f463d016d8ddfb7f0dc2bbc15982b928ad25d4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T100000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1c03a79016a45cd16bc4e744fce4a7
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:ccd76aa2658e087b3746bd28bac72661eba0d7d0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T140000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1c03a79016a45cd16bc4e744fce4a7
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:0656b410d90e99a3ed1ee60df899a40ef8965bc0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T183000Z
+SUMMARY:Flic Flac by René Casselly - 17. Festival der Artisten Kassel
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1c03a79016a45cd16bc4e744fce4a7
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:f23ff26038f86175e33cf506b6f40d9f786f30cb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T143000Z
+SUMMARY:"Das tapfere Schneiderlein" eine Märchenkomödie für Menschen a
+ b 4 Jahren
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6d94fdfb2dd69a053941bb045aff47
+ a5
+END:VEVENT
+BEGIN:VEVENT
+UID:4b271ce59806d4af48104f77ca2a5ca5604e468c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T150000Z
+SUMMARY:Alles aus der Luft gegriffen - ein clowneskes Jonglakel
+LOCATION:Kulturhaus Dock 4 - Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=30591caeb176d132d07dfe02d9e2c5
+ 52
+END:VEVENT
+BEGIN:VEVENT
+UID:bf667d5693f98e9515823777a1089575a4264e5c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T170000Z
+SUMMARY:Bommforzio präsentiert: Der schwarze Hering – Eine Farce Noir 
+ Eine Kriminalkomödie von Christoph St
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6b1f5d7eb2a46f7606bed49f12a9bd
+ c6
+END:VEVENT
+BEGIN:VEVENT
+UID:893b8eb182e939b1a98240bfdbd320644e8bafc4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T170000Z
+SUMMARY:Himmlische Nacht der Tenöre - Das Original - Live und Ohne Techn
+ ische Verstärkung
+LOCATION:Kassel Kreuzkirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6b597f63a1ff0a2b5d7d9557eae5ef
+ e2
+END:VEVENT
+BEGIN:VEVENT
+UID:e53ecc552db9cf6560a0f897939f57a96b93e64a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T170000Z
+SUMMARY:Martin Sonneborn – Krawall und Satire
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/krawall-und-s
+ atire-martin-sonneborn-schauspielhaus-staatstheater-kassel-kassel-292518/
+END:VEVENT
+BEGIN:VEVENT
+UID:42eec0788341cf20a34ce3386463249993041f08@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T180000Z
+SUMMARY:Die Neue Heinz Erhardt Revue - Patrick L. Schmitz & Ensemble
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ab33a165499b090ec7932ea1df603b
+ 29
+END:VEVENT
+BEGIN:VEVENT
+UID:97bfe453f15d5b02d7da48d0e18973123e715c65@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T190000Z
+SUMMARY:Romana Reiff\, Annemarie Reuter\, Verena Piwonka\, Alina Umbach 
+ – Abendrot Show - Simply The Best (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-267843/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ebec097da3a409ea9ded646494c62aa53bfd7a4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T180000Z
+SUMMARY:Feuerwerk der Turnkunst
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:802a9721322137c9b9a98b04bb476db437a5a025@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T180000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=20bbb1fb0898acd4abf64324a512de
+ c7
+END:VEVENT
+BEGIN:VEVENT
+UID:4ea385471dc78f15fbfb4ecb12eb258006816ae6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T190000Z
+SUMMARY:Romana Reiff\, Annemarie Reuter\, Verena Piwonka\, Alina Umbach 
+ – Abendrot Show - Simply The Best (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-267844/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ede9e5a22d6fa4bb5336c0e92c042543a9d7599@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T190000Z
+SUMMARY:Schwanensee - Royal Classical Ballet
+LOCATION:Kongress Palais Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=921ebf2892b7baf4515035e75a4e6f
+ ee
+END:VEVENT
+BEGIN:VEVENT
+UID:98ad76bd180fb7bc6da350abf6446ae1125902a8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T180000Z
+SUMMARY:Elias
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=066ba3e7fe73f8c3e593fc1e62ba02
+ 7d
+END:VEVENT
+BEGIN:VEVENT
+UID:46aeaf828d0d02cdd7a5a202ebbbbc1a0191fd7e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T190000Z
+SUMMARY:Das Phantom der Oper - Die Originalproduktion von Sasson/Sautter
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/das-phantom-d
+ er-oper-die-originalproduktion-von-sasson-sautter-stadthalle-kassel-kongr
+ ess-palais-kassel-kassel-286732/
+END:VEVENT
+BEGIN:VEVENT
+UID:f8669ec3283c6b5ff2239695f5c7190877c142fc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T190000Z
+SUMMARY:Romana Reiff\, Annemarie Reuter\, Verena Piwonka\, Alina Umbach 
+ – Abendrot Show - Simply The Best (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-267845/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc29664491f8aa32c94ec281fb2370a6ff1a6bd4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T183000Z
+SUMMARY:Raststätte Jammertal (UA)
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=44d9b6b4c3b46d8ca453c060b13344
+ 0b
+END:VEVENT
+BEGIN:VEVENT
+UID:3a85b5ddaa4b08b6107cb4ac23458952644d11bf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T183000Z
+SUMMARY:Schnubyduuuggg
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/schnubyduuugg
+ g-goethes-postamd-kassel-287415/
+END:VEVENT
+BEGIN:VEVENT
+UID:2bfab666743a7c46479d9fc61eda4db2bfcba5ac@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T190000Z
+SUMMARY:Comedynation – Die Stand Up Comedy Show
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-stand-up-
+ comedy-show-comedynation-philipp-scheidemann-haus-294054/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7773fca6ecb03d1a7ca735d07673ef524bf57a7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T133000Z
+SUMMARY:Loriot - Die Ente bleibt draußen!
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/loriot-die-en
+ te-bleibt-draussen-stadthalle-kassel-kongress-palais-kassel-kassel-267017
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbef531194db0f9fb2a281f7ba3214f1181c8f1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T163000Z
+SUMMARY:TANZ_Mit!
+LOCATION:Staatstheater Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f3d35243e4694b8ed661ae35e40c8e
+ 87
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8d76462eb56843b9aad5763c8a7cf18f38dd43@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T180000Z
+SUMMARY:Bullets over Broadway – Musical der SCHAUBUDE Kassel
+LOCATION:kulTOUR Verein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=cc1b6c1697e0c9556c1e68b0eed0da
+ 84
+END:VEVENT
+BEGIN:VEVENT
+UID:a8502afc0dd1d3fb4ded70f6c34fbc328e28f78c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T183000Z
+SUMMARY:Trutz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9318ede40136af193e429132b22d5d
+ 74
+END:VEVENT
+BEGIN:VEVENT
+UID:d5b68a3f12fc48724abdd453d35a495b32aa1f32@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T190000Z
+SUMMARY:Stefan Schöttler – arschvollglück
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/arschvollglue
+ ck-stefan-schoettler-philipp-scheidemann-haus-kassel-262160/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cd37a5dc9478dfc867873e453df04794e30c3b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T191500Z
+SUMMARY:Zur schönen Aussicht
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=399f54d134eda4df9f9d26ad21f59f
+ 35
+END:VEVENT
+BEGIN:VEVENT
+UID:f23d36732b67bde009bc623f5ac1e3f46160e17b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T150000Z
+SUMMARY:Season 5: Let's Talk about Blossom & Decay
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=4544836bb0aedb875cb161b358063b
+ 29
+END:VEVENT
+BEGIN:VEVENT
+UID:ac070e7ad5fae8430fb6bea3383019bdb2730805@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T150000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5b0af74241df02bbee1a414ac96841
+ c3
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7ef13dd2bd97b5a6476e034f1a1327c1de0c03@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T160000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5b0af74241df02bbee1a414ac96841
+ c3
+END:VEVENT
+BEGIN:VEVENT
+UID:3e9dbb63adf066892fcb0a0598ae67e053b161cc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T170000Z
+SUMMARY:Theater Chaosium: Kaffee Krisen kleine Träume
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=70cbe5db4fe5f5fa57849878b1e89e
+ aa
+END:VEVENT
+BEGIN:VEVENT
+UID:efd6777ce7929bc0a48e8fca22f216c29d273b49@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T180000Z
+SUMMARY:Bullets over Broadway – Musical der SCHAUBUDE Kassel
+LOCATION:kulTOUR Verein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d3fafd5a99eb7e224bff46411078c3
+ 23
+END:VEVENT
+BEGIN:VEVENT
+UID:da501324fbf4422d8c289f7befea810e1effdbeb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T191500Z
+SUMMARY:KuHL FM: Institut für angewandte Resignation\, Folge 5: Eskapism
+ us – Jonas Dahm
+LOCATION:Schauspielfoyer Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kuhl-fm-insti
+ tut-fuer-angewandte-resignation-folge-5-eskapismus-jonas-dahm-schauspielf
+ oyer-staatstheater-kassel-kassel-292521/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ef94e8f8637ccc4265953a267fc5107280df199@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T100000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=292c403e493be5bfd56126a7e9def6
+ 8e
+END:VEVENT
+BEGIN:VEVENT
+UID:1dc9791192d41121867322c73a780488f90f0f93@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T130000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=292c403e493be5bfd56126a7e9def6
+ 8e
+END:VEVENT
+BEGIN:VEVENT
+UID:c6e84c1700780d473ed84aaf63ce815fde75b73e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T140000Z
+SUMMARY:Mordhessen präsentiert KRIMI für KIDS: Dings! und das Gänselie
+ sel-Komplott
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=30f9b75b5de6a26eabe643b1a9cf5a
+ 89
+END:VEVENT
+BEGIN:VEVENT
+UID:c379fa58439a4367886d5b8ae30b0c72c31b7086@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T150000Z
+SUMMARY:Bullets over Broadway – Musical der SCHAUBUDE Kassel
+LOCATION:kulTOUR Verein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6520f59dd4fe09d5326760f52068a7
+ a3
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd7133edfe562697cf597c9c88d5477829a6220@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T150000Z
+SUMMARY:Season 5: Let's Talk about Blossom & Decay
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=249c9c48334f85715658eb3e6986b7
+ 30
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f8a782e1415f0075e7e0c83bb21e8471888306@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T150000Z
+SUMMARY:Spielraum-Theater: Die Steinsuppe
+LOCATION:Kulturhaus Dock 4 - Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=58d0d6d260fdb19dfd300b6b8a6758
+ b9
+END:VEVENT
+BEGIN:VEVENT
+UID:0fd49ff3f2a525a94c7c01043544461ace058280@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T170000Z
+SUMMARY:Theater Chaosium: Kaffee Krisen kleine Träume
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=46ccc8316fb286b45a7fe1271ffbaf
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:404339f64e0271a486ea19ea4e0f9e512c1645d5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T180000Z
+SUMMARY:Der Nussknacker - United Classic Ballet
+LOCATION:Kongress Palais Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=90fc092a57998c31ad81e6ddae6bf9
+ a9
+END:VEVENT
+BEGIN:VEVENT
+UID:81aacb95551b392dd99296b8c06947d6a185666d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T080000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=32e4ff232f794e0a2bfb993b2debbd
+ d6
+END:VEVENT
+BEGIN:VEVENT
+UID:309869d637ad7765784a88c85bf7a64388b9158b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T083000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=32e4ff232f794e0a2bfb993b2debbd
+ d6
+END:VEVENT
+BEGIN:VEVENT
+UID:8c75f36b45c76a4f7f5b8744abc246843c156b70@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T100000Z
+SUMMARY:Der Räuber Hotzenplotz
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=32e4ff232f794e0a2bfb993b2debbd
+ d6
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3db5e854078cc9c7b3dfebc056c0feacdacee7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279817/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb795e93577811548a9b907a08cce58b9de89214@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T180000Z
+SUMMARY:Theater Chaosium: Kaffee Krisen kleine Träume
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d9108b465b30c1398f2f0db22dea56
+ 04
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe97147b03295fdcbe6379ae4fa9f48d3d26554@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279818/
+END:VEVENT
+BEGIN:VEVENT
+UID:39ac8b52b8a3a4ea9e859367e5c45633db4771ec@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270120T180000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=732a2aac88a002558ccc978a5c937e
+ f0
+END:VEVENT
+BEGIN:VEVENT
+UID:341ef73ff23b0d5775f625aa1ef3bd3f990a9519@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270120T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279819/
+END:VEVENT
+BEGIN:VEVENT
+UID:110ffb236a7c4642e7bb3de187ca600f234f4037@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270120T190000Z
+SUMMARY:ImproKS
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/improks-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:0077b4b9471bfaa4be22cde32fa8a57ae0db7ea6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270121T100000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=7bd940924f66858e96784f231757fd
+ ef
+END:VEVENT
+BEGIN:VEVENT
+UID:7c4d35cc9c4c2dd858c2efa0ca0ed53de4b0e27c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270121T180000Z
+SUMMARY:Theater Chaosium: Kaffee Krisen kleine Träume
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a0e4ecf16ff3da547b588a7d62f2cc
+ 83
+END:VEVENT
+BEGIN:VEVENT
+UID:c5ebb0837efbe591a4197baceed38e7b72a8c643@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T180000Z
+SUMMARY:Kriminal Dinner: Der letzte Joint der Marie Juana – Das Krimina
+ l Dinner
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-der-letzte-joint-der-marie-juana-das-kriminal-dinner-waldgaststaette-h
+ ohes-gras-kassel-271615/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e620ef96894ae6170416162c5a4a409db984293@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T180000Z
+SUMMARY:TANZ_KASSEL – Unfinished Requiem_in the Gut of Humanity
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-293958/
+END:VEVENT
+BEGIN:VEVENT
+UID:f51264f82c652ede2ac547831c19ea19c742f2d0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T183000Z
+SUMMARY:Der Mensch erscheint im Holozän
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=216d91f143e405fe8af5d490173a9d
+ be
+END:VEVENT
+BEGIN:VEVENT
+UID:36b04cf450f25e81ea91be60989bd234c9a5e28c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T183000Z
+SUMMARY:WOW Varieté Kassel 2027
+LOCATION:Anthroposophisches Zentrum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6a013fb8cfe8b5705f45323f2f1427
+ 42
+END:VEVENT
+BEGIN:VEVENT
+UID:52b52476d0f2ae2e8134858df5b3481969950db9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T190000Z
+SUMMARY:Comedyflash – Stand-up mit Berliner Szene-Flair
+LOCATION:The Vault Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/stand-up-mit-
+ berliner-szene-flair-comedyflash-the-vault-kassel-294474/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ead12d74d00488b853a707003f2411f4ee5c92f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T190000Z
+SUMMARY:Eine Ahnung\, die bleibt.
+LOCATION:Kulturhaus Dock 4 | Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=595805d12d69403e95f1d3d5ba90da
+ e0
+END:VEVENT
+BEGIN:VEVENT
+UID:de66abb5a9c9a1daf96c7f7a39cede310cd554b7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T191500Z
+SUMMARY:Motor (UA)
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=827368399da4ae22d2c07560598dcc
+ 07
+END:VEVENT
+BEGIN:VEVENT
+UID:3a0cab2f0299e6af40729924e8662a8632a41f00@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T170000Z
+SUMMARY:Theater Chaosium: Kaffee Krisen kleine Träume
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=08c3ee3519698fd0474a4f8bc68e3d
+ ec
+END:VEVENT
+BEGIN:VEVENT
+UID:adfb6109ff7a0e932bd7682390dd4372bfb65320@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T180000Z
+SUMMARY:Bullets over Broadway – Musical der SCHAUBUDE Kassel
+LOCATION:kulTOUR Verein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c1abb623f2520f32e09031870e7730
+ 50
+END:VEVENT
+BEGIN:VEVENT
+UID:209f71d335346199dc4b8d6308e8ac7569a25b42@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T180000Z
+SUMMARY:Elias
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=546b91e121018164325aefc69b615d
+ 64
+END:VEVENT
+BEGIN:VEVENT
+UID:066da745d26ab86e3524bcd94982679b01f3eb1d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T180000Z
+SUMMARY:Peter Orloff & Schwarzmeer Kosaken Chor - Die Abschiedstournee - 
+ Die Zugabe
+LOCATION:Kreuzkirche Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=10c2ab47950b6237d966e0cb0748db
+ 4c
+END:VEVENT
+BEGIN:VEVENT
+UID:09e279a717713cc95549e2846d46cc1b0dfa4105@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T180000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bd74cc03470acf584556387f6660a6
+ e7
+END:VEVENT
+BEGIN:VEVENT
+UID:163e141998db38afda5348ddd4e3bf6e110a88d8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T183000Z
+SUMMARY:End of Beginnings\, ich fühls! (UA)
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=43d44479f01de59d4afed6b10e3dfd
+ a4
+END:VEVENT
+BEGIN:VEVENT
+UID:0bc9d70602eb5eeadf679f2023a855f1f2b89957@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T190000Z
+SUMMARY:Eine Ahnung\, die bleibt.
+LOCATION:Kulturhaus Dock 4 | Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=38dbc114e04b8782b5e48b938984b5
+ f5
+END:VEVENT
+BEGIN:VEVENT
+UID:013b81496df17c5ffce5367103df2e5b3263b32d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T070000Z
+SUMMARY:Kostenlos ins Musical mit Studio Lev: Dear Evan Hansen
+LOCATION:Studio Lev Kassel e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=800b6f09d4c696e1906cad8925cedc
+ 59
+END:VEVENT
+BEGIN:VEVENT
+UID:fa20e1dec27a61249bd7c319f81b1fa89c4a1bf0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T140000Z
+SUMMARY:Sprossenweise – Die Auftrittsgruppe des Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e.V\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bb56d1ce5b761211743f04ddc55d5d
+ 58
+END:VEVENT
+BEGIN:VEVENT
+UID:83e8c3e785ef59bd7a17f1ce73370a57a4f10d40@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T150000Z
+SUMMARY:Bullets over Broadway – Musical der SCHAUBUDE Kassel
+LOCATION:kulTOUR Verein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9c2f8fa9e271880965f909ea1e6ebe
+ d0
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f4959ee266d908424e6cb5c62dab8563d3bb88@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T150000Z
+SUMMARY:Ortaya Karisik
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ortaya-karisi
+ k-anthroposophisches-zentrum-kassel-ev-291939/
+END:VEVENT
+BEGIN:VEVENT
+UID:87b02224530f425333fc57475de86abda40c77d7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T150000Z
+SUMMARY:theater monteure: raus bist du noch lange nicht
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=cbbc78b2a88f42b91ae6f754404c0e
+ 9f
+END:VEVENT
+BEGIN:VEVENT
+UID:e662ac337a81be2d2b301e453b193be0c168e2cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T153000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d5f833b51c8e4e253f6e406b11232a
+ 47
+END:VEVENT
+BEGIN:VEVENT
+UID:7967d426256deaaa93cd8a9778c706f07ccd9cd9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T170000Z
+SUMMARY:Unfinished Requiem_in the Gut of Humanity – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-292165/
+END:VEVENT
+BEGIN:VEVENT
+UID:d13894c7f1847aa66914a8ec162678cf20741e2d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T183000Z
+SUMMARY:Bommforzio präsentiert: Kill mich doch\, wer kann Eine Krimikom
+ ödie von Ralf Kramp
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=22db28b454b8d75a5e674e5a5d0939
+ 60
+END:VEVENT
+BEGIN:VEVENT
+UID:a3833f7ee8dae36ffd2c7f83f72987e999b09ecf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T183000Z
+SUMMARY:Tülin Sezgin – ALMANCI-Mädchen
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/almanci-maedc
+ hen-tuelin-sezgin-schauspielhaus-staatstheater-kassel-kassel-292523/
+END:VEVENT
+BEGIN:VEVENT
+UID:5fbb64b01703843a7ae17c771e8d9516c5773a23@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270125T093000Z
+SUMMARY:theater monteure: raus bist du noch lange nicht
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=31e3e7ae0d7a986fa5fe33ae25c65c
+ 91
+END:VEVENT
+BEGIN:VEVENT
+UID:d11f7a6650819292bfc66dcf2f6b0e1483fa9793@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270125T180000Z
+SUMMARY:Ingeborg Bachmann - eine Chronik – Schauspiel Staatstheater Kas
+ sel
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ingeborg-bach
+ mann-eine-chronik-schauspiel-staatstheater-kassel-schauspielhaus-staatsth
+ eater-kassel-kassel-292123/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa05ac60d13e833203df1312d543ab37e27a4997@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270125T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279820/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8bd8026ce9ea023de843518b9caabfa3d9a2c2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T093000Z
+SUMMARY:theater monteure: raus bist du noch lange nicht
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=82d1f07f1b8f3896e74b652c341ad7
+ d9
+END:VEVENT
+BEGIN:VEVENT
+UID:9fad0e9aa85d14c74a53c5a03efc661cf02cf180@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T180000Z
+SUMMARY:Rache (AT) – Schauspiel Staatstheater Kassel
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rache-at-scha
+ uspiel-staatstheater-kassel-tif-theater-im-fridericianum-kassel-292124/
+END:VEVENT
+BEGIN:VEVENT
+UID:aad16f8109d90f9f9fca146bb74d357a31798de3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279821/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b1f6be5db7b6b072de243bf8847d85831148e8f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T190000Z
+SUMMARY:Sami El Ayachi – Der zugewandte Hund!
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-zugewandt
+ e-hund-sami-el-ayachi-philipp-scheidemann-haus-282215/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a726ad3136920740069c4244da412f1fab76fe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270127T190000Z
+SUMMARY:Abendrot Show - Simply The Best – Romana Reiff\, Annemarie Reut
+ er\, Verena Piwonka\, Alina Umbach (ausverkauft)
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina-umbac
+ h-bar-seibert-kassel-279822/
+END:VEVENT
+BEGIN:VEVENT
+UID:8ff4357e51112475024d9ad04bbb1ff3fc40d027@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T163000Z
+SUMMARY:TANZ_Mit!
+LOCATION:Staatstheater Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6f5d3424706fab1c2e786e5f324896
+ c2
+END:VEVENT
+BEGIN:VEVENT
+UID:b18e92d3d673dd0c22089c447ba66322470a8454@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T180000Z
+SUMMARY:TANZ_KASSEL – Unfinished Requiem_in the Gut of Humanity
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-293959/
+END:VEVENT
+BEGIN:VEVENT
+UID:3be22aa8ec475e6acff1d64318a0b5e3a5d4ec9d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T191500Z
+SUMMARY:Rache (AT)
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=900ec8155b5d41737f5ce4ea4fb945
+ 38
+END:VEVENT
+BEGIN:VEVENT
+UID:27563292e5f5dc803d07e922baabd2a07049675a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T160000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=b7627379b0c02e7a0657e39b385be9
+ e7
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c07717363b72fb47318c16693186a417072f06@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T180000Z
+SUMMARY:Elias
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c1c4ee1f8441046d1493969abc2812
+ 9d
+END:VEVENT
+BEGIN:VEVENT
+UID:77471090ac9a2542d308c9cf669c731686c225c1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T180000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8e097a0f0f816c3aa4a0142be0b32b
+ a8
+END:VEVENT
+BEGIN:VEVENT
+UID:af3fffb8d6028840cc303ba9e6b1bf2b59eeb448@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T183000Z
+SUMMARY:Ingeborg Bachmann - eine Chronik
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a4bde1c0db5c7cf830a589cd845a17
+ 82
+END:VEVENT
+BEGIN:VEVENT
+UID:0629e148fe1e17fccfc53ae47ce03efd0854cd96@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T153000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=910178ae7a87ce2076367a910e51b1
+ f8
+END:VEVENT
+BEGIN:VEVENT
+UID:ef807cfbb4561e3bd6c981584b5fa183c710d358@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T160000Z
+SUMMARY:Aufgefächert – Das 21. Jugendvarieté – Circus Rambazotti
+LOCATION:Rambazotti Internationaler Kinder- und Jugendcircus e. V.\, Kass
+ el
+URL:https://www.kassel.de/rce-event.php?id=e2820a122cd9eb6ad4d0a8ed9f0385
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:f665f6d66a11b741ac015036131e57f80f0ddac4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T160000Z
+SUMMARY:Kriminal Dinner: Das Escape Dinner – Das Kriminal Dinner
+LOCATION:Zum Goldenen Lauch\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-das-escape-dinner-das-kriminal-dinner-zum-goldenen-lauch-kassel-271625
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:d76599e1d65b002becf945d937a1a2aeb160e383@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T170000Z
+SUMMARY:Great Balls of Fire! - Die Jerry Lee Lewis Story
+LOCATION:tif – Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=78dfd6fbfe3f28525fbee2c53c2874
+ 07
+END:VEVENT
+BEGIN:VEVENT
+UID:4df60ef90cceff2183a98abb5229e694352430e1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T191500Z
+SUMMARY:Great Balls of Fire! - Die Jerry Lee Lewis Story
+LOCATION:tif – Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=78dfd6fbfe3f28525fbee2c53c2874
+ 07
+END:VEVENT
+BEGIN:VEVENT
+UID:be44277dcde8897c727ccc01850f53de0507e26a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T180000Z
+SUMMARY:Mozart_Requiem: Selig sind die Toten
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5e47363eff299bc0754e77d05ef504
+ 67
+END:VEVENT
+BEGIN:VEVENT
+UID:3447566640eff2b625057a24a10d16224a1a1c75@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T183000Z
+SUMMARY:Ballettschule Doutreval - Tanzmomente 15: Rhythm of Life
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ballettschule
+ -doutreval-tanzmomente-15-rhythm-of-life-schauspielhaus-staatstheater-kas
+ sel-kassel-292121/
+END:VEVENT
+BEGIN:VEVENT
+UID:157ad336e068ea043542ed334e96cd8f82adddc7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270202T183000Z
+SUMMARY:Ingeborg Bachmann - eine Chronik - Die Wahrheit ist dem Menschen 
+ zumutbar
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ingeborg-bach
+ mann-eine-chronik-die-wahrheit-ist-dem-menschen-zumutbar-schauspielhaus-s
+ taatstheater-kassel-kassel-292849/
+END:VEVENT
+BEGIN:VEVENT
+UID:29ec3bff299dabcb288852b32bd200353cf6f7cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270203T190000Z
+SUMMARY:Heiner Lauterbach - Like a Hobo
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=90d178e3c7dffb999fb2e67b4edd8a
+ d3
+END:VEVENT
+BEGIN:VEVENT
+UID:3c86beed9b6c58d056a2301364d9604d8669d168@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T183000Z
+SUMMARY:Bommforzio präsentiert: Kill mich doch\, wer kann Eine Krimikom
+ ödie von Ralf Kramp
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=98c294d05cdc686ce1d62256a02d53
+ a3
+END:VEVENT
+BEGIN:VEVENT
+UID:09391cf2098065e403a23e39e1d7e70a42eae0dd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T191500Z
+SUMMARY:Milch & Schuld (UA)
+LOCATION:tif – Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=888814e2d953fba1aaf6d19ab5e650
+ 04
+END:VEVENT
+BEGIN:VEVENT
+UID:dd71ba66da3af766b71dd4d7ad4cb74e1aec3690@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T180000Z
+SUMMARY:Unfinished Requiem_in the Gut of Humanity – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-292119/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e210a4883bc7dc339d791bb37c894b89af4206@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T180000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=255dbc553a8326ce96455b0edb5cd5
+ 8e
+END:VEVENT
+BEGIN:VEVENT
+UID:5b5b5f5fc39261783b8345e8f301c4ce16b44339@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T183000Z
+SUMMARY:Bommforzio präsentiert: Kill mich doch\, wer kann Eine Krimikom
+ ödie von Ralf Kramp
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2f01d38f8fe101473e6bc667446cc8
+ 6b
+END:VEVENT
+BEGIN:VEVENT
+UID:6d339d210f968529fa4601980101ae52a5586b03@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T191500Z
+SUMMARY:RACHE – FARN Kollektiv
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rache-farn-ko
+ llektiv-tif-theater-im-fridericianum-kassel-292847/
+END:VEVENT
+BEGIN:VEVENT
+UID:918a50f8f84d9b69567e48e6e6f2e9e5cadd894f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T143000Z
+SUMMARY:Dinotastic Live! Die Reise zum Feuervulkan
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/dinotastic-li
+ ve-die-reise-zum-feuervulkan-stadthalle-kassel-kongress-palais-kassel-282
+ 235/
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf53f2848ec645559ec4a815c4e166dd81fdf8b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T150000Z
+SUMMARY:Spielraum-Theater: Michelgeschichten
+LOCATION:Kulturhaus Dock 4 - Studiobühne Deck 1\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=28fef9bd90d67f43b58bdfa0ee6564
+ 11
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5a4dd04e71fc4a3d5e6c5c39722199e9a41301@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T153000Z
+SUMMARY:Wir sind die Neuen - eine Generationenkomödie von Jürgen Popig
+LOCATION:CassallaTheater\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8ffc39ea6c55aca9cf692d4f0f4a91
+ 85
+END:VEVENT
+BEGIN:VEVENT
+UID:810dc71959d05f82b545a097306d5190c0582ac7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T170000Z
+SUMMARY:Bommforzio präsentiert: Kill mich doch\, wer kann Eine Krimikom
+ ödie von Ralf Kramp
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=03b742fdc37c2fd9bda482b4d06509
+ 0d
+END:VEVENT
+BEGIN:VEVENT
+UID:66ea5b40bdd0a139f20dace8aa50b4e464f991f2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270208T180000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292120/
+END:VEVENT
+BEGIN:VEVENT
+UID:d99085d7057b43638998ebbd7106ea228fe31e02@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270208T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267847/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba31f32d84c155bbfa5f54767d3855264f2ec1c1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270209T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267848/
+END:VEVENT
+BEGIN:VEVENT
+UID:1492e4b9ae5e4bc5b1dcf0a1aa331ec18db1d7ae@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T083000Z
+SUMMARY:Lauscher auf!
+LOCATION:Staatstheater Kassel - Treffpunkt Opernfoyer\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e9c4ccd5a7fc1c55c27826b8f3c1de
+ f5
+END:VEVENT
+BEGIN:VEVENT
+UID:68ea67d35ae71bf414834fdbce7621d90d594960@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T100000Z
+SUMMARY:Lauscher auf!
+LOCATION:Staatstheater Kassel - Treffpunkt Opernfoyer\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e9c4ccd5a7fc1c55c27826b8f3c1de
+ f5
+END:VEVENT
+BEGIN:VEVENT
+UID:a88b1365c45c4bf9b7714dc70626d048de899e37@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267849/
+END:VEVENT
+BEGIN:VEVENT
+UID:547259027efab65d081b4d3dbb3c801fbfd31f7a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T183000Z
+SUMMARY:Ingeborg Bachmann - eine Chronik - Die Wahrheit ist dem Menschen 
+ zumutbar
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ingeborg-bach
+ mann-eine-chronik-die-wahrheit-ist-dem-menschen-zumutbar-schauspielhaus-s
+ taatstheater-kassel-kassel-292850/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9c15cf236396b425d3538baf392b1097af15de4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T190000Z
+SUMMARY:Weiber 2.0 - Musik-Komödie von Martina Flügge
+LOCATION:Kongress Palais Kassel - Stadthalle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f16e1f6f7d55d4b67cf6f104261aff
+ fc
+END:VEVENT
+BEGIN:VEVENT
+UID:88ff7100891fcacdded0ab2441cd61f09e11ec3b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T180000Z
+SUMMARY:Das Kriminal Dinner – Krimidinner Sir Williams Geheimnis
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-sir-williams-geheimnis-das-kriminal-dinner-waldgaststaette-hohes-gras-
+ kassel-271616/
+END:VEVENT
+BEGIN:VEVENT
+UID:369eb68b9fcf0ffbdca5f9971a2067eddab557a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T190000Z
+SUMMARY:Atze Schröder - Lovemachine
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c5140fee14e432cfc24e36142f7d1b
+ 0c
+END:VEVENT
+BEGIN:VEVENT
+UID:48b86283bbab6cf78b6cbc542d0339cc95594dd8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T190000Z
+SUMMARY:Bülent Ceylan – Diktatürk
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/diktatuerk-bu
+ elent-ceylan-stadthalle-kassel-kongress-palais-kassel-kassel-265416/
+END:VEVENT
+BEGIN:VEVENT
+UID:38385a120ec8459d15e6a0238998d071aba74a46@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T180000Z
+SUMMARY:Bülent Ceylan – Diktatürk – Zusatzshow
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/diktatuerk-zu
+ satzshow-buelent-ceylan-stadthalle-kassel-kongress-palais-kassel-kassel-2
+ 82268/
+END:VEVENT
+BEGIN:VEVENT
+UID:65659ef027da9231c3d171d9407d16f215ae30c7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T180000Z
+SUMMARY:L’elisir d’amore
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9cc9a1aed81854f4b8eb0a9c9047e4
+ 69
+END:VEVENT
+BEGIN:VEVENT
+UID:182730c34f7624d19b801e8ed4eaeb097796bc66@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T191500Z
+SUMMARY:Welcome to the Bates Motel (UA)
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=77f6b05c0bb3991e5dcd9a8bea8eaf
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:5bab77921b04c84936e1637e61cdc42097485a42@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T100000Z
+SUMMARY:Theater Laku Paka: Zirkus Zwick
+LOCATION:Naturkundemuseum im Ottoneum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2baf5bc41e20a457df796dd92e7837
+ 3b
+END:VEVENT
+BEGIN:VEVENT
+UID:886d9cfb96aef732e60c683ba05c2090834077f4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T130000Z
+SUMMARY:Theater Laku Paka: Zirkus Zwick
+LOCATION:Naturkundemuseum im Ottoneum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2baf5bc41e20a457df796dd92e7837
+ 3b
+END:VEVENT
+BEGIN:VEVENT
+UID:86529e207fed1bc18256ab7ebd64709035eba3f4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T150000Z
+SUMMARY:theater monteure: der müllartist
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=05d3a543d9c329bc80b56c3c90dc9d
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:91d62a06d54fb06a35e68279376308d2c877876c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T170000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ad850320cadea59349816d40fc2c5f
+ a4
+END:VEVENT
+BEGIN:VEVENT
+UID:f7aa43726732d19f0b79dd87c61a9238a5f860cf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T180000Z
+SUMMARY:Der Herr der Ringe & Der Hobbit - Cinema Festival Symphonics
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=bd122dfcfa0d72afbd3527cb8eeaff
+ 25
+END:VEVENT
+BEGIN:VEVENT
+UID:361d9d11e1b1838aaf5e9035dee83b706fedd076@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T190000Z
+SUMMARY:Lillis Valentins-Special
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/lillis-valentins-special/
+END:VEVENT
+BEGIN:VEVENT
+UID:77fa0f321c6d356825f1c044d650b108dccb089c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270215T083000Z
+SUMMARY:theater monteure: der müllartist
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e0b1be53a34d728ca096b7fef1d987
+ c6
+END:VEVENT
+BEGIN:VEVENT
+UID:8649a6089c070279900c73683bef794d36c0a696@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270215T100000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=aa88809af67d7c64eff933503ede36
+ 63
+END:VEVENT
+BEGIN:VEVENT
+UID:36f22271dcb1c8a380687c142fd3b8280d30e4a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270215T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267850/
+END:VEVENT
+BEGIN:VEVENT
+UID:668b8f861f78a20baa22c0ba16be33c3f9f4779c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T083000Z
+SUMMARY:theater monteure: der müllartist
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8fe7bb8ed4bf768c4ac26bfabd1673
+ f7
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd8a352834502aa5c91e0eb5882471683ae9065@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267851/
+END:VEVENT
+BEGIN:VEVENT
+UID:31651fdf19e59ce7ed52519eb9b571b44ec60761@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T190000Z
+SUMMARY:Nikita Miller- Natural Born Miller
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1aa5409111f3250fbaf770cf2cd5ea
+ 20
+END:VEVENT
+BEGIN:VEVENT
+UID:3be1e7db4dc603e5c659c7a1cf5f372eb9661075@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T093000Z
+SUMMARY:theater monteure: der müllartist
+LOCATION:Kulturhaus Dock 4 - Halle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2a1a54a4ebf4094bbb84d1aa5fdd21
+ e0
+END:VEVENT
+BEGIN:VEVENT
+UID:f9bdcbe57e2bef508a965852e318cd36bdfc76a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T180000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292132/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ffaf094b7a1e36cd988261da28077cb5b733af4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267852/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa31b1d213484886d50070133714df8552709e04@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T190000Z
+SUMMARY:ImproKS
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/improks-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:313194aa2ca9582baedbd42affcf16ae91bcebf5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270218T180000Z
+SUMMARY:Das Burlesque Dinner
+LOCATION:Zum Goldenen Lauch\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e2c5d4026ccf6144414f28e60b4094
+ 4b
+END:VEVENT
+BEGIN:VEVENT
+UID:9a82a3f67aeb2cd015547908d4e9be1b77df4f35@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T100000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f07b7079370e07aa54ec226eb89e8b
+ 95
+END:VEVENT
+BEGIN:VEVENT
+UID:280a246489af7d579b286e578711db90df36dcca@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T180000Z
+SUMMARY:Spring Awakening
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f07b7079370e07aa54ec226eb89e8b
+ 95
+END:VEVENT
+BEGIN:VEVENT
+UID:017526c07818e3f84302df9ff7015f8f419c01e1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T170000Z
+SUMMARY:Wolf
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=4d4649a557b4a5eb9e4f7dfc3185d7
+ 6b
+END:VEVENT
+BEGIN:VEVENT
+UID:6b36339b11f705f362ce139c7deda1f2d43caa18@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:Comedyflash – Stand-up mit Berliner Szene-Flair
+LOCATION:The Vault Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/stand-up-mit-
+ berliner-szene-flair-comedyflash-the-vault-kassel-294475/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2510f8ef28b2aeeb9ceaa73f34cc6914dfa089b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:Reis Against The Spülmachine - Tourlaub
+LOCATION:Kulturzentrum FÄRBEREI\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ad5d953cf5b01dff06bf981e8e972e
+ 77
+END:VEVENT
+BEGIN:VEVENT
+UID:533e441be49cba63af4ec1f8ce1518b1bd3019e8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T180000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292135/
+END:VEVENT
+BEGIN:VEVENT
+UID:a84376e3fe3d86480b023bbe6b12ad0b4d289107@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T140000Z
+SUMMARY:Sprossenweise – Die Auftrittsgruppe zeigt ihr Programm – Circ
+ us Rambazotti
+LOCATION:Circus Rambazotti\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/sprossenweise
+ -die-auftrittsgruppe-zeigt-ihr-programm-circus-rambazotti-circus-rambazot
+ ti-kassel-281822/
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8fe55588d076ec33b894d5d03de9d691b3eaf7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T160000Z
+SUMMARY:Ingo Oschmann – WOW Varieté Kassel 2027 – Zusatztermin
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/wow-variet-ka
+ ssel-2027-zusatztermin-ingo-oschmann-anthroposophisches-zentrum-kassel-ev
+ -kassel-293849/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ac407fa0efdf9776d1245a384ff4f749ea0593@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T170000Z
+SUMMARY:RACHE – FARN Kollektiv
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rache-farn-ko
+ llektiv-tif-theater-im-fridericianum-kassel-292848/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7decd53206907b0947ae15dab09ac6c8e5e989c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T170000Z
+SUMMARY:Tanzwerkstatt Kassel präsentiert: Human
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tanzwerkstatt
+ -kassel-praesentiert-human-interim-des-staatstheater-kassel-kassel-292136
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:dcfd26591061e799df9afb3d572202dd61dee0ef@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270225T190000Z
+SUMMARY:Ralf Bauer – Das Lächeln am Fuße der Leiter
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/ralf-bauer/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9af7d6376017af1b6961debcc76bbe1853d108d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T180000Z
+SUMMARY:Männerschnupfen – 10 Jahre Jubiläumsshow – Eva Sieger\, Pet
+ er Buchenau
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/maennerschnup
+ fen-10-jahre-jubilaeumsshow-eva-sieger-peter-buchenau-waldgaststaette-hoh
+ es-gras-282223/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c07d08fdce5d5b0deddbd17839e3459287002a7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282174/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f249893a723ef891fd30be6d0261366a026a9f3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T170000Z
+SUMMARY:Spring Awakening – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/spring-awaken
+ ing-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292195/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6cd36547ba8914fc1ee44c75f5a6d032252d5ff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282175/
+END:VEVENT
+BEGIN:VEVENT
+UID:904cdfa87a65802dd985e11e60d115e7dae5e756@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T183000Z
+SUMMARY:Elephant\, Elefant\, 大象 // tHE bAD - Doppeltanzabend von Yi-C
+ hun Liu und Hofesh Shechter
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/elephant-elef
+ ant-the-bad-doppeltanzabend-von-yi-chun-liu-und-hofesh-shechter-schauspie
+ lhaus-staatstheater-kassel-kassel-275889/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b0ea8218080c030b698bbf0440d48dd826400f2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T183000Z
+SUMMARY:Michael von Zalejski\, Lars Wätzold – Die Comedy-Company
+LOCATION:Kaffee Rösterei Kühn & Carter\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-comedy-co
+ mpany-michael-von-zalejski-lars-waetzold-kaffee-roesterei-kuehn-carter-29
+ 0695/
+END:VEVENT
+BEGIN:VEVENT
+UID:9acbeb26c8f5f1622572e4da5453653964a92aac@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270228T150000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292126/
+END:VEVENT
+BEGIN:VEVENT
+UID:4127ec2ce8d4ea2f5fd56719c68c90eda7fab244@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270301T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267853/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e7cc545be117a72c7a40ed953d74c606d103d3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270302T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267854/
+END:VEVENT
+BEGIN:VEVENT
+UID:cadec66ec9b13d967e7e2b027d4c8f7a2c283527@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267855/
+END:VEVENT
+BEGIN:VEVENT
+UID:a885873a9f99e232e196b568cd28ca38591336e7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T190000Z
+SUMMARY:Jan van Weyde - Immer Weyder
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/immer-weyder-
+ jan-van-weyde-philipp-scheidemann-haus-kassel-282225/
+END:VEVENT
+BEGIN:VEVENT
+UID:25a8f94745271dcd63ecf234d619622cbacd58e7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T180000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292198/
+END:VEVENT
+BEGIN:VEVENT
+UID:46661d480d83ed144d0881d066d35c2810a96981@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270306T180000Z
+SUMMARY:Unfinished Requiem_in the Gut of Humanity – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-292127/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c90eca32d4aff347c982a8965670fb720756383@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T170000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292201/
+END:VEVENT
+BEGIN:VEVENT
+UID:bac40d676b74b1ada7ca507b76cf89ed5f78f515@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270308T180000Z
+SUMMARY:Der feurige Engel – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-feurige-e
+ ngel-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292128/
+END:VEVENT
+BEGIN:VEVENT
+UID:37b0c8e10bdde69633bd9b1f9310a8016371b7ca@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270308T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267856/
+END:VEVENT
+BEGIN:VEVENT
+UID:206626844f1877a1bde745b410bf12578f64ec5e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270309T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267857/
+END:VEVENT
+BEGIN:VEVENT
+UID:1192edfa3314151beefb9e47e4532aa0b3160683@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270309T190000Z
+SUMMARY:Samuel Sibilski – Platzhirsch!
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/platzhirsch-s
+ amuel-sibilski-philipp-scheidemann-haus-282227/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c593bc182485058677e9a4e6c5113eda68eb1db@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270310T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267858/
+END:VEVENT
+BEGIN:VEVENT
+UID:71a90c1f58eab9a3e7b06d8e04af8861d8966a60@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270311T180000Z
+SUMMARY:Kriminal Dinner: Das Musical Dinner – Das Kriminal Dinner
+LOCATION:Zum Goldenen Lauch\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-das-musical-dinner-das-kriminal-dinner-zum-goldenen-lauch-kassel-27162
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:39d1cc31d595ff9c769438f4a7f579beb27de8c7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270311T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282176/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3198687e8397cd354662c874f1c4a9afe8691fd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270311T190000Z
+SUMMARY:Simon Stäblein – Absolute Frechheit
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/absolute-frec
+ hheit-simon-staeblein-philipp-scheidemann-haus-282231/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b1fe5cfdb5aca9263de1c0c43aa8cf33bd10cdf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T180000Z
+SUMMARY:Mario Barth – Männer sind nichts ohne die Frauen
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/maenner-sind-
+ nichts-ohne-die-frauen-mario-barth-probonio-arena-kassel-269265/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a4c5402648dd2c79933b539252e16401837658@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282177/
+END:VEVENT
+BEGIN:VEVENT
+UID:410ebca40ba99bb24939f66deb0a2e7ca8cc3258@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T190000Z
+SUMMARY:Simon Stäblein – Absolute Frechheit
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/absolute-frec
+ hheit-simon-staeblein-philipp-scheidemann-haus-282232/
+END:VEVENT
+BEGIN:VEVENT
+UID:79f8cc84b0d59fb43a24ecc6b5a764d964d7dc48@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T180000Z
+SUMMARY:Der feurige Engel - Oper von Sergej Prokofjew
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-feurige-e
+ ngel-oper-von-sergej-prokofjew-interim-des-staatstheater-kassel-kassel-27
+ 5892/
+END:VEVENT
+BEGIN:VEVENT
+UID:165707ca676752eb439100aaa6873fa82b628945@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282178/
+END:VEVENT
+BEGIN:VEVENT
+UID:c239ca00cf2aa9743d1a80dbd6b7e5436dec6d30@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T150000Z
+SUMMARY:stein auf stein – Premiere – theater monteure
+LOCATION:Kulturhaus Dock 4\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/stein-auf-ste
+ in-premiere-theater-monteure-kulturhaus-dock-4-281790/
+END:VEVENT
+BEGIN:VEVENT
+UID:33a91056af034b0eab75c4c16aff7a8e71589c3f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T170000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282179/
+END:VEVENT
+BEGIN:VEVENT
+UID:27020b33ad38d9e0b0515c5af2db6710561c449c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T180000Z
+SUMMARY:Unfinished Requiem_in the Gut of Humanity – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-292202/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b372d02655339de6aa9c550cbe7e277a6319906@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270316T100000Z
+SUMMARY:Spring Awakening – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/spring-awaken
+ ing-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292141/
+END:VEVENT
+BEGIN:VEVENT
+UID:6cb6bd89853d24df178f9e193672b51a436bcd01@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270316T170000Z
+SUMMARY:Spring Awakening – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/spring-awaken
+ ing-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292141/
+END:VEVENT
+BEGIN:VEVENT
+UID:360b22df59075ccd1f3db5bcad3a8a91d8b20905@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270316T183000Z
+SUMMARY:Fire of Georgia - Royal National Ballet
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/fire-of-georg
+ ia-royal-national-ballet-anthroposophisches-zentrum-kassel-ev-288214/
+END:VEVENT
+BEGIN:VEVENT
+UID:04744c7221eff340d8029494f9d9f02ae6cd2cb6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270317T180000Z
+SUMMARY:Elias – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/elias-staatst
+ heater-kassel-interim-des-staatstheater-kassel-kassel-292143/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2779cfe7d3c7d6c24e28d8d648981f505756e93@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270318T180000Z
+SUMMARY:Unfinished Requiem_in the Gut of Humanity – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unfinished-re
+ quiemin-the-gut-of-humanity-tanzkassel-interim-des-staatstheater-kassel-k
+ assel-292138/
+END:VEVENT
+BEGIN:VEVENT
+UID:916a266075fa2806764e940a0533daa339b01c1c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270319T180000Z
+SUMMARY:Kriminal Dinner: Mord auf dem Atlantik – Das Kriminal Dinner
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-mord-auf-dem-atlantik-das-kriminal-dinner-waldgaststaette-hohes-gras-k
+ assel-271617/
+END:VEVENT
+BEGIN:VEVENT
+UID:91a955a32d3ca6c46aa815f078a442666f9d8bfb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270319T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282180/
+END:VEVENT
+BEGIN:VEVENT
+UID:b179a12ca64bb5675a108f59b053f5712738de78@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270319T191500Z
+SUMMARY:Mit den Autos schwimmen (AT) (UA) – Schauspiel Staatstheater Ka
+ ssel
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mit-den-autos
+ -schwimmen-at-ua-schauspiel-staatstheater-kassel-tif-theater-im-friderici
+ anum-kassel-292210/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c99fac1fecfd896c38c986b8c5cf9a50187a541@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T170000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292204/
+END:VEVENT
+BEGIN:VEVENT
+UID:38349c94b97c477d5ba5388f55cc672ed9a14050@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T183000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282181/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d7ba8882c69d7e572ae27012cf3cf113da70750@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T183000Z
+SUMMARY:Stück zur Zeit (UA) - von der Shieveh Theatre Company
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/stueck-zur-ze
+ it-ua-von-der-shieveh-theatre-company-schauspielhaus-staatstheater-kassel
+ -kassel-275898/
+END:VEVENT
+BEGIN:VEVENT
+UID:81a2de8f48281c25f800cb676584357f3f80e233@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270321T150000Z
+SUMMARY:Der feurige Engel – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-feurige-e
+ ngel-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292145/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d8f663bad2256d2b8a00b2a766c86677e12c367@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270321T170000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282182/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c9fba26182ccee172290de9bf3f87b70845b092@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270322T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267859/
+END:VEVENT
+BEGIN:VEVENT
+UID:e9b3ceda52db04dbcc3c12ffa67da5d73371d3b6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270323T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267860/
+END:VEVENT
+BEGIN:VEVENT
+UID:83db156fc49e37e5e5bda8c55d8957c7f1ac60fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270323T190000Z
+SUMMARY:Beat It! – Die Erfolgsshow über den King of Pop
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/beat-it-die-e
+ rfolgsshow-ueber-den-king-of-pop-stadthalle-kassel-kongress-palais-kassel
+ -kassel-281817/
+END:VEVENT
+BEGIN:VEVENT
+UID:21fc06e158bc5ed485917f09a4ff0ccf24ddfd48@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270324T180000Z
+SUMMARY:Der feurige Engel – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-feurige-e
+ ngel-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292156/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d0530aefc0e5fa005ad595982fb6ba62608e0e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270324T190000Z
+SUMMARY:Abendrot Show - Born to be Wild – Romana Reiff\, Jil Christin S
+ chulte\, Fabian Fenner\, Ryosuke Hara
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -born-to-be-wild-romana-reiff-jil-christin-schulte-fabian-fenner-ryosuke-
+ hara-bar-seibert-kassel-267861/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c7f4b491008eb060f6b6d9ed3d746f526a3326@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270324T190000Z
+SUMMARY:Best of Musicals - Highlights aus über 20 Musicals – Best of M
+ usicals - Highlights aus über 20 Musicals
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/best-of-music
+ als-highlights-aus-ueber-20-musicals-best-of-musicals-highlights-aus-uebe
+ r-20-musicals-stadthalle-kassel-kongress-palais-kassel-kassel-279399/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ddb73bbae907172fd1c9b34def549486a4c4d0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270327T180000Z
+SUMMARY:Der feurige Engel – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-feurige-e
+ ngel-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292139/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4d6158ee6145a5f5da95396605c3ebedd007fd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270328T160000Z
+SUMMARY:L’elisir d’amore – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lelisir-damor
+ e-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292140/
+END:VEVENT
+BEGIN:VEVENT
+UID:24550511ef346f9722b201a961ea5cbba11fc93d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270401T173000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282183/
+END:VEVENT
+BEGIN:VEVENT
+UID:96f8b88e1e8fd967c5dd1c0c8e103e1b0cef54e8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270402T173000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282184/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7aace42fc0f116ea10963d85764274872c3849c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T170000Z
+SUMMARY:Klassik meets Breakdance – Breakin’ Mozart\, DDC – Danceflo
+ or Destruction Crew
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/klassik-meets
+ -breakdance-breakin-mozart-ddc-dancefloor-destruction-crew-stadthalle-kas
+ sel-kongress-palais-kassel-282237/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd4d80b4d71e3e7e107f0df8795fda81b453472@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T173000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282185/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7df7fde4fa0dd0fe52fdb0fd549514a9eb4fc6d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T181500Z
+SUMMARY:Staatszirkus – Staatstheater Kassel
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/staatszirkus-
+ staatstheater-kassel-tif-theater-im-fridericianum-kassel-292142/
+END:VEVENT
+BEGIN:VEVENT
+UID:76e76f46bb4e1bf3183527e087e796ef255add9c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270404T160000Z
+SUMMARY:Bei Erbe Mord – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bei-erbe-mord
+ -bommforzio-goethes-postamd-kassel-282186/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfc3cc5af12b7f7d70eb926def4fed5048c6503f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270407T173000Z
+SUMMARY:Komische Nacht
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/komische-nach
+ t-bar-seibert-kassel-267892/
+END:VEVENT
+BEGIN:VEVENT
+UID:2579262d8ceaf4b5674f6fbbd9c1bb3a2f84e7db@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270410T160000Z
+SUMMARY:Böse Kinder
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/boese-kinder-
+ schauspielhaus-staatstheater-kassel-kassel-275900/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2b7db1eb9b5b4b4564e30af8b3f3b8b4474af9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270410T180000Z
+SUMMARY:Jan Preuß – Baueckenverbot
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/baueckenverbo
+ t-jan-preuss-philipp-scheidemann-haus-kassel-270902/
+END:VEVENT
+BEGIN:VEVENT
+UID:01160f39bc2462a220c0ab11821b30f345523659@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270413T180000Z
+SUMMARY:Björn von Morgenstern – Kreisverkehrfest
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kreisverkehrf
+ est-bjoern-von-morgenstern-stadthalle-kassel-kongress-palais-kassel-28223
+ 9/
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf7fdf9bf8e767bb0453c4278ca01559f313a1a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270415T173000Z
+SUMMARY:Mord zur Lücke – Kriminalkomödie
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mord-zur-luec
+ ke-kriminalkomoedie-goethes-postamd-kassel-281927/
+END:VEVENT
+BEGIN:VEVENT
+UID:766a9efcb03b992e8874de5b867bde1911d5f0ff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T170000Z
+SUMMARY:Kriminal Dinner: Das Burlesque Dinner – Das Kriminal Dinner
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-das-burlesque-dinner-das-kriminal-dinner-waldgaststaette-hohes-gras-ka
+ ssel-271618/
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa0adace99a484366c68d9ef7d0bfc15d1e44d5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T173000Z
+SUMMARY:Mord zur Lücke – Kriminalkomödie
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mord-zur-luec
+ ke-kriminalkomoedie-goethes-postamd-kassel-281928/
+END:VEVENT
+BEGIN:VEVENT
+UID:10f06007c856f35417c5b819624f5c737557b8d8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270417T173000Z
+SUMMARY:Mord zur Lücke – Kriminalkomödie
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mord-zur-luec
+ ke-kriminalkomoedie-goethes-postamd-kassel-281929/
+END:VEVENT
+BEGIN:VEVENT
+UID:1edb5c35bbdee7531676cca57dbcb4849faf6d5f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270418T160000Z
+SUMMARY:Mord zur Lücke – Kriminalkomödie
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mord-zur-luec
+ ke-kriminalkomoedie-goethes-postamd-kassel-281930/
+END:VEVENT
+BEGIN:VEVENT
+UID:877e66cfdaa8de8a83810184781d7f7662bd8d31@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270419T170000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292148/
+END:VEVENT
+BEGIN:VEVENT
+UID:95afe5579988587b9366a2af697f04a4e76a8efe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270419T170000Z
+SUMMARY:Massachusetts – Bee Gees Musical – The Italian Bee Gees – T
+ he Italian Bee Gees
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/massachusetts
+ -bee-gees-musical-the-italian-bee-gees-the-italian-bee-gees-stadthalle-ka
+ ssel-kongress-palais-kassel-kassel-270916/
+END:VEVENT
+BEGIN:VEVENT
+UID:3850d12f8958e7bde6ff1a98f30e8f84787cfe84@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270419T180000Z
+SUMMARY:Massachusetts – Bee Gees Musical – The Italian Bee Gees – T
+ he Italian Bee Gees
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/massachusetts
+ -bee-gees-musical-the-italian-bee-gees-the-italian-bee-gees-stadthalle-ka
+ ssel-kongress-palais-kassel-kassel-270916/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b47bd45bba0956d8a8aff1e765225a2439a7e87@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T170000Z
+SUMMARY:Kriminal Dinner: Der letzte Joint der Marie Juana – Das Krimina
+ l Dinner
+LOCATION:Zum Goldenen Lauch\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-der-letzte-joint-der-marie-juana-das-kriminal-dinner-zum-goldenen-lauc
+ h-kassel-271628/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b04c648d3b460e06f08da5f6ad2951ea4668120@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T173000Z
+SUMMARY:Toni und Max Uthoff – Einer zuviel
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/einer-zuviel-
+ toni-und-max-uthoff-anthroposophisches-zentrum-kassel-ev-277645/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7944648e76e5bbf9cb5f3bcad2607ffa59b2425@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T150000Z
+SUMMARY:Die Zauberfiedel – Märchensingspiel – Lichtraum-Theater
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-zauberfie
+ del-maerchensingspiel-lichtraum-theater-goethes-postamd-kassel-281931/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b64af61d0de0378a3e0f21eddc562dbd0143383@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T170000Z
+SUMMARY:SIE – Theaterperformance
+LOCATION:Kulturhaus Dock 4\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/sie-theaterpe
+ rformance-kulturhaus-dock-4-290656/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b8aedda8d3689156e6cf6c03d9b1fb9024c6d22@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T180000Z
+SUMMARY:Helene Bockhorst – Lebefrau
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lebefrau-hele
+ ne-bockhorst-philipp-scheidemann-haus-kassel-270904/
+END:VEVENT
+BEGIN:VEVENT
+UID:eaddbe7a2b383cfab0113c4230f89dab59a790ed@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T150000Z
+SUMMARY:Die Zauberfiedel – Märchensingspiel – Lichtraum-Theater
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-zauberfie
+ del-maerchensingspiel-lichtraum-theater-goethes-postamd-kassel-281932/
+END:VEVENT
+BEGIN:VEVENT
+UID:f72fb484a7cdf27cea20077534120b5fb4c992d2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T170000Z
+SUMMARY:Der Brand (UA) - Dokumentarisches Musiktheater von Julia Mihály 
+ und Sina Ahlers
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ dokumentarisches-musiktheater-von-julia-mihly-und-sina-ahlers-interim-des
+ -staatstheater-kassel-kassel-275902/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa08b9e25e74d84fbc3f1660828d06b1ee979b1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T170000Z
+SUMMARY:SIE – Theaterperformance
+LOCATION:Kulturhaus Dock 4\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/sie-theaterpe
+ rformance-kulturhaus-dock-4-290657/
+END:VEVENT
+BEGIN:VEVENT
+UID:76b466904c946685d3eb08d8111c642344cce3be@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T173000Z
+SUMMARY:Ilja Richter – Der Ansager einer Stripteasenummer gibt nicht au
+ f
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.theaterstuebchen.de/event/ilja-richter/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d7db7a30a7c30f309302b1d40c52ba6e677c4ce@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270426T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267862/
+END:VEVENT
+BEGIN:VEVENT
+UID:53d59bc567c0d3265c4ee0f6425a679543822a23@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270427T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267863/
+END:VEVENT
+BEGIN:VEVENT
+UID:03a2816e1e15d829a57cf1916fcdc05c51d6d691@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270427T180000Z
+SUMMARY:NightWash Live
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/nightwash-liv
+ e-philipp-scheidemann-haus-282245/
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe7da14472d10f2de22a525faf8da1e52fe2c69@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270428T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267864/
+END:VEVENT
+BEGIN:VEVENT
+UID:33e3860c37dd26f30b26c6dc851fe4713f3cae11@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270430T170000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292158/
+END:VEVENT
+BEGIN:VEVENT
+UID:81149b9c2724a79e077d8a7b53c94226ed2bd3f0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270501T173000Z
+SUMMARY:Chorprobe – Eine Farce mit Musik – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/chorprobe-ein
+ e-farce-mit-musik-bommforzio-goethes-postamd-kassel-282187/
+END:VEVENT
+BEGIN:VEVENT
+UID:8396569cdd4d52a2a8f079eb949a0066970702ad@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270502T140000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292131/
+END:VEVENT
+BEGIN:VEVENT
+UID:884ef9f311772cf65e1ce420ef814f334616c556@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270504T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267866/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3b75f824c03aaabde613270e8ec6a7f434fdfa@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270504T180000Z
+SUMMARY:DOD – Gerd Dudenhöffer spielt Heinz Becker
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/dod-gerd-dude
+ nhoeffer-spielt-heinz-becker-stadthalle-kassel-kongress-palais-kassel-282
+ 246/
+END:VEVENT
+BEGIN:VEVENT
+UID:df3e3673795e9e72f7c8c933cd073ec9901f8231@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270505T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267867/
+END:VEVENT
+BEGIN:VEVENT
+UID:eafc61d6e6ab240a04a8683eef77a45328e9a746@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270506T173000Z
+SUMMARY:Chorprobe – Eine Farce mit Musik – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/chorprobe-ein
+ e-farce-mit-musik-bommforzio-goethes-postamd-kassel-282188/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b46f88788c65a0b8167ed06dd48d7324d7256d6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270507T150000Z
+SUMMARY:Mapping Community - Spielclubs+ für alle ab 8 Jahren
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mapping-commu
+ nity-spielclubs-fuer-alle-ab-8-jahren-tif-theater-im-fridericianum-kassel
+ -275904/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd777a8870b6939937ecb1f5703e19159516f1de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270507T173000Z
+SUMMARY:Chorprobe – Eine Farce mit Musik – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/chorprobe-ein
+ e-farce-mit-musik-bommforzio-goethes-postamd-kassel-282189/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f88f15d89710fafade5a21c8449434b1313bff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270508T170000Z
+SUMMARY:Jupiter - Tanzabend von Lander Patrick
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanza
+ bend-von-lander-patrick-interim-des-staatstheater-kassel-kassel-275905/
+END:VEVENT
+BEGIN:VEVENT
+UID:73381c2e6d2a21b24a2ef58a66cd67f699184875@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270508T173000Z
+SUMMARY:Chorprobe – Eine Farce mit Musik – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/chorprobe-ein
+ e-farce-mit-musik-bommforzio-goethes-postamd-kassel-282190/
+END:VEVENT
+BEGIN:VEVENT
+UID:acce323ae400ccc714e3e6caddd9d6ad07c6d228@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270509T160000Z
+SUMMARY:Chorprobe – Eine Farce mit Musik – Bommforzio
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/chorprobe-ein
+ e-farce-mit-musik-bommforzio-goethes-postamd-kassel-282191/
+END:VEVENT
+BEGIN:VEVENT
+UID:d27d052032501370d2cd4fe6ca48f3dd1457c454@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270516T170000Z
+SUMMARY:Jupiter – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanzk
+ assel-interim-des-staatstheater-kassel-kassel-292203/
+END:VEVENT
+BEGIN:VEVENT
+UID:f16227580e255e48a87bab9938d345cefcf87328@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270517T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267868/
+END:VEVENT
+BEGIN:VEVENT
+UID:cbbd8bb2597e4f8c5da2242b7d60c8948074cd6e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270518T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267869/
+END:VEVENT
+BEGIN:VEVENT
+UID:84fcf747db3df6197c84356e89976ebe9aaaf213@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270519T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267870/
+END:VEVENT
+BEGIN:VEVENT
+UID:95b9e5779f779e2e8487424b97f1e8ec9f3b2585@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270520T170000Z
+SUMMARY:Kriminal Dinner: Der letzte Joint der Marie Juana – Das Krimina
+ l Dinner
+LOCATION:Zum Goldenen Lauch\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-der-letzte-joint-der-marie-juana-das-kriminal-dinner-zum-goldenen-lauc
+ h-kassel-271629/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5f37dde24ee1aded5fc2d00bc08082430abd43f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270522T173000Z
+SUMMARY:Was bisher geschah (UA) - von Milan Peschel und Ensemble
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/was-bisher-ge
+ schah-ua-von-milan-peschel-und-ensemble-schauspielhaus-staatstheater-kass
+ el-kassel-275906/
+END:VEVENT
+BEGIN:VEVENT
+UID:e92d7aad4a18635813e76584ebcdd83b6aee4e22@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270522T180000Z
+SUMMARY:Rocket Man – Das Elton John Biopical
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rocket-man-da
+ s-elton-john-biopical-stadthalle-kassel-kongress-palais-kassel-281933/
+END:VEVENT
+BEGIN:VEVENT
+UID:9941b17eb62a22fba46bd3663810b83e4b9a27fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270524T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267871/
+END:VEVENT
+BEGIN:VEVENT
+UID:e92258bb95871940e28f1673cbd57c160ff8814d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270525T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267872/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d86e91504511f428cff6cc939bf01b20152b678@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270526T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267873/
+END:VEVENT
+BEGIN:VEVENT
+UID:1a03073f96f024579cd2616c2c264d44cbdefb87@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270528T181500Z
+SUMMARY:Prisma Bros (UA) - von Heinz Helle
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/prisma-bros-u
+ a-von-heinz-helle-tif-theater-im-fridericianum-kassel-275907/
+END:VEVENT
+BEGIN:VEVENT
+UID:e49905a14e92a9bd4a9b32c837d9d27469a1a956@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270529T170000Z
+SUMMARY:Uncharted Triptychon (UA) - Musiktheater von Alexander Eisenach u
+ nd Beni Brachtel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-musiktheater-von-alexander-eisenach-und-beni-brachtel-interim-
+ des-staatstheater-kassel-kassel-275908/
+END:VEVENT
+BEGIN:VEVENT
+UID:d730be1de44d9498a493d254dc868c98ace52e60@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270530T180000Z
+SUMMARY:Jupiter – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanzk
+ assel-interim-des-staatstheater-kassel-kassel-292197/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4371f89aee7e86feb5cf5052284c315cf4b2b93@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270601T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92205/
+END:VEVENT
+BEGIN:VEVENT
+UID:613cac1f66a0a48fc4342c90b4354d60696cff8e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270603T170000Z
+SUMMARY:Jupiter – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanzk
+ assel-interim-des-staatstheater-kassel-kassel-292133/
+END:VEVENT
+BEGIN:VEVENT
+UID:871865455b9d8708dd8bd45cd89a5ce3554ffc4b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270604T170000Z
+SUMMARY:Das Kriminal Dinner - Krimidinner: Hauptkommissar Schröder ermit
+ telt
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-hauptkommissar-schroeder-ermittelt-das-kriminal-dinner-waldgaststaette
+ -hohes-gras-kassel-271619/
+END:VEVENT
+BEGIN:VEVENT
+UID:feb1ee45b3f2db475462e5cec3280f07dd4f1e3d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270606T170000Z
+SUMMARY:Jupiter – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanzk
+ assel-interim-des-staatstheater-kassel-kassel-292151/
+END:VEVENT
+BEGIN:VEVENT
+UID:e76aff5c27e8f6bd3686109fc72343cc05d8dac6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270607T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267874/
+END:VEVENT
+BEGIN:VEVENT
+UID:07efd50aa3d02f13cfb1de17cd0b96eafdeba4c8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270608T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267875/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bdf8175e291ea3473a6ffa484106a7342b269e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270609T180000Z
+SUMMARY:Abendrot Show - Eis am Stiel – Romana Reiff\, Sven Winkel\, Urb
+ an Beyer\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -eis-am-stiel-romana-reiff-sven-winkel-urban-beyer-verena-piwonka-bar-sei
+ bert-kassel-267876/
+END:VEVENT
+BEGIN:VEVENT
+UID:8db8af42704c8c25aef13865131b843b21afa14e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270610T170000Z
+SUMMARY:Jupiter – TANZ_KASSEL
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jupiter-tanzk
+ assel-interim-des-staatstheater-kassel-kassel-292161/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7666f39d80db1510056c3a6b6260256e1ce7fc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270611T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92168/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e8bbab0ae1a8df4d45fbeeac7f568090962460@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270611T173000Z
+SUMMARY:TRUTZ – Schauspiel Staatstheater Kassel
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/trutz-schausp
+ iel-staatstheater-kassel-schauspielhaus-staatstheater-kassel-kassel-29216
+ 6/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c9ec621f3b593ecbdee3734ea00d9a0aea8978@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270612T170000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292134/
+END:VEVENT
+BEGIN:VEVENT
+UID:74adb39f9528fc87970abc4f2e99a98170d99178@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270613T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92152/
+END:VEVENT
+BEGIN:VEVENT
+UID:4ee11a2cdf15cc0dabd6185fb8bc6210b6855b2b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270616T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92162/
+END:VEVENT
+BEGIN:VEVENT
+UID:67d82c675c3a7d6e6ca57b63b65ca28641d9a1fd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270619T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92163/
+END:VEVENT
+BEGIN:VEVENT
+UID:bbdb8c936004d56d1793ff1526ce9ab768d57865@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270623T170000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292169/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f9fccf1138a8f27cd835e4408818ac1b64603de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270624T181500Z
+SUMMARY:Premiere: Let’s Talk About Momentum – TANZ_KASSEL
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/premiere-lets
+ -talk-about-momentum-tanzkassel-tif-theater-im-fridericianum-kassel-28146
+ 5/
+END:VEVENT
+BEGIN:VEVENT
+UID:5be71c7ca083a0cf84cfc659932e9042e235b4de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270625T170000Z
+SUMMARY:Der Brand (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-brand-ua-
+ staatstheater-kassel-interim-des-staatstheater-kassel-kassel-292154/
+END:VEVENT
+BEGIN:VEVENT
+UID:4160b394da12a5682ed25676f04e39a32b35b12f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270626T170000Z
+SUMMARY:Uncharted Triptychon (UA) – Staatstheater Kassel
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uncharted-tri
+ ptychon-ua-staatstheater-kassel-interim-des-staatstheater-kassel-kassel-2
+ 92164/
+END:VEVENT
+BEGIN:VEVENT
+UID:ea8e7dcdb76fc23642839e4cb79045cfa7bd6ee4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270806T170000Z
+SUMMARY:Das Kriminal Dinner - Krimidinner: Testament à la Carte
+LOCATION:Waldgaststätte Hohes Gras\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kriminal-dinn
+ er-testament-la-carte-das-kriminal-dinner-waldgaststaette-hohes-gras-kass
+ el-271620/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5807b77063cbbb9e8dd9a74e2ac9fe1b583be1e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270905T170000Z
+SUMMARY:Sascha Grammel – Warum denn nich?
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/warum-denn-ni
+ ch-sascha-grammel-probonio-arena-282252/
+END:VEVENT
+BEGIN:VEVENT
+UID:125403ab54a6c536bbd1304fdb49128873fdd0b9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270910T180000Z
+SUMMARY:Die Ehe – eine feindliche Übernahme – Elena Uhlig\, Fritz Ka
+ rl
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-ehe-eine-
+ feindliche-uebernahme-elena-uhlig-fritz-karl-stadthalle-kassel-kongress-p
+ alais-kassel-289098/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6ec759137d04f5f65db985bbb810920bf9e1743@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270913T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267877/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab08a56193e989fbfd3e4dd6adbdec8afdd9746f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270914T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267878/
+END:VEVENT
+BEGIN:VEVENT
+UID:36fd8605293182ab136e2d0b5ab0f10542432ce0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270915T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267879/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b0fad3286e1b447aea6c48c832d23ca93cfecc2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270920T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267880/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfa43347efe53df64087a7b1c5ac0433f1ee69ed@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270921T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267881/
+END:VEVENT
+BEGIN:VEVENT
+UID:09ed627d397605307ddcd9f936824268217f0197@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270922T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267882/
+END:VEVENT
+BEGIN:VEVENT
+UID:1dbc35150789e568f288a695402251605d0c54fe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270927T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267883/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e27331bf832870cbd2e0d2c28269e893755418f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270928T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267884/
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb237f18d7e32e4120db97527a47aa1323a0088@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270929T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267885/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b02f5837dc3559cb5fee28c31474c2a1306a87a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271004T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267886/
+END:VEVENT
+BEGIN:VEVENT
+UID:237d72540635260adc098889665e7527f40778b1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271005T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267887/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4322c10e27704962686e88b507edddcc14ee29@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271006T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267888/
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd26fcdf9884a39d0cf4d1d0980fe9d7a035d66@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271008T173000Z
+SUMMARY:Die Einladung – Theater nach Sebastian Fitzek
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-einladung
+ -theater-nach-sebastian-fitzek-stadthalle-kassel-kongress-palais-kassel-2
+ 82255/
+END:VEVENT
+BEGIN:VEVENT
+UID:57d250bad07523682df2214877e72da5d05a6ec4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271009T123000Z
+SUMMARY:Die Einladung – Theater nach Sebastian Fitzek
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-einladung
+ -theater-nach-sebastian-fitzek-stadthalle-kassel-kongress-palais-kassel-2
+ 82257/
+END:VEVENT
+BEGIN:VEVENT
+UID:169e639f169015ca1a5735e2fade43e7592063fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271009T173000Z
+SUMMARY:Die Einladung – Theater nach Sebastian Fitzek
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-einladung
+ -theater-nach-sebastian-fitzek-stadthalle-kassel-kongress-palais-kassel-2
+ 82257/
+END:VEVENT
+BEGIN:VEVENT
+UID:984d60e6d9c90c520d0036b06b7c835e7a05a6f5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271011T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267889/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a6129ae80e26791e7f909534af0654a1300302c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271012T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267890/
+END:VEVENT
+BEGIN:VEVENT
+UID:be8df4d190b0d60ba2b0b273f943f614c1e3fced@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271013T180000Z
+SUMMARY:Abendrot Show - I need a Hero – Romana Reiff\, Jessica Krüger\
+ , Alina Umbach\, Annemarie Reuter
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -i-need-a-hero-romana-reiff-jessica-krueger-alina-umbach-annemarie-reuter
+ -bar-seibert-kassel-267891/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e8aec090e0cc19d0b55248b416c5718d365b244@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271015T173000Z
+SUMMARY:Hairspray – Das Musical
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/hairspray-das
+ -musical-stadthalle-kassel-kongress-palais-kassel-282261/
+END:VEVENT
+BEGIN:VEVENT
+UID:7081630b37b14508890eae236621dc4c56a0bf0a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271016T180000Z
+SUMMARY:Abdul Kader Chahin – Abdul Kader Chahin - Ehrenlos
+LOCATION:Kulturzentrum Schlachthof Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ehrenlos-abdu
+ l-kader-chahin-kulturzentrum-schlachthof-kassel-kassel-291825/
+END:VEVENT
+BEGIN:VEVENT
+UID:62daa98caec433d68ddf09cd687d67a15d1bf440@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271017T120000Z
+SUMMARY:Das Musical! – Conni
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/das-musical-c
+ onni-philipp-scheidemann-haus-kassel-269988/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ef44470a6478fef28d0ae65348124f70557fe18@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271022T180000Z
+SUMMARY:Özcan Cosar – VIP
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/vip-oezcan-co
+ sar-probonio-arena-275215/
+END:VEVENT
+BEGIN:VEVENT
+UID:01ecf4a85c7582f048812a4fa0af129211cf7b6f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271023T180000Z
+SUMMARY:Till Reiners – Das ist alles Teil der Arena-Show
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/das-ist-alles
+ -teil-der-arena-show-till-reiners-probonio-arena-289695/
+END:VEVENT
+BEGIN:VEVENT
+UID:30d4aef719b55325e32807e6a31ee69e7b80836f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271028T170000Z
+SUMMARY:La Petite Détective – Immersives Dinner – 3D Krimidinner
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/la-petite-dte
+ ctive-immersives-dinner-3d-krimidinner-herkules-panorama-289265/
+END:VEVENT
+BEGIN:VEVENT
+UID:07304f2594ac0878b951dee64800b1c2a7c680d9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271028T173000Z
+SUMMARY:Olaf Schubert und seine Freunde – Jetzt oder now!
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/olaf-schubert
+ -seine-freunde-jetzt-oder-now-olaf-schubert-probonio-arena-kassel-275216/
+END:VEVENT
+BEGIN:VEVENT
+UID:77afc5c9cfb33d749e883dd5a992e3e199c25218@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271029T170000Z
+SUMMARY:La Petite Détective – Immersives Dinner – 3D Krimidinner
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/la-petite-dte
+ ctive-immersives-dinner-3d-krimidinner-herkules-panorama-289266/
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c7f217fe77a6b61b4ed1f51130a8a3fcadaa74@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271030T170000Z
+SUMMARY:La Petite Détective – Immersives Dinner – 3D Krimidinner
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/la-petite-dte
+ ctive-immersives-dinner-3d-krimidinner-herkules-panorama-289267/
+END:VEVENT
+BEGIN:VEVENT
+UID:04825a6f8eff0e4c1b96b751db5c7b0715c65e5d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271031T160000Z
+SUMMARY:La Petite Détective – Immersives Dinner – 3D Krimidinner
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/la-petite-dte
+ ctive-immersives-dinner-3d-krimidinner-herkules-panorama-289268/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ebbf4d558aac3ce3fbba76506e3a9c6aa9d5854@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271105T183000Z
+SUMMARY:Frieda Braun – Ausgeheckt
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ausgeheckt-fr
+ ieda-braun-anthroposophisches-zentrum-kassel-ev-kassel-277647/
+END:VEVENT
+BEGIN:VEVENT
+UID:ef172742c0417c62ba0e2ac2281def9dc3c9632c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271105T193000Z
+SUMMARY:Salim Samatou - Cancel Culture
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/salim-samatou
+ -cancel-culture-philipp-scheidemann-haus-290129/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5f7e1442377377f118da1a07af2bbc0052bc801@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271106T170000Z
+SUMMARY:Frieda Braun – Ausgeheckt
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ausgeheckt-fr
+ ieda-braun-anthroposophisches-zentrum-kassel-ev-kassel-277648/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4281b3ea55a5420d44bdaf771a337eb1782e75a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271106T190000Z
+SUMMARY:Eheberatung – Keiner hat gesagt\, dass du ausziehen sollst! –
+  Anna Loos und Jan Josef Liefers
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/eheberatung-k
+ einer-hat-gesagt-dass-du-ausziehen-sollst-anna-loos-und-jan-josef-liefers
+ -stadthalle-kassel-kongress-palais-kassel-kassel-293428/
+END:VEVENT
+BEGIN:VEVENT
+UID:47981a340b7fcf733d498762f2f48f77bc8f7df0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271106T190000Z
+SUMMARY:Stefan Schöttler - Einfach ma' machen
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/einfach-ma-ma
+ chen-stefan-schoettler-philipp-scheidemann-haus-kassel-277642/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e730d1a46de284a54d05ffd75224ffc4dacd7fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271128T180000Z
+SUMMARY:Osan Yaran – Wollen wir beginnen?
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/wollen-wir-be
+ ginnen-osan-yaran-stadthalle-kassel-kongress-palais-kassel-kassel-282264/
+END:VEVENT
+BEGIN:VEVENT
+UID:de6fd57a34664881ad9913e87aa886435fe79330@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271129T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279823/
+END:VEVENT
+BEGIN:VEVENT
+UID:9bcb00227b71b360c558bb95d3430031b71a12b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271130T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279824/
+END:VEVENT
+BEGIN:VEVENT
+UID:34b9bc1de6a95c30a596a274e65cfd2d8fc355f9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271201T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279825/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7595cea1c1d12052acd41d98356d7637068c60@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271206T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279826/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2c9088583013014290678a20fd49d5c447a53c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271207T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279827/
+END:VEVENT
+BEGIN:VEVENT
+UID:02abc284d40b633e138bb0c147d9e876ffbf20d9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271208T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279828/
+END:VEVENT
+BEGIN:VEVENT
+UID:12ab8a8dd676612a33b8e85324c88131f3bfa7d0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271211T190000Z
+SUMMARY:Joab Nist – Notes of Berlin
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/notes-of-berl
+ in-joab-nist-philipp-scheidemann-haus-kassel-277643/
+END:VEVENT
+BEGIN:VEVENT
+UID:dcfe1f96bb44ca6b22fa833c004f769bb3551931@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271213T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279829/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8901994ab4074b55987d7d5b1b935f289664e3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271214T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279830/
+END:VEVENT
+BEGIN:VEVENT
+UID:d50c6e9e4405ddbb6d94160ce9f5d8cc38fe1be2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271215T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279831/
+END:VEVENT
+BEGIN:VEVENT
+UID:e20e11d5f598b395c8e18a277468d07610adc378@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271215T190000Z
+SUMMARY:Comedyflash – Comedynation – die Stand-up-Comedy-Show
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/comedynation-
+ die-stand-up-comedy-show-comedyflash-philipp-scheidemann-haus-294333/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e90d530a0809e79cc6f14dc3a4c6c97f9278d3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271219T180000Z
+SUMMARY:Eine Weihnachtsgeschichte – Das Musical
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/eine-weihnach
+ tsgeschichte-stadthalle-kassel-kongress-palais-kassel-kassel-291621/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e825a2d0262cbcc1df985e31fe7094d829f08af@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271220T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279832/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e875b6b70db777b41e011532c6d4330fc2c866e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271221T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279833/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b2f0ef1c3121fc5963064bd2ed87bf279186eff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271222T190000Z
+SUMMARY:Abendrot Show - The Gatsby Girls – Romana Reiff\, Michelle Garc
+ ia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abendrot-show
+ -the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte-veren
+ a-piwonka-bar-seibert-279834/
+END:VEVENT
+BEGIN:VEVENT
+UID:7cbda97c33e3f7b9dfca2129ad4d7859f6a4c807@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271231T200000Z
+SUMMARY:Silvester Gala 2027 - The Gatsby Girls – Romana Reiff\, Michell
+ e Garcia\, Jil Christin Schulte\, Verena Piwonka
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvester-gal
+ a-2027-the-gatsby-girls-romana-reiff-michelle-garcia-jil-christin-schulte
+ -verena-piwonka-bar-seibert-279835/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a44284b4ddc2b7478d3b861955bd1cb3d2ba252@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280115T190000Z
+SUMMARY:Das Phantom der Oper
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/das-phantom-d
+ er-oper-stadthalle-kassel-kongress-palais-kassel-kassel-267016/
+END:VEVENT
+BEGIN:VEVENT
+UID:3282831d30919a5a66962e9e405f64eb84a6d97f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280213T180000Z
+SUMMARY:Jan Preuß – Jetzt wird aufgeräumt
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jetzt-wird-au
+ fgeraeumt-jan-preuss-anthroposophisches-zentrum-kassel-ev-279408/
+END:VEVENT
+BEGIN:VEVENT
+UID:2675fc1689a300e9af97fc2873ff21b660a791e9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280304T140000Z
+SUMMARY:Dschungelbuch – das Musical – Theater Liberi
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/dschungelbuch
+ -das-musical-theater-liberi-stadthalle-kassel-kongress-palais-kassel-kass
+ el-289102/
+END:VEVENT
+BEGIN:VEVENT
+UID:16a05eca63fa9af8c310c6512613a8e40f18ba78@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280305T140000Z
+SUMMARY:Dschungelbuch – das Musical – Theater Liberi
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/dschungelbuch
+ -das-musical-theater-liberi-stadthalle-kassel-kongress-palais-kassel-2891
+ 03/
+END:VEVENT
+BEGIN:VEVENT
+UID:031898b3bb83d0252f40c41fcdd6d0ee97620ac5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280307T190000Z
+SUMMARY:Jan Philipp Zymny – Villain Era
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/villain-era-j
+ an-philipp-zymny-philipp-scheidemann-haus-kassel-289104/
+END:VEVENT
+BEGIN:VEVENT
+UID:43c032401f948c7ab84220067bdfc4f6b890f66e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280310T190000Z
+SUMMARY:Der Tod – Der Tod: ihr seid Geschichte!
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/der-tod-ihr-s
+ eid-geschichte-der-tod-philipp-scheidemann-haus-kassel-266922/
+END:VEVENT
+BEGIN:VEVENT
+UID:23840907cecb016c9283cc413aa3424ae2faa21f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280408T140000Z
+SUMMARY:Annis wilde Tierabenteuer – Annika Preil
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/annis-wilde-t
+ ierabenteuer-annika-preil-stadthalle-kassel-kongress-palais-kassel-283357
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:d58c238ba8a674f39cedb66d27d33a0716a345da@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280513T180000Z
+SUMMARY:Johann König – Heute ein König
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/heute-ein-koe
+ nig-johann-koenig-probonio-arena-kassel-275219/
+END:VEVENT
+END:VCALENDAR

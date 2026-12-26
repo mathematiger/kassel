@@ -1,0 +1,742 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kassel-was-los//DE
+X-WR-CALNAME:Kassel: Clubs und Partys
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:d9c53e3bf4a6248fbdf5e66fefd21187e5830059@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T170000Z
+SUMMARY:Coming Home for Xmas
+LOCATION:Joe's Garage Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/coming-home-f
+ or-xmas-joes-garage-kassel-kassel-250366/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5d82796b98263740a0ebf6a5cb52c266f4b8336@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T190000Z
+SUMMARY:Homecoming 26 • Techno • Klaudia Gawlas
+LOCATION:Frau Tanz\, Kassel
+URL:https://pretix.eu/pea/26/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e81436de86e6676cbf98f2ed6ba357263e38aee@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T210000Z
+SUMMARY:Homecoming meets Metal Inc. in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3343a2219b48c5b69f68d80d0bd6a5
+ 82
+END:VEVENT
+BEGIN:VEVENT
+UID:a17860705b43fe2789feed156fbf7b2a43782943@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T213000Z
+SUMMARY:Homecoming meets Metal Inc. in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3343a2219b48c5b69f68d80d0bd6a5
+ 82
+END:VEVENT
+BEGIN:VEVENT
+UID:796beb5ce06bfcfe57950160304248f4f9bd64e1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261224T220000Z
+SUMMARY:Xmas Deluxe – DJ Miquel Del Mare\, DJ Tim Da W.
+LOCATION:Musikpark A7\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/xmas-deluxe-d
+ j-miquel-del-mare-dj-tim-da-w-a7-musikpark-kassel-292965/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab152fed687cd6521d2887337e45fc6c2753cafb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T200000Z
+SUMMARY:Sinnlust mit Betty Ford
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:59205f90d0d15844c1ec41f4bf2d630d4860bf6f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T210000Z
+SUMMARY:Bad Santa 3
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2026-12-25-bad-santa-3
+END:VEVENT
+BEGIN:VEVENT
+UID:ac0c1a3441a0b2fb2702bdd1bb856e4c90315d3e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T180000Z
+SUMMARY:Ancha. - Noir 2026
+LOCATION:Konzept 9\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c8ccde9991fd469444cd35824f1040
+ 96
+END:VEVENT
+BEGIN:VEVENT
+UID:95505f5b03d1cb9b7d856503c7815ce00fb9b7c3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T210000Z
+SUMMARY:Kassels Disko für Erwachsene
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-5
+ 5/
+END:VEVENT
+BEGIN:VEVENT
+UID:9f21fba657ec16a3b586501d560315a9212e42bb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T210000Z
+SUMMARY:Manifest mit DJ Rasimcan
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:f4aa0316289b13a849c88b63be6b0d0ddaed86b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T220000Z
+SUMMARY:Christmas Rave mit Gregor Le Dahl
+LOCATION:Musikpark A7\, Kassel
+URL:https://www.regioactive.de/events/19131/kassel/veranstaltungen-party-
+ konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:d7db5cff0bf92e497e15b949ffe7b00d4d24c31c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T220000Z
+SUMMARY:Weihnachten mit Graf Karl
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2026-12-26-weihnachten-im-graf-karl
+END:VEVENT
+BEGIN:VEVENT
+UID:0983e2b83f91584e6b959833f80cc1c882987cb3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T170000Z
+SUMMARY:Wintergroove
+LOCATION:Siebenbergen\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/wintergroove-
+ siebenbergen-294048/
+END:VEVENT
+BEGIN:VEVENT
+UID:88c01a1de4f7648064a4d3f4a32e42757058cf18@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Silvester-Gala im Herkules Panorama – Charlie Gitanos
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvester-gal
+ a-im-herkules-panorama-charlie-gitanos-herkules-panorama-kassel-290214/
+END:VEVENT
+BEGIN:VEVENT
+UID:5cf716b5909f0831123bedca606f710c51c9b038@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T160000Z
+SUMMARY:Familien-Silvester 2026/2027
+LOCATION:Hotel Roter Kater\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/familien-silv
+ ester-2026-2027-hotel-roter-kater-290213/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a9c62aa8c106850d0cd3cc0b781375a3f1d69f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T180000Z
+SUMMARY:Kassels große Silvesterparty im Sudhaus
+LOCATION:Sudhaus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kassels-gross
+ e-silvesterparty-im-sudhaus-sudhaus-kassel-kassel-285103/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f7c1743adeb9e102b7de93cfc313b92273991d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T183000Z
+SUMMARY:Silvester 2026 im ALEX Kassel
+LOCATION:Alex Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvester-202
+ 6-im-alex-kassel-alex-kassel-kassel-290212/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b7050f7addd3111146b5e5426d08f92afce07ef@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T190000Z
+SUMMARY:Große Silvesterparty
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/grosse-silvesterparty-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f03e4a0e074be6fb47a5666c7a5437f2829e628@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T190000Z
+SUMMARY:Silvesterparty in Joe's Garage
+LOCATION:Joe's Garage Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvesterpart
+ y-in-joes-garage-joes-garage-kassel-kassel-293994/
+END:VEVENT
+BEGIN:VEVENT
+UID:21fefdf76126145efc81c8db3691b1e02ee67147@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T200000Z
+SUMMARY:Silvester Gala 2026 - Simply The Best – Romana Reiff\, Annemari
+ e Reuter\, Verena Piwonka\, Alina Umbach
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvester-gal
+ a-2026-simply-the-best-romana-reiff-annemarie-reuter-verena-piwonka-alina
+ -umbach-bar-seibert-kassel-267846/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebebfc6ea75b885e53157e2bc6d0e26b7e465b5e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T203000Z
+SUMMARY:Welcome 2027 - Kassels größte Silvesterparty
+LOCATION:Musikpark A7\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/welcome-2027-
+ kassels-groesste-silvesterparty-a7-musikpark-kassel-278133/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e44db9cb9c7cdb2e994348c2cfca42c9f91306b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T210000Z
+SUMMARY:New Years Eve / Winter Tour 26/27
+LOCATION:Brasserie 36\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/new-years-eve
+ -winter-tour-26-27-brasserie-36-kassel-292948/
+END:VEVENT
+BEGIN:VEVENT
+UID:23dd9ce3503bf308a536c67e8afcb83364a8f52c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T210000Z
+SUMMARY:Silvesterparty im Schlosshotel
+LOCATION:Schlosshotel Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/silvesterpart
+ y-im-schlosshotel-schlosshotel-kassel-kassel-290210/
+END:VEVENT
+BEGIN:VEVENT
+UID:47ece120c4672af108658dafbec04607f9d36e08@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T210000Z
+SUMMARY:Silvesterparty mit Chilly T und DJ Rasimcan
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:2da5b7939877599f7f97c0101b77285e77dbd3fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T220000Z
+SUMMARY:Silvester im Graf Karl
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2026-12-31-silvester-im-graf-karl
+END:VEVENT
+BEGIN:VEVENT
+UID:83b93e11663f2b5b003a1f79372300e37233893e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T200000Z
+SUMMARY:Kassels Disko für Erwachsene - a journey into sound! – DJ Ren
+ é M Bieler
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-4
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f41f920c6890c900d2ca4c6734e00dcb4021719@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T220000Z
+SUMMARY:Orient Vibes mit DJ Rasimcan & Hiko
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:1ed6bd7a9bd0d90237668df4dc22b9dd460d493f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T190000Z
+SUMMARY:Ordensfest Pääreschwänze
+LOCATION:Fasanenhofschule Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ordensfest-pa
+ eaereschwaenze-fasanenhofschule-kassel-kassel-246185/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0354d2571b0758449fb6b5d06297c2d87ac61c8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T200000Z
+SUMMARY:Kassels Disko für Erwachsene - Last Penny Party – DJ Mr. Brown
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa4507bc6976a1ebad2e9046e3d6d4ff7eee995a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T200000Z
+SUMMARY:We love the 90's mit DJ Rasimcan & Hiko
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:ea828ce81b219fa21635a8b0fe941b0e8e409bc9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T190000Z
+SUMMARY:Discofox mit DJ Frank
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:de2129bfe8d556500eb9eb6ae992f3d2e83ed2ff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T170000Z
+SUMMARY:Conscious Rave 11
+LOCATION:Music Temple Kassel\, Kassel
+URL:https://conscious-events.com/de/event/conscious-rave-11-bewusst-feier
+ n-in-kassel-8a754be1
+END:VEVENT
+BEGIN:VEVENT
+UID:04a3310d16158a9ae274bbe2eac6db51e2d2ffe2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T180000Z
+SUMMARY:Mamma Mia Sing-Along
+LOCATION:Verve Bar\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mamma-mia-sin
+ g-along-verve-bar-294055/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0d94bf52bb3dc65d96dc0ef560faca55163de82@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T220000Z
+SUMMARY:Ludnica Events Balkan Party
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:abf6b582916087e8ea0c8c76301c3c2991fa03e7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T200000Z
+SUMMARY:Kassels Disko für Erwachsene -Funk/Classics/New Wave – DJ Mart
+ in Schade
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-3
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:cce933c1f0cf3b7588a61079d854085e4378b139@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T200000Z
+SUMMARY:Wave Party
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/wave-party-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b224d1595d53eb5f47c11f694d264f9d4877f0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T210000Z
+SUMMARY:Save Rave #2 w/ Darkness
+LOCATION:Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-01-16-save-rave-2-w-darkness
+END:VEVENT
+BEGIN:VEVENT
+UID:9e742eb232509c924eab766307302019c8603c39@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T210000Z
+SUMMARY:Zaren Night
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:c051096a63c36041584e21a4bb4cc81e8d3c7724@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270120T190000Z
+SUMMARY:Discofox mit DJ Highfly
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:17b17495a4849b2fdc2c8df5a801b2e228c19720@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T180000Z
+SUMMARY:Barhopping für Singles in Kassel seit 2013
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ce5deb691266165612f04fe5da68dd
+ ae
+END:VEVENT
+BEGIN:VEVENT
+UID:bc79817286d2abc2ddb9713560494e73770ec18e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T190000Z
+SUMMARY:Party mit DJ Landi
+LOCATION:Sandershaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e0628a3a9a81fc11bd2811cd69e6a4
+ 73
+END:VEVENT
+BEGIN:VEVENT
+UID:67428ef1e2f59c4e4d71c82e0f3c8f5772faefbe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T210000Z
+SUMMARY:Project Impreza
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:937e72c78c526fa56351752135d8845fe4d8fc4d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T220000Z
+SUMMARY:EXCEED mit DavyBoi – DavyBoi
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-01-22-exceed-w-davyboi-u-v-m
+END:VEVENT
+BEGIN:VEVENT
+UID:270da6dc50e86adeb3c8fefa213d3325bd06f5ad@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T180000Z
+SUMMARY:Küchensause Sing-Along
+LOCATION:Verve Bar\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kuechensause-
+ sing-along-verve-bar-294066/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4bc170031efed98f24e5190f97549a999bc52f1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T190000Z
+SUMMARY:Latin Dance Party
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/latin-dance-p
+ arty-kulturzentrum-faerberei-kassel-292601/
+END:VEVENT
+BEGIN:VEVENT
+UID:f735186a2343c3fc32d7ad28dce0e4cb0db567b7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T191100Z
+SUMMARY:Kostümparty Pääreschwänze
+LOCATION:Hermann-Schafft-Haus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kostuemparty-
+ paeaereschwaenze-hermann-schafft-haus-kassel-kassel-246188/
+END:VEVENT
+BEGIN:VEVENT
+UID:736ef6084c4984bd96f3e2bdb497af12fe7e023f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T200000Z
+SUMMARY:Kassels Disko für Erwachsene - Mr. Brown's Funky Disco – DJ Mr
+ . Brown
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-2
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+UID:a59707f050bc167539c056b5720ac67bfcf04b05@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T200000Z
+SUMMARY:Ü30 Party mit Rocco
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:f6b7778b3c90ffed860c5fc39d13178010e513bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T130000Z
+SUMMARY:Behindertenkarneval KG Die Pää
+LOCATION:Hermann-Schafft-Haus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/behindertenka
+ rneval-kg-die-paeae-hermann-schafft-haus-kassel-kassel-246189/
+END:VEVENT
+BEGIN:VEVENT
+UID:98169a7a9d1333912e8af45999953052d42e7248@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270127T190000Z
+SUMMARY:Discofox mit DJ Highfly
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:87dc27c438fcad7ab8fd41e796925e657ab7fa80@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Welcome Back Party
+LOCATION:Club 22\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/welcome-back-
+ party-club-22-kassel-293689/
+END:VEVENT
+BEGIN:VEVENT
+UID:be6dacac6282663ddb56908c1e7dc2e5954b41d7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T200000Z
+SUMMARY:Ü40 Party mit DJane Thunderpussy
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:689bc089628b1832c3cc91e05dfa4adaee211ce0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T190000Z
+SUMMARY:KGTSC Herkules Gr.-goldene Nacht
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kgtsc-herkule
+ s-gr-goldene-nacht-philipp-scheidemann-haus-kassel-246191/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe817736b53f362b446d26d80ad4e77ee7e45a4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T200000Z
+SUMMARY:Afro Jamz
+LOCATION:Gleis 1\, Kassel
+URL:https://www.gleis1.eu/#kalender
+END:VEVENT
+BEGIN:VEVENT
+UID:3d4d8af10b935bac36937bdb8d533af6784a9117@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T200000Z
+SUMMARY:Kassels Disko für Erwachsene
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-6
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:9039ac2fd46b799e97f751d07fe09de69e4bd67c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T190000Z
+SUMMARY:Mamma Mia – The Ultimative Abba Night – Son Thai
+LOCATION:Gleis 1 Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mamma-mia-the
+ -ultimative-abba-night-son-thai-gleis-1-kassel-282219/
+END:VEVENT
+BEGIN:VEVENT
+UID:09096f9d76390458a60022fd0483d00b41330687@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T190000Z
+SUMMARY:Latin Dance Party
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/latin-dance-p
+ arty-kulturzentrum-faerberei-kassel-292602/
+END:VEVENT
+BEGIN:VEVENT
+UID:be59dde8c7cf4c054b6371e9fa69116b15f06627@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T200000Z
+SUMMARY:9 Jahre Black is Beautiful (ab 25)
+LOCATION:Gleis 1\, Kassel
+URL:https://bibkassel.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c99497910a6f513f09d0790bfa70926e7e35458@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T200000Z
+SUMMARY:Kassels Disko für Erwachsene - a journey into sound! – DJ Ren
+ é M Bieler
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-2
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:52dffe7038fee2c96512778ae291d9ab603bbef7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T133000Z
+SUMMARY:KIKA Herkules
+LOCATION:Bürgerräume Wehlheiden\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kika-herkules
+ -buergerraeume-wehlheiden-kassel-246195/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ff566e1b3a0d061839f90d6a1183752c28dd4fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T140000Z
+SUMMARY:KIKA Pääreschwänze
+LOCATION:Hermann-Schafft-Haus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kika-paeaeres
+ chwaenze-hermann-schafft-haus-kassel-kassel-246193/
+END:VEVENT
+BEGIN:VEVENT
+UID:7d44ced1891d892d9d3ed238d18bb4156f4740ce@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T210000Z
+SUMMARY:Vintage Voltage Ü27-Rave – Felix Kröcher
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-02-12-vintage-voltage-w-felix-kroeche
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc9023b1c4beeb2c9c4fe2d53630ca4e2300a54@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T200000Z
+SUMMARY:Kassels Disko für Erwachsene - Last Penny Party – DJ Mr. Brown
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-2
+ 6/
+END:VEVENT
+BEGIN:VEVENT
+UID:10b524998c1e84e5db10649562b01f70b4ba25d7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:Party mit DJ Landi
+LOCATION:Sandershaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=29b3051c791d2e2daa44932c9c92d7
+ 2b
+END:VEVENT
+BEGIN:VEVENT
+UID:54acc55bf6225dccc2c42d7c583518106e87f0b3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T200000Z
+SUMMARY:Kassels Disko für Erwachsene -Funk/Classics/New Wave – DJ Mart
+ in Schade
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-3
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e1a0a62201ecfdee2e82b268c5349f1a2c9f31@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T210000Z
+SUMMARY:10 Years Tekk Impuls
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-02-20-10-years-tekk-impuls
+END:VEVENT
+BEGIN:VEVENT
+UID:a5197c6e99d5e9db964a77cfe0a22957bc0d51de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T220000Z
+SUMMARY:Frequenz 80
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/frequenz-80-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3082ff3ecf72c0c4e88a015fd802da903861b5a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T190000Z
+SUMMARY:Mamagehttanzen
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mamagehttanze
+ n-kulturzentrum-faerberei-kassel-292967/
+END:VEVENT
+BEGIN:VEVENT
+UID:b142b79c096a73e6fa6135ec78c9c93c54ef7d04@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T200000Z
+SUMMARY:Kassels Disko für Erwachsene
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kassels-disko-fuer-erwachsene-5
+ 6/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d2c9f86a65b57bd530380fe92a45cace16903de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T200000Z
+SUMMARY:Mr. Brown's Funky Disco – DJ Mr. Brown
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mr-browns-fun
+ ky-disco-dj-mr-brown-theaterstuebchen-kassel-292495/
+END:VEVENT
+BEGIN:VEVENT
+UID:7799170841376635be827ad65348cca932a5371d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T213000Z
+SUMMARY:Casselfornication in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/casselfornication-in-der-gol
+ dgrube-kassel-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d22c5f4d0d785b3a69b40283e8421c197bc9101@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T180000Z
+SUMMARY:Glühwürmchen
+LOCATION:Staatstheater Kassel\, Kassel
+URL:https://pretix.eu/pea/opening/
+END:VEVENT
+BEGIN:VEVENT
+UID:54839b1ce66fa52818826c57075567148e6df408@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270328T200000Z
+SUMMARY:Nacht der Vampire
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/nacht-der-vampire-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:6847e267d097555b23aed5389cccb65ede1b9504@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T180000Z
+SUMMARY:Latin Dance Party
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/latin-dance-p
+ arty-kulturzentrum-faerberei-kassel-292603/
+END:VEVENT
+BEGIN:VEVENT
+UID:221f4475f32782fc2080758986d3f724a139dcb5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270417T150000Z
+SUMMARY:Feiern wie früher - nur früher
+LOCATION:Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-04-17-feiern-wie-frueher-nur-frueher
+END:VEVENT
+BEGIN:VEVENT
+UID:581cceb4dd2c37c67081af1af47959a110103403@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T200000Z
+SUMMARY:Festival Party in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/festival-party-in-der-goldgr
+ ube-kassel-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:438fdd4648c874449dc3e1505631d5d99c5c7c6d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270505T203000Z
+SUMMARY:17 Jahre Metal Inc. (Vorfeiertag)
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/17-jahre-metal-inc-in-der-go
+ ldgrube-kassel-vorfeiertag/
+END:VEVENT
+BEGIN:VEVENT
+UID:de480f5eaa9008c51ca3a76965bada78d89d1a99@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270508T203000Z
+SUMMARY:Goldgrube Y2K Party Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/goldgrube-y2k-party-kassel-3
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:9c8f29bf57767cee37dba6c1e2c5c5e2e8cc8c69@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270529T203000Z
+SUMMARY:Casselfornication in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/casselfornication-in-der-gol
+ dgrube-kassel-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:a2f0444529711fc808a7574df955aed27c31ab72@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270703T180000Z
+SUMMARY:Open Air - Gimme Gimme Party - Die Mitsing Show mit den grössten
+  Hits von Abba
+LOCATION:Herkules Panorama\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/open-air-gimm
+ e-gimme-party-die-mitsing-show-mit-den-groessten-hits-von-abba-herkules-p
+ anorama-kassel-288216/
+END:VEVENT
+BEGIN:VEVENT
+UID:074d2fb47c29f9e940ce9bb9905a0c6af4c3762c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270925T200000Z
+SUMMARY:16 Years – Der legendäre B-Day – Benny R
+LOCATION:Club Graf Karl\, Kassel
+URL:https://grafkarl.de/events/2027-09-25-16-years-benny-r
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2d542257c4301b69b82d79c0c7b278d9f88c2f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270930T173000Z
+SUMMARY:Swing it – Die 20er Jahre Party
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/swing-it-die-
+ 20er-jahre-party-goethes-postamd-294232/
+END:VEVENT
+BEGIN:VEVENT
+UID:51407146056450c3f6d8a50304bbd76e792d61e5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271113T190000Z
+SUMMARY:Eröffnungssitzung Herkules
+LOCATION:Philipp-Scheidemann-Haus\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/eroeffnungssi
+ tzung-herkules-philipp-scheidemann-haus-kassel-246196/
+END:VEVENT
+BEGIN:VEVENT
+UID:245f88a1e30515db3a61d7d6f93c6b5e21d81a71@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271120T180000Z
+SUMMARY:Eröffnungssitzung Pääreschwänze
+LOCATION:Hermann-Schafft-Haus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/eroeffnungssi
+ tzung-paeaereschwaenze-hermann-schafft-haus-kassel-kassel-246198/
+END:VEVENT
+END:VCALENDAR

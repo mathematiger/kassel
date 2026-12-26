@@ -1,0 +1,83 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mittelalter: Märkte, Festivals und Konzerte</title><style>:root{color-scheme:light dark;--g:light-dark(#fafbf9,#14181a);--t:light-dark(#1b2326,#e6eae8);
+--m:light-dark(#57646a,#a3b0b3);--l:light-dark(#17617f,#86cbe6);--r:light-dark(#d5dcd8,#333d40);
+--f:light-dark(#eef2ee,#1d2426)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--g);color:var(--t);font:17px/1.5 system-ui,sans-serif}
+main{max-width:50rem;margin:auto;padding:1rem 1.1rem 4rem;overflow-wrap:anywhere}
+nav{border-bottom:1px solid var(--r)}
+nav div{display:flex;flex-wrap:wrap;gap:0 1.3rem;max-width:50rem;margin:auto;padding:.2rem 1.1rem}
+nav a{padding:.55rem 0;text-decoration:none;white-space:nowrap}
+nav div:first-child a{font-weight:650}
+nav div+div{font-size:.95rem;gap:0 1.1rem;padding-bottom:.4rem}
+nav [aria-current]{color:var(--t);box-shadow:inset 0 -3px var(--l)}
+nav div+div [aria-current]{font-weight:650;box-shadow:inset 0 -2px var(--t)}
+a{color:var(--l)}h1{font-size:1.9rem;line-height:1.2;margin:.8rem 0 .3rem}
+h1+p{color:var(--m);margin:0 0 1rem}h2{font-size:1.35rem;margin:2.4rem 0 .6rem}
+ul{list-style:none;margin:0;padding:0}
+.termine h3{margin:1.4rem 0 0;padding:.5rem 0 .3rem;font-size:1.05rem;border-top:3px solid var(--l)}
+.js main:not(.fertig) .termine{visibility:hidden}
+.termine>section{content-visibility:auto;contain-intrinsic-size:auto 300px}
+.termine h4{margin:1rem 0 .3rem;font-size:.95rem;color:var(--m)}
+.termine li{display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:0 .7rem;
+padding:.55rem 0;border-top:1px solid var(--r);align-items:baseline}
+[hidden]{display:none!important}
+time{font-weight:600;font-variant-numeric:tabular-nums}
+.termine span{display:block;color:var(--m);font-size:.9rem}
+.termine i{font-style:normal;font-size:.78rem;padding:.1rem .5rem;border-radius:.4rem;
+background:var(--f)}
+.konzert{background:light-dark(#e6e0fb,#3a3163)!important}
+.kirche{background:light-dark(#dfe9f7,#24405c)!important}
+.markt{background:light-dark(#fbe3d6,#5a2f1a)!important}
+.sport{background:light-dark(#d5eef0,#17474d)!important}
+.kurs{background:light-dark(#fbeccb,#503c12)!important}
+.lesung{background:light-dark(#e2f0d6,#2d4620)!important}
+.buehne{background:light-dark(#f8dde8,#542740)!important}
+.club{background:light-dark(#fbdfec,#5a2440)!important}
+.kino{background:light-dark(#fbeccb,#533d10)!important}
+.demo{background:light-dark(#f3e2c9,#4d3a1c)!important}
+.genuss{background:light-dark(#f6dbe0,#55202c)!important}
+.treff{background:light-dark(#d8f0ea,#164a41)!important}
+.karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:.7rem}
+.karten li{background:var(--f);border-radius:.6rem;padding:.8rem 1rem}
+.karten i{font-style:normal;font-size:.78rem;font-weight:600;margin-left:.3rem;padding:.1rem .5rem;
+border:1px solid var(--m);border-radius:.4rem;white-space:nowrap}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem .7rem;margin:.35rem 0 0;
+font-size:.92rem}dt{color:var(--m)}dd{margin:0}
+.fristen time{white-space:nowrap}
+.fristen li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.7rem;padding:.55rem 0;
+border-top:1px solid var(--r)}
+.wahl{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0}
+.wahl button,.wahl input{font:inherit;font-size:.92rem;min-height:2.75rem;padding:.3rem .8rem;
+border:1px solid var(--r);border-radius:.5rem;background:transparent;color:var(--t)}
+.wahl small{opacity:.7;margin-left:.3rem}.wahl button{cursor:pointer}.wahl .leer{color:var(--m)}
+.wahl button[aria-pressed=true]{background:var(--t);color:var(--g);border-color:var(--t)}
+details{border-top:1px solid var(--r);margin-top:.5rem}
+summary{cursor:pointer;padding:.65rem 0;font-weight:600;color:var(--l)}
+details[open]>summary{color:var(--t)}
+main>details>summary,main>section>details>summary{font-size:1.1rem}
+details h4{margin:.5rem 0 0;font-size:.95rem}
+details dl{margin:0 0 .8rem}dl div{display:contents}
+.spruenge{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+:focus-visible{outline:3px solid var(--l);outline-offset:2px}
+.text ul{list-style:disc;padding-left:1.2rem}.text li{margin:.35rem 0}.text em{opacity:.75}
+.text h4{margin:1.8rem 0 .4rem;font-size:1.1rem}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.45rem .7rem .45rem 0;
+border-bottom:1px solid var(--r);overflow-wrap:normal}td:first-child{white-space:nowrap}
+#zahl,.leer{color:var(--m)}
+footer{margin-top:3rem;padding-top:.8rem;border-top:1px solid var(--r);color:var(--m);
+font-size:.9rem}
+@media(max-width:40rem){h1{font-size:1.55rem}
+.wahl{flex-wrap:nowrap;overflow-x:auto;margin-right:-1.1rem;padding-right:1.1rem}
+.wahl>*{flex:none}.wahl[aria-label^=Orte]{flex-wrap:wrap;margin-right:0;padding:0}
+.termine li{grid-template-columns:3.4rem minmax(0,1fr)}
+.termine i{grid-column:2;justify-self:start;margin-top:.25rem}
+table{font-size:.85rem}th,td{padding-right:.45rem;hyphens:auto}}
+:root{--l:light-dark(#0b5d57,#7fd0c6);}</style></head><body><nav aria-label="Menü"><div><a href="index.html">Termine</a><a href="prog.html" aria-current=true>Themen</a><a href="lokale.html">Orte</a><a href="abo.html">Mehr</a></div><div><a href="prog.html">Prog und Post-Rock</a><a href="mittelalter.html" aria-current=page>Mittelalter</a><a href="demos.html">Demos</a><a href="wandern.html">Wandern</a><a href="ehrenamt.html">Ehrenamt</a></div></nav><main><h1>Mittelalter: Märkte, Festivals und Konzerte</h1><div class="text"><p><a href="#märkte-und-feste-2027">Märkte und Feste 2027</a> · <a href="#festivals-2027">Festivals 2027</a> · <a href="#konzerte-2027">Konzerte 2027</a></p>
+<p>Bands wie Haggefugg, Mr. Hurley, Saltatio Mortis, Feuerschwanz oder Eluveitie, bis etwa 2 Stunden Fahrt, große Festivals auch weiter.</p>
+<h4 id="märkte-und-feste-2027">Märkte und Feste 2027</h4>
+<ul><li>Fr 05.03.–So 07.03. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mystica-hamelon">Mystica Hamelon</a> · Altstadt, Hameln</li><li>Sa 27.03. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/historischer-ostermarkt-burg-herzberg-breitenbach-am-herzberg">Historischer Ostermarkt Burg Herzberg (bis 29.03.)</a> · Burg Herzberg, Breitenbach am Herzberg · <em>Mittelaltermarkt</em></li><li>Do 01.04. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelaltermarkt-zur-casseler-fruehlingsfreyheit-kassel">Mittelaltermarkt zur Casseler Frühlingsfreyheit (bis 04.04.)</a> · Friedrichsplatz, Kassel · <em>Mittelaltermarkt</em></li><li>Sa 10.04.–So 11.04. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/schiffenberger-mittelaltermarkt-giessen">Schiffenberger Mittelaltermarkt</a> · Kloster Schiffenberg, Gießen</li><li>Sa 24.04. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterfest-loewenburg-kassel">Mittelalterfest Löwenburg (bis 25.04.)</a> · Löwenburg, Bergpark Wilhelmshöhe, Kassel · <em>Mittelaltermarkt</em></li><li>Do 29.04.–So 02.05. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalter-zum-gothardusfest">Mittelalter zum Gothardusfest</a> · Buttermarkt, Gotha</li><li>Fr 30.04.–So 02.05. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/12-mittelaltermarkt-schloss-herrenbreitungen">Mittelaltermarkt Schloss Herrenbreitungen</a> · Breitungen (Werra)</li><li>Sa 01.05.–So 02.05. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelaltermarkt-am-hohnsensee-hildesheim">Mittelaltermarkt am Hohnsensee</a> · Hildesheim</li><li>Fr 07.05. <a target="_blank" rel="noopener" href="https://www.keilertage.de/">Keilertage, Mittelalterfest (bis 09.05.)</a> · Schlosspark Hardenberg, Nörten-Hardenberg · <em>Mittelaltermarkt</em></li><li>Sa 05.06. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterspektakel-hann-muenden">Mittelalterspektakel Hann. Münden (bis 06.06.)</a> · Tanzwerder, Hann. Münden · <em>Mittelaltermarkt</em></li><li>Sa 21.08. <a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/4-mittelalterliches-treyben-zum-grane-flugplatz-graner-berg-wolfhagen-280164/">4. Mittelalterliches Treyben zum Grane</a> · Flugplatz Graner Berg, Wolfhagen</li><li>Sa 21.08.–So 22.08. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterstadtfest-bad-langensalza">Mittelalterstadtfest Bad Langensalza</a> · Altstadt, Bad Langensalza</li><li>Sa 28.08. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterliches-spectaculum-auf-dem-hagenberg-goettingen">Mittelalterliches Spectaculum auf dem Hagenberg (bis 29.08.)</a> · Hagenberg, Pfalz Grona, Göttingen · <em>Mittelaltermarkt</em></li><li>Fr 03.09. <a target="_blank" rel="noopener" href="https://annotopia.eu/rotenburg-fulda/">Annotopia (bis 05.09.)</a> · Schlosspark, Rotenburg an der Fulda · <em>Mittelaltermarkt</em></li><li>Sa 04.09. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterliches-spectaculum-tierpark-sababurg-hofgeismar">Mittelalterliches Spectaculum Tierpark Sababurg (bis 05.09.)</a> · Tierpark Sababurg, Hofgeismar · <em>Mittelaltermarkt</em></li><li>Sa 04.09.–So 05.09. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/sehusafest-seesen">Sehusafest</a> · Schlosspark, Seesen</li><li>Fr 01.10.–So 03.10. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/anno-1290-kaisermarkt-goslar">ANNO 1290, Kaisermarkt</a> · Altstadt, Goslar</li><li>Sa 09.10. <a target="_blank" rel="noopener" href="https://www.eventgilde.com/event/mittelalterlicher-markt-in-korbach">Historischer Mittelalterlicher Markt Korbach (bis 10.10.)</a> · Fußgängerzone, Korbach · <em>Mittelaltermarkt</em></li><li>Sa 16.10. <a target="_blank" rel="noopener" href="https://historica-festival.de/">Historica Festival (bis 17.10.)</a> · Messe Kassel · <em>Mittelaltermarkt</em></li></ul>
+<h4 id="festivals-2027">Festivals 2027</h4>
+<ul><li>Fr 11.06.–Sa 12.06. <a target="_blank" rel="noopener" href="https://www.feuertanz-festival.com/">Feuertanz Festival, mit Saltatio Mortis, Fiddler&#x27;s Green und Tanzwut</a> · Burg Abenberg (Mittelfranken)</li><li>Mi 07.07.–Sa 10.07. <a target="_blank" rel="noopener" href="https://www.festivalhopper.de/festival/rockharz-2027">Rockharz, mit Eluveitie, Korpiklaani, dArtagnan und Coppelius</a> · Ballenstedt (Harz)</li><li>Mi 18.08.–Sa 21.08. <a target="_blank" rel="noopener" href="https://festivalisten.de/bands/eluveitie/">Summer Breeze, mit Eluveitie und Saltatio Mortis</a> · Dinkelsbühl</li><li>Fr 10.09.–So 12.09. <a target="_blank" rel="noopener" href="https://www.festivalhopper.de/festival/festival-mediaval-2027">Festival Mediaval, mit Feuerschwanz, Schandmaul, Versengold und Haggefugg</a> · Selb (Oberfranken)</li></ul>
+<h4 id="konzerte-2027">Konzerte 2027</h4>
+<ul><li>Fr 29.01. <a target="_blank" rel="noopener" href="https://www.kassel.de/rce-event.php?id=7e74b577b8217699d4b5f547a116bc8b">Wytches&#x27; Brew - Von Dudelsack bis E-Gitarre!</a> · Goldgrube, Kassel · <em>Mittelalter, Rock</em></li><li>Fr 12.02. <a target="_blank" rel="noopener" href="https://www.jambase.com/band/schandmaul">Schandmaul</a> · Capitol, Hannover</li><li>Sa 13.02. <a target="_blank" rel="noopener" href="https://www.eventim.de/artist/mr-hurley-die-pulveraffen/mr-hurley-und-die-pulveraffen-4021945/">Mr. Hurley und die Pulveraffen</a> · Capitol, Hannover</li><li>Fr 05.03. <a target="_blank" rel="noopener" href="https://www.eventim.de/artist/mr-hurley-die-pulveraffen/mr-hurley-und-die-pulveraffen-4021945/">Mr. Hurley und die Pulveraffen</a> · Batschkapp, Frankfurt</li><li>Sa 20.03. <a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/wahnsinn-rock-dudelsack-tour-2027-haggefugg-goldgrube-kassel-kassel-269499/">Haggefugg – Wahnsinn, Rock &amp; Dudelsack Tour 2027</a> · Goldgrube, Kassel · <em>Mittelalter-Rock, Folk</em></li><li>Sa 03.04. <a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/fruehlingsboten-eric-fish-friends-goldgrube-kassel-kassel-282238/">Eric Fish &amp; Friends – Frühlingsboten</a> · Goldgrube Kassel · <em>Folk, Liedermacher</em></li><li>Sa 10.04. <a target="_blank" rel="noopener" href="https://www.regioactive.de/schandmaul/tour-termine-tickets">Schandmaul</a> · Club Central, Erfurt</li><li>Fr 16.04. <a target="_blank" rel="noopener" href="https://www.bandsintown.com/e/1040267489">Fiddler&#x27;s Green</a> · HsD, Erfurt</li><li>Fr 16.04. <a target="_blank" rel="noopener" href="https://www.metal-hammer.de/metal-hammer-praesentiert-in-extremo-feuerschwanz-2027-2528695/">In Extremo und Feuerschwanz</a> · Swiss Life Hall, Hannover</li><li>Fr 30.04. <a target="_blank" rel="noopener" href="https://www.metal-hammer.de/metal-hammer-praesentiert-in-extremo-feuerschwanz-2027-2528695/">In Extremo und Feuerschwanz</a> · Messe, Erfurt</li><li>Do 27.05. <a target="_blank" rel="noopener" href="https://www.wildwechsel.de/wildwechsel-terminator/event/folk-sommer-2027-versengold-kulturzelt-wolfhagen-wolfhagen-290818/">Versengold – Folk Sommer 2027</a> · Kulturzelt Wolfhagen · <em>Folkrock, Folk, Mittelalter-Rock</em></li><li>Fr 28.05. <a target="_blank" rel="noopener" href="https://www.reservix.de/tickets-saltatio-mortis/t4957">Saltatio Mortis</a> · Museumshof, Fulda</li><li>Fr 09.07. <a target="_blank" rel="noopener" href="https://www.eventim.de/artist/versengold/versengold-folk-sommer-2027-4255889/">Versengold, mit Mr. Hurley und Kupfergold</a> · Schloss, Celle</li><li>Do 29.07. <a target="_blank" rel="noopener" href="https://vorsprung-online.de/events/feuerschwanz-support-warkings-mr-hurley-die-pulveraffen.html">Feuerschwanz, mit Warkings und Mr. Hurley</a> · Stadtpark, Büdingen</li><li>Fr 27.08. <a target="_blank" rel="noopener" href="https://www.eventim.de/artist/versengold/versengold-folk-sommer-2027-4255889/">Versengold, mit Mr. Hurley</a> · Bad Kissingen</li><li>Fr 24.09. <a target="_blank" rel="noopener" href="https://www.extratours-konzertbuero.de/dates/">Subway to Sally</a> · Capitol, Hannover</li><li>So 10.10. <a target="_blank" rel="noopener" href="https://www.extratours-konzertbuero.de/dates/">Subway to Sally</a> · Orangerie, Fulda</li><li>Fr 29.10. <a target="_blank" rel="noopener" href="https://www.jambase.com/band/subway-to-sally">Subway to Sally</a> · Alte Oper, Erfurt</li></ul></div><footer>Stand: Sa 26.12.2026. Angaben ohne Gewähr, bitte vor dem Losgehen beim Veranstalter prüfen.<br>Fragen, Kritik oder fehlt etwas? <a href="mailto:mathematiger.contact@gmail.com">mathematiger.contact@gmail.com</a></footer></main></body></html>

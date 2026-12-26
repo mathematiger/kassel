@@ -1,0 +1,397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kassel-was-los//DE
+X-WR-CALNAME:Kassel: Märkte, Messen und Feste
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:9dcb504307ce2e47b00a7b5dd64fd9b1d49c3931@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b01cfab14a33eaf4ac3ba6396a80f6
+ c4
+END:VEVENT
+BEGIN:VEVENT
+UID:7c19b3e1e1fac72fd12c3e4f7982c7fb301bfc4a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=77aaec798098f2333cc637a33953b0
+ 90
+END:VEVENT
+BEGIN:VEVENT
+UID:3df60b3c976b7dfe16eb05a61fd5a80a78b8614b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=370c24a5f8f4b1590b2a041b955d57
+ 72
+END:VEVENT
+BEGIN:VEVENT
+UID:8899dd3beeae45cf912db84fc44ae4e826dce8fd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=dfff9ddce127806a8f6d3267687847
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:7df7ef6a27ad1e7678a7bb10b35d39bac06ae94c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ab80dd93e8b4bb95afca67dd1ac14c
+ 59
+END:VEVENT
+BEGIN:VEVENT
+UID:58dfde5bb955f3c073102700fa535b5c6f6d91f6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T100000Z
+SUMMARY:Märchenweihnachtsmarkt Kassel
+LOCATION:Innenstadt Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=10ee22cd02a6eba03d2494e359c98d
+ b3
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd66acf8c28946ec1bd65d7d65adc5971a37fed@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T080000Z
+SUMMARY:Internationale Rassehunde-Ausstellung
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c6c0cf10e5a4b9da909f935a8119f11529c7879@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T080000Z
+SUMMARY:Internationale Rassehunde-Ausstellung
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:777dd71a495a20eaf9fbc0c4622a1106bf887810@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T080000Z
+SUMMARY:Flohmarkt
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:9dfd47fd6dcf6894697f07cf627f19124dd58265@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T080000Z
+SUMMARY:Flohmarkt
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:1264b84d503130133d0bdccc14a08b8540cedff5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270128T170000Z
+SUMMARY:Kneipenabend im Sandershaus
+LOCATION:Sandershaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3e5d23784919a0e57e5a47319214e7
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9d6890a6060e2a28b0d002c06d94101802c76e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T130000Z
+SUMMARY:Flohmarkt
+LOCATION:OASE\, Kassel
+URL:https://oasekassel.de/#termine
+END:VEVENT
+BEGIN:VEVENT
+UID:74e0da3de150ee194a6230c4c2867a2a2b0e0543@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T183000Z
+SUMMARY:21. KulturNetz-Fest - Jede Stimme zählt
+LOCATION:EAM GmbH und Co. KG\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=030338059ba1ff1b6063af713f9fc3
+ a4
+END:VEVENT
+BEGIN:VEVENT
+UID:714bd724b34bc02552485acb1b46a7e987a547cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T080000Z
+SUMMARY:Flohmarkt
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:7cde5fa9850af554b2746e66985bf233e341db88@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T080000Z
+SUMMARY:Flohmarkt
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:00f73b444da63889baf998eba90630c495abc679@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T170000Z
+SUMMARY:Baby- und Kindersachen Flohmarkt
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3c879408b62aee40bb7987a7cb30d1
+ 00
+END:VEVENT
+BEGIN:VEVENT
+UID:a48e47563eccbc1e2c370867986ada47a86b9e3b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T140000Z
+SUMMARY:Baby- und Kindersachen Flohmarkt
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=037bdfca36a4d2a47a546afbc31ffd
+ 5d
+END:VEVENT
+BEGIN:VEVENT
+UID:9c4327e78552b4dd9b594a55b95e8484b81f2861@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T090000Z
+SUMMARY:Baby- und Kindersachen Flohmarkt
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b601a8eafb838aaab4069ac3c309d5
+ 2a
+END:VEVENT
+BEGIN:VEVENT
+UID:581a5be53c2675e4b190d46769e4400cb8ebd4b4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Gelato Messe
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a59e9a1f88b4296e1eb1b39d2255fecf126bf2c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:Gelato Messe
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b022aa2f9a9fe3baa9e02c835543c1d7ce104ce@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270217
+SUMMARY:Gelato Messe
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:81bd34f11fdb6956bb2a35a397310ab0df122d47@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270218T090000Z
+SUMMARY:Karrieretag Kassel - Ihre Jobmesse in der Region
+LOCATION:Documenta-Halle\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/karrieretag-k
+ assel-ihre-jobmesse-in-der-region-documenta-halle-292686/
+END:VEVENT
+BEGIN:VEVENT
+UID:0611a55bf6c0eb90e989cfa4423110ea238def45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T090000Z
+SUMMARY:Großer Familien-Steinzeittag
+LOCATION:Naturkundemuseum im Ottoneum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=706d2d8c32fd3f79b5847670806ca1
+ 12
+END:VEVENT
+BEGIN:VEVENT
+UID:f687747820c81af60b1cce78623681f5733a4beb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:71a00c347d851dfb61772d9f057dd0d28d776f19@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270228T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:5252d3435cd0822d5f6555318bf747f88537ccd9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270301T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:d27823a13afb1647560f28937f6d6eb91e70a4bb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270302T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba991dc152fe4be7c71cf255080251d985945124@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3efc5e1a0c540dfae50a5092439502d1ce0e2e0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270304T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7edd370ac5775a32aca936b9d5d8b00a757e98b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:fa6d10977710b91ad42fe8024f37ccaae72567b7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270306T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d359ea5b5ea8419e1ffb2f7fe021abc739c4264@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T083000Z
+SUMMARY:Kasseler Frühjahrs-Ausstellung 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f78e975b1a577e5cee6006a30fafb5e8b9b1e28@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270401
+SUMMARY:Mittelaltermarkt zur Casseler Frühlingsfreyheit (bis 04.04.)
+LOCATION:Friedrichsplatz\, Kassel
+URL:https://www.eventgilde.com/event/mittelaltermarkt-zur-casseler-fruehl
+ ingsfreyheit-kassel
+END:VEVENT
+BEGIN:VEVENT
+UID:236892f555e7a6c154226b46c9b7ef013bdf68a3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T070000Z
+SUMMARY:Technorama Kassel 2027
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/technorama-ka
+ ssel-2027-messe-kassel-294148/
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d3404d832cb759c6c08aad5ebf4cabbd376beb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:Mittelalterfest Löwenburg (bis 25.04.)
+LOCATION:Löwenburg\, Bergpark Wilhelmshöhe\, Kassel
+URL:https://www.eventgilde.com/event/mittelalterfest-loewenburg-kassel
+END:VEVENT
+BEGIN:VEVENT
+UID:29618937e0e8cc1602ee8cf28ef9f3f46d6b2ad6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270529T090000Z
+SUMMARY:German Smurf Fair – Deutsche Schlumpf-Messe
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/german-smurf-
+ fair-deutsche-schlumpf-messe-haus-der-kirche-kassel-281773/
+END:VEVENT
+BEGIN:VEVENT
+UID:edbb2d2bffb7e6d7a178d2744f9c853c8853205d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270605T150000Z
+SUMMARY:Frauen- und Mädchensachen Flohmarkt 2 Tage
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/frauen-und-ma
+ edchensachen-flohmarkt-2-tage-haus-der-kirche-289693/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc9c83272e7a9d0071465a707bf26b88b8cd47d6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270606T090000Z
+SUMMARY:Frauen- und Mädchensachen Flohmarkt 2 Tage
+LOCATION:Haus der Kirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/frauen-und-ma
+ edchensachen-flohmarkt-2-tage-haus-der-kirche-289694/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9240a1fb477f7b16afb0302139bf448eb5defca@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:Zissel 2027 – Heimat- und Wasserfest (1. Tag)
+LOCATION:Auedamm\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-h
+ eimat-und-wasserfest-1-tag-auedamm-288675/
+END:VEVENT
+BEGIN:VEVENT
+UID:edbbeea2130969d05a80be907543a1a94571000a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270731
+SUMMARY:Zissel 2027 – Heimat- und Wasserfest (2. Tag)
+LOCATION:Auedamm\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-h
+ eimat-und-wasserfest-2-tag-auedamm-288676/
+END:VEVENT
+BEGIN:VEVENT
+UID:9aaf3265d57583f61eaa78f162917edaa38848c7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:Zissel 2027 – Heimat- und Wasserfest (3. Tag)
+LOCATION:Auedamm\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-h
+ eimat-und-wasserfest-3-tag-auedamm-288677/
+END:VEVENT
+BEGIN:VEVENT
+UID:55f4ac18d849d0b593d1d7899a33560bfefbd6bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270802
+SUMMARY:Zissel 2027 – Heimat- und Wasserfest (4. Tag)
+LOCATION:Auedamm\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/zissel-2027-h
+ eimat-und-wasserfest-4-tag-auedamm-kassel-288678/
+END:VEVENT
+BEGIN:VEVENT
+UID:06fab292c942de0f872e7b11783626cf9e7efdad@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271016T080000Z
+SUMMARY:Historica Festival (bis 17.10.)
+LOCATION:Messe Kassel\, Kassel
+URL:https://historica-festival.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:8646b25408d0942ab8403b4a4b398b13c6cea5df@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20280121
+SUMMARY:Baumesse Kassel
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5480fbea69650b9a172e5b459a301bbbdd2cff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20280122
+SUMMARY:Baumesse Kassel
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:0058bd97ebe45f08db8d1903abb4a2953592306d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20280123
+SUMMARY:Baumesse Kassel
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+END:VCALENDAR

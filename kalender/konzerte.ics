@@ -1,0 +1,3951 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kassel-was-los//DE
+X-WR-CALNAME:Kassel: Konzerte und Festivals
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:933360796c47b8a4676ecfba7424315bafefd572@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T190000Z
+SUMMARY:Kasseler Herrenkonfekt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kasseler-herrenkonfekt-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7fce5b0548a9e060f52bf1c1c7cc74c940e5608@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261222T213000Z
+SUMMARY:cult is coming home
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=445ea0af4aa5d682c50e1094dabb31
+ d4
+END:VEVENT
+BEGIN:VEVENT
+UID:167f85f4dcc78728acc37c6da1acbac3cef1b35a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T180000Z
+SUMMARY:Open Stage!
+LOCATION:Hot Legs\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/open-stage-ho
+ t-legs-kassel-265285/
+END:VEVENT
+BEGIN:VEVENT
+UID:792345f3082e4e184a1d7f971ef9f803a04b9f7f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261223T190000Z
+SUMMARY:Pfeffer & Likör - "Drei Schnäpse für Aschenbrödel"
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pfeffer-likoer-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:978bcdb94d26d5280791956a15dccfb19cc0439e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T140000Z
+SUMMARY:Musikalische Geschichten zu Weihnachten für die ganze Familie
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=58552cf416aff3d18fa7917b5d9838
+ be
+END:VEVENT
+BEGIN:VEVENT
+UID:3c233dbc546ba3db3fcc19a59b9b3f7eb7e56338@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T153000Z
+SUMMARY:Musikalische Geschichten zu Weihnachten für die ganze Familie
+LOCATION:Staatstheater Kassel - tif: Theater im Fridericianum\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=58552cf416aff3d18fa7917b5d9838
+ be
+END:VEVENT
+BEGIN:VEVENT
+UID:f153e2d716412e81fbe13efcb5e99e25ae2f6254@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T203000Z
+SUMMARY:Sweety Glitter & the Sweethearts
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/sweety-glitter-the-sweethearts/
+END:VEVENT
+BEGIN:VEVENT
+UID:3586654209dc364a7828eb62204431c3f29233af@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261225T210000Z
+SUMMARY:Depeche Mode & Electro- / Synthpop Party
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=364abe0c842bb6f489cd9c42c5b0bf
+ 6c
+END:VEVENT
+BEGIN:VEVENT
+UID:43c10dde98e0a86993ce3afaa26bd3541cc8f1e9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261226T180000Z
+SUMMARY:15. Masters Of Cassel Weihnachtsfestival
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=76dfafdb270bcceb8db3704d577163
+ 34
+END:VEVENT
+BEGIN:VEVENT
+UID:10fce77be25a95a240f22e376da7b6f0910e12fc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T153000Z
+SUMMARY:Masters Of Cassel 2-Day X-Mas Festival – Tag 2 (Matinee)
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/masters-of-ca
+ ssel-2-day-x-mas-festival-tag-2-matinee-goldgrube-kassel-kassel-293883/
+END:VEVENT
+BEGIN:VEVENT
+UID:46188bd0c4a0a3dcd3b718bdc5f48f9dd6be76f8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T170000Z
+SUMMARY:Selam & Shalom – Musik zwischen den Jahren
+LOCATION:Sara Nussbaum Zentrum\, Kassel
+URL:https://sara-nussbaum-zentrum.de/event/selam-shalom-musik-zwischen-de
+ n-jahren/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ee17d1a94e44e3b89df69bd7e7305caea0e32b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T183000Z
+SUMMARY:Überdruckventil – KuHL FM präsentiert: Wunschkonzert
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kuhl-fm-praes
+ entiert-wunschkonzert-ueberdruckventil-schauspielhaus-staatstheater-kasse
+ l-kassel-290905/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d34b5049a7c5ee73f53d10ac052b45254fc57a8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261227T190000Z
+SUMMARY:Andreas Diehlmann Band
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/andreas-diehlmann-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:a450bc0396a46a8b77514e9020ea3bc51e911dbf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261228T190000Z
+SUMMARY:Rockford
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/rockford/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b25df49534bb08ee13c1cbb1a114281d656dee@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T190000Z
+SUMMARY:Duo Abend
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/duo-abend/
+END:VEVENT
+BEGIN:VEVENT
+UID:893e3835a2a3de6acbb9b950db67ca13493155e2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261229T190000Z
+SUMMARY:NEUJAHRSKONZERTE - Furore!
+LOCATION:UK14\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2c297343d05624c3f92537b3b1cbb8
+ f6
+END:VEVENT
+BEGIN:VEVENT
+UID:52be4cbc08d8c281492806439f814ad0d244e80c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T180000Z
+SUMMARY:Open Stage!
+LOCATION:Hot Legs\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/open-stage-ho
+ t-legs-kassel-265286/
+END:VEVENT
+BEGIN:VEVENT
+UID:20efa08deba9ea6c1157eefe2ccfdb7528df427e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T190000Z
+SUMMARY:Dark Vatter & sinne Combo
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/dark-vatter-sinne-combo/
+END:VEVENT
+BEGIN:VEVENT
+UID:d3590a1fb7ec056bd5609833174962ed914618ef@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T190000Z
+SUMMARY:NEUJAHRSKONZERTE - Furore!
+LOCATION:UK14\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c20234fe3cc9c873aa9b23ccf22513
+ 79
+END:VEVENT
+BEGIN:VEVENT
+UID:d292566a8fd5e1ecc7a10ddae386b06f8922d13f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261230T190000Z
+SUMMARY:Snaggletooth
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e53def1c22c50e79b56a70e8f52bb5
+ 48
+END:VEVENT
+BEGIN:VEVENT
+UID:7df50668e4297e7a24c9d7e6a32eef5f67c8af7c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T160000Z
+SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
+LOCATION:Filmpalast Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=128c82324bf9fcfcbd8fc3f11b3735
+ cb
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b77acc02d92d75ca91318bd841050b79c3d012@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T180000Z
+SUMMARY:Silvesterkonzert 2026 - Beethoven - Missa Solemnis - Eröffnung d
+ es Beethoven-Jahres 2027
+LOCATION:Evangelische Martinskirche Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b23ea1a51b71ae67837d98ce12d968
+ e1
+END:VEVENT
+BEGIN:VEVENT
+UID:be13776a013fe4cde9f2e2ed90bbf278ff0cd574@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20261231T200000Z
+SUMMARY:Schwarzes Silvester
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0ab9a967c23e8199401f9816cfba2e
+ df
+END:VEVENT
+BEGIN:VEVENT
+UID:baeae33e14b5e111ff4ee1cec5da05c0eea40618@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T180000Z
+SUMMARY:Staatsorchester Kassel – Neujahrskonzert– Alles tanzt
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/neujahrskonze
+ rt-alles-tanzt-staatsorchester-kassel-interim-des-staatstheater-kassel-ka
+ ssel-292188/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f4d06b72831540f900a381b20e50949b9387d2e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270102T213000Z
+SUMMARY:Casselfornication in der Goldgrube Kassel
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0eed94086ad69e73fa37dde01d468d
+ 15
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd829ceebb150b8f7b76fa4b524539fb72ae7ca@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T150000Z
+SUMMARY:Staatsorchester Kassel – Neujahrskonzert– Alles tanzt
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/neujahrskonze
+ rt-alles-tanzt-staatsorchester-kassel-interim-des-staatstheater-kassel-ka
+ ssel-292116/
+END:VEVENT
+BEGIN:VEVENT
+UID:e4003cd72b9997e2555c677aa9d74442237ea6dc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270103T190000Z
+SUMMARY:2. Ampfest
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/22673/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8188a415451589ff4985124807de2782954a53@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270104T180000Z
+SUMMARY:fiato
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=377a892b5f48739a7c4327506ba89d
+ 63
+END:VEVENT
+BEGIN:VEVENT
+UID:2ecd647f5ec0ea1763089e303d2a66c860c269a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270105T180000Z
+SUMMARY:colpo ritmico
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=801a8c0644622635be7a2783e82061
+ dc
+END:VEVENT
+BEGIN:VEVENT
+UID:e86f25e8c6ce603a94ddf33c057b1c9b8bb91b15@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270105T190000Z
+SUMMARY:Susanne Vogt Band – Song Jazz
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/susanne-vogt-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c063da754d219721414562f86245e08a41e95b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T180000Z
+SUMMARY:Duo im Rampenlicht
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=42fb8cfc9b675863f934f19e22aa51
+ 62
+END:VEVENT
+BEGIN:VEVENT
+UID:5bb27793a5e391e02159f28fc851ebb98eab8b95@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270106T190000Z
+SUMMARY:Soul2Soul
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/soul2soul-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:87f75b11f96ea50e4218a985cff17ba5b1ea9485@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270107T180000Z
+SUMMARY:Musikalischer Abend (Session)
+LOCATION:Werkstatt Kassel\, Kassel
+URL:https://www.wasgehtapp.de/location.php?id=10351
+END:VEVENT
+BEGIN:VEVENT
+UID:29118ec676074e3d71e0307aa2993919b187937b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270107T190000Z
+SUMMARY:Spätlese
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/spaetlese/
+END:VEVENT
+BEGIN:VEVENT
+UID:deb1aaf8997b277e57a11d1693d7e6e6226919c5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T190000Z
+SUMMARY:Dylan's Dream
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/dylans-dream/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f7da00308d3f35fb29433d1e38c6baedd3e74ea@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T190000Z
+SUMMARY:Hijo + Special Acts
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5a195f4548fa30d33d130613c5c830
+ 13
+END:VEVENT
+BEGIN:VEVENT
+UID:36109c836876f0cac8303ca9cb061be3fbcb483f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T190000Z
+SUMMARY:Jam Jam „Neujahr“ - Session der Kulturfabrik Salzmann
+LOCATION:Sandershaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=7756d455b604eec4f4f80e9bd59a8d
+ 8f
+END:VEVENT
+BEGIN:VEVENT
+UID:4678247d793e1ef6d47cdf18994ff0b9be2cc229@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270108T190000Z
+SUMMARY:Konzert: Sunny BlueSky (Rhythm & Blues / Rock / Pop)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-sunny-bluesky-rhythm-bl
+ ues-rock-pop/
+END:VEVENT
+BEGIN:VEVENT
+UID:c92486a180cf79f32c60b50be1a9e6516cfbff79@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T170000Z
+SUMMARY:Staatsorchester Kassel – Neujahrskonzert– Alles tanzt
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/neujahrskonze
+ rt-alles-tanzt-staatsorchester-kassel-interim-des-staatstheater-kassel-ka
+ ssel-292115/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba364dd66b57882b14f6cd6a33c3103ee1c78ad6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T180000Z
+SUMMARY:Nights of Tribute Vol. Vi: A Night Of Pure Horror with Mother + A
+ stra Zombies
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8175b08668645dd7f261df1aba371f
+ 5d
+END:VEVENT
+BEGIN:VEVENT
+UID:51691f611a47f7f3760c55dc8ceccb646d9ce3cb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270109T220000Z
+SUMMARY:Æon of Shades
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d542bd5ef7b753e474c3fdb93e3645
+ fe
+END:VEVENT
+BEGIN:VEVENT
+UID:3f604243eb372b9220986e037956a3f67b125701@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T150000Z
+SUMMARY:Staatsorchester Kassel – Neujahrskonzert– Alles tanzt
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/neujahrskonze
+ rt-alles-tanzt-staatsorchester-kassel-interim-des-staatstheater-kassel-ka
+ ssel-292137/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe741530baa216ecdbcc30e38f9fca1291e2a73@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T180000Z
+SUMMARY:Ina Müller und Band - Die 6.0 Tour
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=cd0e6b80dee67cf8aa38f10dbef5bf
+ d3
+END:VEVENT
+BEGIN:VEVENT
+UID:58fed04f1d81efee20ff2d67e878d60d417b8313@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T190000Z
+SUMMARY:Afsky + Naxen
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=f45debac14adaaa6c9a029975e8105
+ 99
+END:VEVENT
+BEGIN:VEVENT
+UID:45abd5cf6f4150f1e1c625b2e70cbe01f32a1ece@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270110T190000Z
+SUMMARY:Alexandr Misko - »Final Boss Tour«
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/alexandr-misko/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc0d55463b7fe5c2a4475329f8aaacebb0040fd6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T180000Z
+SUMMARY:Benefizkonzert für Nepal
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=531a08fdc419b4695c4c3b1f696fdb
+ 00
+END:VEVENT
+BEGIN:VEVENT
+UID:dc76e690ad4fea744945bf935b8ed1ff502977d7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T180000Z
+SUMMARY:Beschwingt ins neue Jahr
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=a63648c51e7a7e56702f7233a8c936
+ ae
+END:VEVENT
+BEGIN:VEVENT
+UID:aaece3fe0e39130b0996e1c05c0ea872098dcc16@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T180000Z
+SUMMARY:Trio Palatiniore – 3. Kammerkonzert
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kammerkonze
+ rt-trio-palatiniore-foyer-interim-des-staatstheaters-kassel-kassel-292516
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:35cd39b1e9fcba47e8c7e63fa72b99580510248a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270111T190000Z
+SUMMARY:Joern and the Michaels
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/joern-and-the-michaels-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c82dee121e57c73863e9b982a042bc0e1aa8d92@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T180000Z
+SUMMARY:Auftritt!
+LOCATION:Ev. Kirche Kassel-Rothenditmold\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ecbb28aa7ac1224da25a656402883f
+ 17
+END:VEVENT
+BEGIN:VEVENT
+UID:2899010a585d5385fa8f0f986e89c266908c3394@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270112T190000Z
+SUMMARY:Fables of Beat – Erinnerung an die Beatles
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/fables-of-beat/
+END:VEVENT
+BEGIN:VEVENT
+UID:c14bfa69db9c78c511b777eaed9680d0a2730320@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T180000Z
+SUMMARY:piano
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=60855125b3fe3915a7918f1997057b
+ 23
+END:VEVENT
+BEGIN:VEVENT
+UID:491cc302b52d7537431651139c2929dd67405a75@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T190000Z
+SUMMARY:Bella Ella – PfeilStyle
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/bella-ella/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dccae4ce85aee7e055d1e4d6471e6f56975eba9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270113T190000Z
+SUMMARY:tAKiDA – Section 7 Tour
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/section-7-tou
+ r-takida-probonio-arena-kassel-282213/
+END:VEVENT
+BEGIN:VEVENT
+UID:478d308b502e00c5a43958d82e4c34231fb6183a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T180000Z
+SUMMARY:Musikalischer Abend (Session)
+LOCATION:Werkstatt Kassel\, Kassel
+URL:https://www.wasgehtapp.de/location.php?id=10351
+END:VEVENT
+BEGIN:VEVENT
+UID:3380393f7d321ebd21d4390fdf270b0e040d0fc9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T190000Z
+SUMMARY:Isabel Varell
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/isabel-varell-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:71a1b63e9f256c7d49670cc948517a617dbd11cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T190000Z
+SUMMARY:Local Django Trio - feat. Sylvia Vollmer-Werner
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/local-django-trio-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:70df3db6f9db2bd77ac32f80624fd8e180859637@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270114T190000Z
+SUMMARY:Ramblin‘ Blue Jays (verlegt\, Datum prüfen)
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/ramblin-blue-jays/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffeaa2d4274bc06c708b896ec9ab1336e018389d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T183000Z
+SUMMARY:Chaos Path Cd Releaseshow + Celtic Front + Zero Degree
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b3df62306e3634e8fb66e6633260a7
+ ec
+END:VEVENT
+BEGIN:VEVENT
+UID:3d00f6f94a89fef1d63184ad6f1f16f499d28f71@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T190000Z
+SUMMARY:Chaos Path Cd Releaseshow + Celtic Front + Zero Degree
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=b3df62306e3634e8fb66e6633260a7
+ ec
+END:VEVENT
+BEGIN:VEVENT
+UID:7293a8f80a1d2a9694d59d23db10a768e0fddb9a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T190000Z
+SUMMARY:CountryMo and the Catfish
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/countrymo-and-the-catfish/
+END:VEVENT
+BEGIN:VEVENT
+UID:899aac8e443108e77181625bd46f7f12f70b4945@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T193000Z
+SUMMARY:Dr. King Schulz – Doppelkonzert
+LOCATION:Joe's Garage Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/doppelkonzert
+ -dr-king-schulz-joes-garage-kassel-kassel-292750/
+END:VEVENT
+BEGIN:VEVENT
+UID:b03bf210ccfc294c72644314ef0cf1cf0101095b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T193000Z
+SUMMARY:Konzert: Sedlmeir (Chanson /Garage / Rock n Roll)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-sedlmeir-chanson-garage
+ -rock-n-roll/
+END:VEVENT
+BEGIN:VEVENT
+UID:f8c7af3a1f6fc200a3b70139945af06d0d704980@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270115T193000Z
+SUMMARY:Valentin Findling und Liveband – The Music Of Queen Live - Tour
+  2027
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/the-music-of-
+ queen-live-tour-2027-valentin-findling-und-liveband-stadthalle-kassel-kon
+ gress-palais-kassel-kassel-267018/
+END:VEVENT
+BEGIN:VEVENT
+UID:53f5d2d09441b8823c21a69ef0257f8349408399@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T170000Z
+SUMMARY:4. Sinfoniekonzert – 525 Jahre Ewig Anfang
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=167993bdbbca6fd7509db5f3ded394
+ fc
+END:VEVENT
+BEGIN:VEVENT
+UID:8671d50c9531dc884a0b1fd06fd3dcee2af23498@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T190000Z
+SUMMARY:The Dark Tenor – Neujahrskonzert
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/neujahrskonze
+ rt-the-dark-tenor-stadthalle-kassel-kongress-palais-kassel-kassel-267019/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac30847a199ba8d1bdbea3fa470c2f62508d255a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270116T190000Z
+SUMMARY:Up For Debate + Best Before Monday
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=80c45490f0fd9f7698553ae04c074b
+ 0e
+END:VEVENT
+BEGIN:VEVENT
+UID:bc21cf3f2bc6861ddd4822262bd0b2455d04d887@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T170000Z
+SUMMARY:4. Sinfoniekonzert – 525 Jahre Ewig Anfang
+LOCATION:Staatstheater Kassel - INTERIM\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=3db7454351966f355d7172b56cec94
+ 4e
+END:VEVENT
+BEGIN:VEVENT
+UID:120312688a05bcdb3615b7310070b87ec2ace6bf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T190000Z
+SUMMARY:Mojo Vibes
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mojo-vibes-th
+ eaterstuebchen-kassel-281218/
+END:VEVENT
+BEGIN:VEVENT
+UID:5977f850a88f7c13e50549002652383156432843@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270117T190000Z
+SUMMARY:The White Bats
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/the-white-bats/
+END:VEVENT
+BEGIN:VEVENT
+UID:f14ec2fbe8e122ead39a76f85bd82e442c31783b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T180000Z
+SUMMARY:Auftritt!
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=b004616a50ddea285c9b0c6b270fbc
+ 4e
+END:VEVENT
+BEGIN:VEVENT
+UID:709b55dbc7715c68b64d41586ff63effd13efbcd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270118T190000Z
+SUMMARY:Happy Monday BluesSession
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/bluessession-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:15b16dde61feaf38a0b713ca43442d62bad099dc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T100000Z
+SUMMARY:Staatsorchester Kassel – Jugendkonzert Oh Fortuna! Stelle dich 
+ dem Schicksal - Carmina Burana
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jugendkonzert
+ -oh-fortuna-stelle-dich-dem-schicksal-carmina-burana-staatsorchester-kass
+ el-interim-des-staatstheater-kassel-kassel-292207/
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6266e854950351241ec09e4905d1d8ffa94810@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T180000Z
+SUMMARY:fiato
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=d8e9968c943750a4aefbc307efb22b
+ cd
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8551b155af6becc64e03e64b62265174af058e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T183000Z
+SUMMARY:Castiel + Changing Tides + Kuma
+LOCATION:Kulturhaus dock 4 - Studiobühne\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=01ebe01643401d7859d5bf26bd2dc8
+ 7c
+END:VEVENT
+BEGIN:VEVENT
+UID:29d71043ac4a78792964ce0c3a28c57c64c91bfc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T183000Z
+SUMMARY:Morello / Francel / Faller
+LOCATION:Kaffee Rösterei Kühn & Carter\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=ea3e08c08224f84f6571bc1bc3c07e
+ 0e
+END:VEVENT
+BEGIN:VEVENT
+UID:e40b1346f054ce3532a9e73e40a67c4600ba6a94@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270119T190000Z
+SUMMARY:Maik Krahl Quartet
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/maik-krahl-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:72b02cfc2c332f1ead5fe466cd431ea70bbc705b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270120T180000Z
+SUMMARY:coll'arco
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c03a484befd350d78f1784e78dc3b4
+ d0
+END:VEVENT
+BEGIN:VEVENT
+UID:e38cd99090fe30060250cd1eb9f71b31da725c1c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270121T180000Z
+SUMMARY:Musikalischer Abend (Session)
+LOCATION:Werkstatt Kassel\, Kassel
+URL:https://www.wasgehtapp.de/location.php?id=10351
+END:VEVENT
+BEGIN:VEVENT
+UID:0fd16afb2608974ea5d1ac5f45539575b50ef061@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270121T190000Z
+SUMMARY:City Lights
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/city-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:c730e0c92ce42ee16d0be23d719f2cc34f4e60ec@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T180000Z
+SUMMARY:Finale des Peredur-Wettbewerbs 2027
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=b6bb1a77f1272d1eaac84a63a3705c
+ b2
+END:VEVENT
+BEGIN:VEVENT
+UID:c529c0495a861aa2e9b52ab9116f720aa93f9a30@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T190000Z
+SUMMARY:Airstrike
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/airstrike/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6da9773db69efdcd67336544568eb40d065cf51@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270122T190000Z
+SUMMARY:Bandsupporter Contest 2027
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/bandsupporter-contest-2027-v
+ ier-super-bands-ein-eintritt-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:822e9b78724bc673b16238c890e004c58d18db67@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T160000Z
+SUMMARY:Schülerkonzert
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=82f4034bcbfb4f49d285d91d522759
+ 09
+END:VEVENT
+BEGIN:VEVENT
+UID:2b604942776dd92c3bf3c1fd7092d0022266420d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T190000Z
+SUMMARY:Drag Me To Grube + Aftershowparty
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=7df03b3bb9297f39222df80a80d9ed
+ b8
+END:VEVENT
+BEGIN:VEVENT
+UID:8eaa53c77caf3e03ed8a9ccafb401c8264eb71ca@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270123T190000Z
+SUMMARY:Konzert: Bantam / M.a.m.a (Punkrock)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-bantam-m-a-m-a-punkrock
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:809f794aad08795daf2356d5ae2548175871367f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T170000Z
+SUMMARY:Helmut Eisel\, Nino Deda – Die Stimme der Seele. Holocaust-Gede
+ nkkonzert
+LOCATION:Karlskirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-stimme-de
+ r-seele-holocaust-gedenkkonzert-helmut-eisel-nino-deda-karlskirche-kassel
+ -293160/
+END:VEVENT
+BEGIN:VEVENT
+UID:47f4f420fda5c4406912cb2e4b9a17faf7f59c9d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T180000Z
+SUMMARY:Giora Feidman - For a Better World - 80. Bühnenjubiläum
+LOCATION:Markuskirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5ae0f76c22059052e1186d272effd6
+ b5
+END:VEVENT
+BEGIN:VEVENT
+UID:17688b7200db0efd551e543e7c8fb1ec8fd7ad04@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T190000Z
+SUMMARY:Chip n' Steel
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/chip-n-steel/
+END:VEVENT
+BEGIN:VEVENT
+UID:5025fe720afb1b85779c5f3a6c1e458861859bda@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270124T191500Z
+SUMMARY:Masha Bijlsma Band feat. Ben van den Dungen – Jazz im TiF
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jazz-im-tif-m
+ asha-bijlsma-band-feat-ben-van-den-dungen-tif-theater-im-fridericianum-ka
+ ssel-292524/
+END:VEVENT
+BEGIN:VEVENT
+UID:a8516a73607f4d0049eda4bab35d4192eb11c619@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270125T190000Z
+SUMMARY:Madrugada
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/madrugada/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfa48ea902083c8287d06053468b1a00cd474b4e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T170000Z
+SUMMARY:Merci Udo! Die Hommage an Udo Jürgens
+LOCATION:Konzertsaal – Institut für Musik – Uni Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=7552fabe5e700a781ebb82a6d5cb88
+ 4a
+END:VEVENT
+BEGIN:VEVENT
+UID:dab29e358948d5eba233d16b8d2dc0b1963fe975@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270126T190000Z
+SUMMARY:Martin Listabarth Trio – In Her Footsteps
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/martin-listabarth-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:85f3e155d766bd3320bd2fe1664998d569802c53@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270127T180000Z
+SUMMARY:Studio Neue Musik
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a66522c02ed4e7eac091e923ecd96c
+ 59
+END:VEVENT
+BEGIN:VEVENT
+UID:beeec0f604062bd6f25a43ffbec8fc79d296dd3e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270127T190000Z
+SUMMARY:BEAT goes Stübchen - Chani & Noëmi
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/beat-goes-stuebchen-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9de1be78ad113168b87de6941dcdac6a2b0201e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270128T180000Z
+SUMMARY:Musikalischer Abend (Session)
+LOCATION:Werkstatt Kassel\, Kassel
+URL:https://www.wasgehtapp.de/location.php?id=10351
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc19c12c9fbdd6fc0ae4c3c905b3ed0228956d8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270128T183000Z
+SUMMARY:Open Stage mit Sora - Das Wohnzimmerkonzert in Kassel
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0febcc5e57aae957ddf75a2954f967
+ 07
+END:VEVENT
+BEGIN:VEVENT
+UID:9351211d051964ba4fdfdc634b22556790e99810@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270128T190000Z
+SUMMARY:Arne Jansen & Stephan Braun – Short Stories
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/arne-jansen-stephan-braun/
+END:VEVENT
+BEGIN:VEVENT
+UID:b518cf286dad619734b0e71661ab03d1d12d9935@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270128T190000Z
+SUMMARY:Impalement + Streams Of Blood + Nekrochapel
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=341d8f609610815ad754bec5113d7b
+ e8
+END:VEVENT
+BEGIN:VEVENT
+UID:fcaac91088a3e1c734083d78aa17a19a1c2efb9d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T083000Z
+SUMMARY:Junges Staatstheater Kassel – Lauscher auf! – Streichinstrume
+ nte
+LOCATION:Opernhaus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lauscher-auf-
+ streichinstrumente-junges-staatstheater-kassel-opernhaus-kassel-kassel-29
+ 3968/
+END:VEVENT
+BEGIN:VEVENT
+UID:20a643c6b177a7bcb0aac82cd263904bc515b71c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T100000Z
+SUMMARY:Junges Staatstheater Kassel – Lauscher auf! – Streichinstrume
+ nte
+LOCATION:Opernhaus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lauscher-auf-
+ streichinstrumente-junges-staatstheater-kassel-opernhaus-kassel-kassel-29
+ 3968/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf00005737843b942b4ae2510b2fce777c31f5fe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T180000Z
+SUMMARY:vision string quartet
+LOCATION:Erlöserkirche Kassel-Harleshausen\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=185ccc3826ae5897d24231b7b90b67
+ 85
+END:VEVENT
+BEGIN:VEVENT
+UID:1019ec0a70063e2afb6f006ac06a8b5bbef63b58@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T183000Z
+SUMMARY:Su-Min "The Unfolding"
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0babb8f63c7da4fcbff8c9668e56a0
+ d3
+END:VEVENT
+BEGIN:VEVENT
+UID:4775a805d4b41dee3920464737adc3219348d872@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T190000Z
+SUMMARY:Demented Are Go + Killdrive
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8660032d55f325d0602cceba4cbf73
+ 04
+END:VEVENT
+BEGIN:VEVENT
+UID:32b3b068ac7b7d2b49dccb6755989d7f979cb775@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T190000Z
+SUMMARY:Four Imaginary Boys – A Tribute To The Cure
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/a-tribute-to-
+ the-cure-four-imaginary-boys-kulturzentrum-faerberei-283350/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8790443ba60bf7750789ac707fb5d5bb3b33a23@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T190000Z
+SUMMARY:Lance Lopez
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/lance-lopez/
+END:VEVENT
+BEGIN:VEVENT
+UID:591bd2bb330a71b895a3b25c9367e3533f958aaf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270129T220000Z
+SUMMARY:Wytches' Brew - Von Dudelsack bis E-Gitarre!
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=7e74b577b8217699d4b5f547a116bc
+ 8b
+END:VEVENT
+BEGIN:VEVENT
+UID:493429751764aaf09e01af6217ded0846bd9368f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:Silobrand Frostival
+LOCATION:Morschen (Wichte)\, Morschen (Wichte)
+URL:https://silobrand.de/silobrand-frostival/
+END:VEVENT
+BEGIN:VEVENT
+UID:e21fa3c08def01ec8a8ef61451b5f9828d3f17e5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T180000Z
+SUMMARY:Sinfoniekonzert
+LOCATION:Karlskirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c49ee528d257cff8b56934538ea78d
+ 81
+END:VEVENT
+BEGIN:VEVENT
+UID:7a63526854b81294f3deadd4c77efbf03e3eb2bc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T183000Z
+SUMMARY:Salsa Party zum Feiertag – Salsa\, Cumbia und Merengue
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=98667e948f10c6728deb20be3a9bdd
+ d1
+END:VEVENT
+BEGIN:VEVENT
+UID:cecf50372d737cafad235db0a41a496a182d8b8e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T190000Z
+SUMMARY:Hammerhead + Vostok Import
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=8ac3684447fcb10cc439db25e84919
+ e9
+END:VEVENT
+BEGIN:VEVENT
+UID:153ec657e27bf160c24cb1196f74dc25b317f2c4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T191500Z
+SUMMARY:Hooperloop: Freezing Time
+LOCATION:tif - Theater im Fridericianum\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/hooperloop-fr
+ eezing-time-tif-theater-im-fridericianum-kassel-292199/
+END:VEVENT
+BEGIN:VEVENT
+UID:030ae7c103aa49113ac4a5b9a5a75b9c41b1daaf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270130T220000Z
+SUMMARY:Crossing All Over
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a5370405ff54e379a2435d98ec701e
+ b9
+END:VEVENT
+BEGIN:VEVENT
+UID:181424cf9ea50bf2cc0bff6a87483640026fb1f6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T130000Z
+SUMMARY:Junges Staatstheater Kassel – Lauscher auf!
+LOCATION:Opernhaus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lauscher-auf-
+ junges-staatstheater-kassel-opernhaus-kassel-kassel-293970/
+END:VEVENT
+BEGIN:VEVENT
+UID:1422b1926a2bbc393bbbcb5bbf87256e0603dbe2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T143000Z
+SUMMARY:Junges Staatstheater Kassel – Lauscher auf!
+LOCATION:Opernhaus Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lauscher-auf-
+ junges-staatstheater-kassel-opernhaus-kassel-kassel-293970/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f62b089287276ac512ae595ab2bc2295aac292e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T150000Z
+SUMMARY:Acapella-Fusion-Pop mit dem HouseCore
+LOCATION:Palais Bellevue - Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2a72cfd8db91ece97e16430322788a
+ 91
+END:VEVENT
+BEGIN:VEVENT
+UID:fe53eb9ae4ce1632d5f2e24043ef2230194e7c5a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T170000Z
+SUMMARY:Geistliche Abendmusik
+LOCATION:Christuskirche Wilhelmshöhe\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=5b23084e8418f70115d93df5381e07
+ b5
+END:VEVENT
+BEGIN:VEVENT
+UID:0344cc440a93a6e3faa27f5e8f19a1ba917f0d20@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T180000Z
+SUMMARY:Gutalax + Most Hated
+LOCATION:Schlachthof\, Kassel
+URL:https://www.regioactive.de/events/19131/kassel/veranstaltungen-party-
+ konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:373194cf94f213fd0f5713bfdeb0581508ff2f90@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T190000Z
+SUMMARY:Blue City
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/blue-city/
+END:VEVENT
+BEGIN:VEVENT
+UID:6339659567d229a2acc6b0fb0d781a74954d05aa@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270131T190000Z
+SUMMARY:David Ramirez
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=883e685b0cc1ef12aac02dc59f64c0
+ c8
+END:VEVENT
+BEGIN:VEVENT
+UID:c470718267c3fbb9abe7df53606df67f59b41d22@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270201T180000Z
+SUMMARY:Auftritt!
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=40627aee314fe11f4a5373cafb4783
+ e5
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2ffcf647c5b29fbd22da63f388cb960e2a7cd9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270201T190000Z
+SUMMARY:VocaYou
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/vocayou/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed4499ea4830f844d656f084f8b018acb6f8ca3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270202T190000Z
+SUMMARY:Hannes Hirth Trio
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/hannes-hirth-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab317225dcae46afb3788c2a4ea9d0e348fe8cd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270203T180000Z
+SUMMARY:insieme
+LOCATION:Palais Bellevue\, Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=19e68533fc6dc2740e5302895adc96
+ 30
+END:VEVENT
+BEGIN:VEVENT
+UID:0ea0b885eb7cbefe8a91ca56e7d051427a666395@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270203T190000Z
+SUMMARY:Soul2Soul
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/soul2soul-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9ce423081e442c76bd0b72b278514454023ee1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270204T180000Z
+SUMMARY:Auftritt!
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=ec01a030ffcfe0cc652fcb03c92af3
+ 9e
+END:VEVENT
+BEGIN:VEVENT
+UID:8323c7148723215b31beb1ce16630cede1b9bfb0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270204T180000Z
+SUMMARY:Musikalischer Abend (Session)
+LOCATION:Werkstatt Kassel\, Kassel
+URL:https://www.wasgehtapp.de/location.php?id=10351
+END:VEVENT
+BEGIN:VEVENT
+UID:838bfcba72ec56bbb6ac9f280fd6898e8fb89d65@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270204T183000Z
+SUMMARY:Robert Brettschneider – MooNwalk 33
+LOCATION:MooN food & bar\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/moonwalk-33-r
+ obert-brettschneider-moon-food-bar-kassel-294037/
+END:VEVENT
+BEGIN:VEVENT
+UID:92ad64926fc611e7612a90f121602886b6f1f59f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270204T190000Z
+SUMMARY:Mirna Bogdanović
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/mirna-bogdanovic/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb62d645afa2c83fd0a8d5bd08a280cf3082eee8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270204T190000Z
+SUMMARY:Still Talk x Catapults
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=51507a3a926702f0426ddef29442ac
+ 0d
+END:VEVENT
+BEGIN:VEVENT
+UID:60ef9f7f83bff1b4bfb96aa8e825cba09b55c537@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T160000Z
+SUMMARY:Dizzy Disco - AQUATASTISCH
+LOCATION:Kulturzentrum Schlachthof\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=44c2fb195692b1e7e92b3d33eb0aea
+ 9c
+END:VEVENT
+BEGIN:VEVENT
+UID:1e6111082a9b558ea797f292ba27df40f1380dac@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T180000Z
+SUMMARY:Klangbrücken und Kapriolen
+LOCATION:Karlskirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0e7af90a9f613aecc281886b4b2287
+ ed
+END:VEVENT
+BEGIN:VEVENT
+UID:f5646d3772a7b5555e8696e3b399633d95690342@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T181500Z
+SUMMARY:Unheilig & Special Guests – Liebe\, Glaube\, Monster Tour 2026/
+ 27
+LOCATION:Nordhessen Arena Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/liebe-glaube-
+ monster-tour-2026-27-unheilig-special-guests-probonio-arena-kassel-262595
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:e587d1cff38a2298e3de51a580a32f3696474df4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T190000Z
+SUMMARY:Peter Illmanns 80er Show - Eine Zeitreise in das Kult-Jahrzehnt
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/peter-illmanns-80er-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4e13dc8cae1f714f77bbd582f4af7f575d6bb9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270205T193000Z
+SUMMARY:Bsk + Das Aus Der Jugend
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6830237a8bd45bcc34caefc19f9ac0
+ 37
+END:VEVENT
+BEGIN:VEVENT
+UID:906ad3bc41e30cf33e69f5f56782042d13cf94b8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T183000Z
+SUMMARY:Chattenclub statt Carneval
+LOCATION:Palais Bellevue - Remise\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=749f93b044e70bc216d520af38a882
+ fb
+END:VEVENT
+BEGIN:VEVENT
+UID:7e32469b0ef557b0dcdd9cc1c77924decdabb301@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T190000Z
+SUMMARY:Excrementory Grindfuckers + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d7af96444c583aa6e7286ef49cf9e7
+ 2e
+END:VEVENT
+BEGIN:VEVENT
+UID:4e772e7a97775f47506fc9a01984e2236a2882d7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270206T220000Z
+SUMMARY:No Tears for the Creatures of the Night
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=16e28b67b12d22b363ab05c336c2a1
+ a2
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4a887b09fff290ee03c2c7d9c10ca46f72a872@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T180000Z
+SUMMARY:Am Siebten - Virtuoso
+LOCATION:Evangelische Martinskirche Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=d87c01b3e052cba4c71eaaef89b239
+ 26
+END:VEVENT
+BEGIN:VEVENT
+UID:b2417dba0e529f86fb97ba01863349b7764973de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270207T183000Z
+SUMMARY:Jacobs international Band-Night
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/jacobs-international-band-night
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:fbbcc26343f5c34fa2f4043266cf175cac344e9b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270208T183000Z
+SUMMARY:Jazzrausch Bigband - Euphoria
+LOCATION:Anthroposophisches Zentrum\, Kassel
+URL:https://www.theaterstuebchen.de/event/jazzrausch-bigband/
+END:VEVENT
+BEGIN:VEVENT
+UID:e638ad56bf3e40d128773a5c17a368814f7fe734@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270208T190000Z
+SUMMARY:5. Sinfoniekonzert – 525 Fatum und Freiheit
+LOCATION:Staatstheater Kassel - Schauspielhaus\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=837855529c3dfd13b9f9e8e5eb3485
+ b7
+END:VEVENT
+BEGIN:VEVENT
+UID:e6a21bf79b338423b53f45734a6d87ab5464270c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270208T190000Z
+SUMMARY:Die neue Filmmusik Show
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-neue-film
+ musik-show-bar-seibert-kassel-285979/
+END:VEVENT
+BEGIN:VEVENT
+UID:93a4823f829de70d69fe2ac75b4c43502c1f89ea@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270209T180000Z
+SUMMARY:tirando
+LOCATION:Musikakademie der Stadt Kassel "Louis Spohr" Konzertsaal\, Kasse
+ l
+URL:https://www.kassel.de/rce-event.php?id=11e72a54274ccc8393316de679c97b
+ 5d
+END:VEVENT
+BEGIN:VEVENT
+UID:684b203f344fabb9e237748600fcea6449811e0f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270209T190000Z
+SUMMARY:Die neue Filmmusik Show
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-neue-film
+ musik-show-bar-seibert-kassel-285980/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd358e517f49743f61090a1e44bb6e4cefbba21@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270209T190000Z
+SUMMARY:Garage Bluesband
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/garage-blues-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb972123e1aff489a52ec4c9c84e6d867aeeed4f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T183000Z
+SUMMARY:Piano-Abend – Your Songs! präsentiert von Rainer Rompel
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=a2b6a712ff2f82e097409554b08bd7
+ 34
+END:VEVENT
+BEGIN:VEVENT
+UID:433e5cadfe3bd3c53ca491c74ed7c2f9f4b8b715@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T190000Z
+SUMMARY:Falco Meets Amadeus
+LOCATION:Kongress Palais Kassel - Stadthalle\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=0990d568ed0dab751c9175b134c177
+ eb
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf3d94a6aceef120fa92fbc390ecac3aa9c6cb3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T190000Z
+SUMMARY:Popularmusik
+LOCATION:Theaterstübchen - Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=17779ace2f833aa61cf85e96ddd5d3
+ b9
+END:VEVENT
+BEGIN:VEVENT
+UID:cd1afb561f8cb9f07f2f43c67f375b6957b45387@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270210T190000Z
+SUMMARY:Semester-Abschlusskonzert Jazz/Pop - PfeilStyle
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/semester-abschlusskonzertjazz-p
+ op/
+END:VEVENT
+BEGIN:VEVENT
+UID:71bd9d5fe5f5c432985939449812c8bf35f507d2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T180000Z
+SUMMARY:Sieben Leidenschaften für das Leben
+LOCATION:Karlskirche\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=2582cbb37d689678e9c04c0fc06a85
+ a5
+END:VEVENT
+BEGIN:VEVENT
+UID:44c0f6caa591c1dd41821e680bec89d060a6d4bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T183000Z
+SUMMARY:Robert & Miko
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=af2591a511498438f12293872c59bc
+ 9b
+END:VEVENT
+BEGIN:VEVENT
+UID:811ef6d4abd6953ae01a74c58a01c22fda4f8d26@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T190000Z
+SUMMARY:RasgaRasga - XX - Jubiläumstour 2027
+LOCATION:Schlachthof\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9cc237a9d170033f5a4dae05a4f7cc
+ 17
+END:VEVENT
+BEGIN:VEVENT
+UID:6d05cd5828eb2c01c61a286f9fd776dcb2753541@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270211T190000Z
+SUMMARY:Vanja Sky
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/vanja-sky/
+END:VEVENT
+BEGIN:VEVENT
+UID:02c5697701b9e270dd7922f78c2153b967f1dfb7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T183000Z
+SUMMARY:New Vintage Band – Soul\, Funk & Groove
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=99d4fa294e3a7686e2d2f3639e6241
+ 24
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e434c40639f70ebf50b171914793a6cc31ef82@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T190000Z
+SUMMARY:140 Jahre Wackernagel / Lüker
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/140-jahre-wackernagel-lueker/
+END:VEVENT
+BEGIN:VEVENT
+UID:7647c5d5b411a1e425676f3dc42dbd8856f65ea4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270212T190000Z
+SUMMARY:Laudare + AUßERWELT
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=47394c63bfddb61dec407a3d0bce8c
+ 5b
+END:VEVENT
+BEGIN:VEVENT
+UID:e6e96650a19ab98895e2bf02fa7caca70cf2db20@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T183000Z
+SUMMARY:La Royal Tango: „Zwischen Sehnsucht und Leidenschaft“
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=454deee1cdec83766757eefaf0bf33
+ f7
+END:VEVENT
+BEGIN:VEVENT
+UID:fcdddf8c6dd82fc789551ab010301682842e7865@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T190000Z
+SUMMARY:Solowegge in Kassel - Butterwegge Solo feat. Max Kupke
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=c69c386c6630749e7f1b3d304cec56
+ a1
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac98f78f9ddb19f75d6818ed6950295158311db@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270213T213000Z
+SUMMARY:Goldgrube Y2K Party Kassel - Tanz in den Valentinstag
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=407bc35ed0f35a8d19ce1c5742fee5
+ 4f
+END:VEVENT
+BEGIN:VEVENT
+UID:e8ff5ab365dafd24f228a72c5d1fa466eeb92b40@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T150000Z
+SUMMARY:Sora präsentiert: Lovesongs Candle Concert
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6f2be22f5c599956eda7026aaf0b90
+ dc
+END:VEVENT
+BEGIN:VEVENT
+UID:4e9331ae9eb1e17cabfa3b4a298070dc0fc78e48@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T183000Z
+SUMMARY:Sora präsentiert: Lovesongs Candle Concert
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=6f2be22f5c599956eda7026aaf0b90
+ dc
+END:VEVENT
+BEGIN:VEVENT
+UID:6805ac05c94aaf15d2e0b3e68e02e035cbca5379@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270214T160000Z
+SUMMARY:Philharmonie der Solisten\, Vladik Otaryan – Vivaldi – Die Vi
+ er Jahreszeiten
+LOCATION:Ev. Kreuzkirche Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/vivaldi-die-v
+ ier-jahreszeiten-philharmonie-der-solisten-vladik-otaryan-ev-kreuzkirche-
+ kassel-kassel-282220/
+END:VEVENT
+BEGIN:VEVENT
+UID:679529e0da2ee3348838efe601ec11f6a716efcb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270215T180000Z
+SUMMARY:Staatsorchester Kassel – 4. Kammerkonzert
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/4-kammerkonze
+ rt-staatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-
+ 292173/
+END:VEVENT
+BEGIN:VEVENT
+UID:9042df8b3ed2f30c9dbbbda8ef0c7627566d2fb5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270215T190000Z
+SUMMARY:Happy Monday BluesSession
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/happy-monday-bluessession/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c21d81612e92aeaaad40cc0e1647554c5dc6fd9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T190000Z
+SUMMARY:Hermela Zadek
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/hermela-zadek/
+END:VEVENT
+BEGIN:VEVENT
+UID:3febf8d23e88580babc66169c07bfc531c396e03@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270216T190000Z
+SUMMARY:Triumpher\, Smoulder – Double Headliner Tour
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/double-headli
+ ner-tour-triumpher-smoulder-goldgrube-kassel-294099/
+END:VEVENT
+BEGIN:VEVENT
+UID:6493d078c7a9d3a17e9ca64cb5696359790b87ba@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T180000Z
+SUMMARY:Konzert zum Jahresauftakt - 2027
+LOCATION:Ständehaus Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=e3badb97996875172ebacc3a2f5984
+ c1
+END:VEVENT
+BEGIN:VEVENT
+UID:51cf3dc3a38816465bf0c40fec26ced02187b112@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270217T190000Z
+SUMMARY:Lars Gehrmann präsentiert: The Jazzed Up Jam Session
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=9f84ed738e0b755c95691188422a20
+ 4b
+END:VEVENT
+BEGIN:VEVENT
+UID:ca9d060979b357adb8b3c5c833f180d50e38f908@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270218T190000Z
+SUMMARY:Radio Rumeli – Balkan Grooves mit Herz und Seele
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=cd45b89769d9343b5950159e5ba10e
+ 8d
+END:VEVENT
+BEGIN:VEVENT
+UID:83cc3a085886a51f999c4a47daa74dc10ddccb87@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270218T190000Z
+SUMMARY:Ulla Meinecke - »Mein Tag«
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/ulla-meinecke/
+END:VEVENT
+BEGIN:VEVENT
+UID:b35a35bb480dfd4a0a99b59c8cb6f39bfc8cd6dd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T183000Z
+SUMMARY:Tanith Record Release Show am Releasetag - Goldgrube 19.02.27 Sup
+ port: Burning Hellmet
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=fea12cd4be33d6ec4bbca0d3318de1
+ 49
+END:VEVENT
+BEGIN:VEVENT
+UID:aaef3abd2bd39f60ed67b16a6da09c0fa999b81c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:Tanith Record Release Show am Releasetag - Goldgrube 19.02.27 Sup
+ port: Burning Hellmet
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=fea12cd4be33d6ec4bbca0d3318de1
+ 49
+END:VEVENT
+BEGIN:VEVENT
+UID:098f592dd6547c3b5a14393e9d7e84a606c69244@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:Schatzgräber am Werk - Best-of-Abend - »Kronjuwelen«
+LOCATION:Theaterstübchen Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/schatzgraeber-am-werk/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c999f66105d8943d738359baf0491ac53c0bb1d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270219T190000Z
+SUMMARY:„Wild2Night“
+LOCATION:Goethes PostamD Kulturverein e.V.\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=274acc9a68c4a4eeee5f5d8670c09c
+ 5e
+END:VEVENT
+BEGIN:VEVENT
+UID:fa667beb32a48206693c12ca0801a201cb9b1671@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T183000Z
+SUMMARY:Groove T. – Soul\, R’n’B und Rock
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/soul-rnb-und-
+ rock-groove-t-goethes-postamd-kassel-281924/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b35c0cd24822352b201d59d6d947d988029034a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T190000Z
+SUMMARY:Alex im Westerland – Die Ärzte und Die Toten Hosen Tribute
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-aerzte-un
+ d-die-toten-hosen-tribute-alex-im-westerland-kulturzentrum-faerberei-2833
+ 52/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc1182698ec966552e5c3c806c8cbc0d1759e38e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T190000Z
+SUMMARY:Berlin\, Du coole Sau - Eine Liebeserklärung
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/berlin-du-coo
+ le-sau-eine-liebeserklaerung-stadthalle-kassel-kongress-palais-kassel-kas
+ sel-267020/
+END:VEVENT
+BEGIN:VEVENT
+UID:66c6486425d28521d7cc6c81e4bf335d8ae7772d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270220T190000Z
+SUMMARY:Blechreiz\, Rogue Steady Orchestra – Blechreiz + Rogue Steady O
+ rchestra
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/blechreiz-rog
+ ue-steady-orchestra-goldgrube-kassel-kassel-293807/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc4fbcce7cfd66727d138de665aaebe0694ef15a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T140000Z
+SUMMARY:New York Gospel Stars – Tour 2026/2027 – Abendkonzert
+LOCATION:Ev. Kreuzkirche Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tour-2026-202
+ 7-abendkonzert-new-york-gospel-stars-ev-kreuzkirche-kassel-kassel-281767/
+END:VEVENT
+BEGIN:VEVENT
+UID:e57c7d9def1551ce7aaab7b05ed29e6127c329e1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T180000Z
+SUMMARY:New York Gospel Stars – Tour 2026/2027 – Abendkonzert
+LOCATION:Ev. Kreuzkirche Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tour-2026-202
+ 7-abendkonzert-new-york-gospel-stars-ev-kreuzkirche-kassel-kassel-281767/
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c3a81c06fab92fb7cd9044308bb4d6fc1373c4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T190000Z
+SUMMARY:New York Gospel Stars - Live In Concert 2026/2027
+LOCATION:Kreuzkirche Kassel\, Kassel
+URL:https://www.kassel.de/rce-event.php?id=1bd68a687805327c5291dd799d5d01
+ 0f
+END:VEVENT
+BEGIN:VEVENT
+UID:57d5ba5eaa8b99e33a44cb36d4a9395a8b2a410d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T190000Z
+SUMMARY:Norman Beaker Band – Running Down The Clock
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/norman-beaker-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:82a558cd3c7f30286ecb98a586f547ba2cf0f861@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270221T190000Z
+SUMMARY:The Meteors + The Spooky Guests
+LOCATION:Schlachthof\, Kassel
+URL:https://www.regioactive.de/events/19131/kassel/veranstaltungen-party-
+ konzerte
+END:VEVENT
+BEGIN:VEVENT
+UID:1e2a86ed8ff8086e7754cde2274298bfe09aab55@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270223T190000Z
+SUMMARY:Filippou & Lucaciu
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/filippou-lucaciu/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3c09cfb3cf3d434015c2e640b3a7f19406a9308@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270224T190000Z
+SUMMARY:BEAT goes Stübchen – Gerhart & Daisy T
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/beat-goes-stuebchen-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9702e242dcb8fe8c0d61b9e1932c226bc32f4db@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T190000Z
+SUMMARY:Konzert: Prokop & The Click ’N’ Collectors (Rock n Roll / Roc
+ k-Folk)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-prokop-the-click-n-coll
+ ectors-rock-n-roll-rock-folk/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a344efdbd6824c95411a46e11ccfb75a890ba7d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T190000Z
+SUMMARY:Paddy goes to Holyhead
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/26-paddy-goes-to-holyhead/
+END:VEVENT
+BEGIN:VEVENT
+UID:40fdc7e11f918e5c44664c8e60f4b2b280d36fdf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270226T190000Z
+SUMMARY:The Headlines\, DISTøT – The Headlines + DISTøT
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/the-headlines
+ -distt-goldgrube-kassel-kassel-293808/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8c9a3c25838cc9dfc78a91ec14aba6c5720eb3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270227T190000Z
+SUMMARY:Beth Hart – Solo
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/solo-beth-har
+ t-stadthalle-kassel-kongress-palais-kassel-kassel-267021/
+END:VEVENT
+BEGIN:VEVENT
+UID:4cfad403eec077105ff99b2d6bebba842ede4fb4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270228T190000Z
+SUMMARY:Ursel Schlicht Sextett – Eröffnung 18. Kasseler JazzFrühling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/ursel-schlicht-sextett/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0615af0949558731da99b60a7d2fa45d2ebd1ce@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270301T190000Z
+SUMMARY:Die neue Filmmusik Show
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-neue-film
+ musik-show-bar-seibert-kassel-285981/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e478d1afccf00500cf8709b81bc7a322e20bca0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270301T190000Z
+SUMMARY:Tommy Castro & The Painkillers
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/26730/
+END:VEVENT
+BEGIN:VEVENT
+UID:b707b1a45a5d501f68047a8b1a0fadbe47367094@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270302T190000Z
+SUMMARY:Die neue Filmmusik Show
+LOCATION:Bar Seibert\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/die-neue-film
+ musik-show-bar-seibert-kassel-285982/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b677a3a53de765d286985ba1ff6e0c510f98c4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270302T190000Z
+SUMMARY:Nils Kugelmann Trio
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/nils-kugelmann-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:755f7cf3d0809e3904336702fdecf03d7e605043@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T183000Z
+SUMMARY:Thomas Stöckel – Ein Abend für Johnny Cash
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ein-abend-fue
+ r-johnny-cash-thomas-stoeckel-goethes-postamd-kassel-290696/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf95efbc7a13c69ab1e4464a8127ffd1b661e982@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270303T190000Z
+SUMMARY:Adam Bałdych und Jacob Karlzon
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/adam-baldych-und-jacob-karlzon/
+END:VEVENT
+BEGIN:VEVENT
+UID:affc600f9be436e7370bfff17abc3f7018af5d7b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270304T190000Z
+SUMMARY:Downset\, Ground 2A – Downset + Ground 2A
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/downset-groun
+ d-2a-goldgrube-kassel-kassel-293809/
+END:VEVENT
+BEGIN:VEVENT
+UID:11e53a4ff585906723d61d15a1c0905590ea409d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270304T190000Z
+SUMMARY:German-Italian Swing Quartet – 18. Kasseler JazzFrühling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/german-italian-swing-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c5134d50c45eda1547e1bd9a618425ddf9aad79@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T081500Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275891/
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf8445fc2def0afff1703ae62a5736df1fefe94@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T100000Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275891/
+END:VEVENT
+BEGIN:VEVENT
+UID:1677e964ee99c29703d19f25eca91e386999930c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T190000Z
+SUMMARY:Aly Keïta Trio feat. Mariam Koné – 18. Kasseler JazzFrühling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/aly-keita-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9d25c124d1cb4a1678cabc39d79bfd57f53edf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T190000Z
+SUMMARY:Eala – Symposion Tour 2027
+LOCATION:Schlachthof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/symposion-tou
+ r-2027-eala-kulturzentrum-schlachthof-kassel-kassel-279398/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c34ff618100cadff75fe0f7625cff8d2753843c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270305T190000Z
+SUMMARY:The Ugly Earthlings (A Tribute To Black Sabbath)
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/the-ugly-earthlings-a-tribut
+ e-to-black-sabbath-goldgrube-kassel-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f5ff89c9e23e7c88bcd3fb807261d16cd9520f1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270306T190000Z
+SUMMARY:Let the good times roll – Rockingham
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/let-the-good-
+ times-roll-rockingham-goethes-postamd-kassel-292870/
+END:VEVENT
+BEGIN:VEVENT
+UID:db4158abace1f16e814591e82489410ea4fda339@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270306T190000Z
+SUMMARY:Los Fastidios\, Karoshi – Los Fastidios + Karoshi
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/los-fastidios
+ -karoshi-goldgrube-kassel-kassel-293810/
+END:VEVENT
+BEGIN:VEVENT
+UID:2db3280dc7d5eb105916d9b8cac7a8fb266ebd4e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T130000Z
+SUMMARY:Staatsorchester Kassel – Konzert-Café
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/konzert-caf-s
+ taatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-2814
+ 57/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9a1cccbd0285f8d826ccdcbf5f151820c7962c0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T190000Z
+SUMMARY:Gama Bomb\, Traitor – Gama Bomb + Traitor
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/gama-bomb-tra
+ itor-goldgrube-kassel-kassel-293811/
+END:VEVENT
+BEGIN:VEVENT
+UID:ce2b3cddcb9a87660cf1f0c0e3799798ecb309c5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270307T190000Z
+SUMMARY:Nesrine Solo
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/nesrine-solo/
+END:VEVENT
+BEGIN:VEVENT
+UID:6dec798048b7f93145ea1218fd57b16930a44141@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270308T180000Z
+SUMMARY:KJAZZO - Das Kasseler-Jugend-Jazz-Orchester
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kjazzo-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:e50d66da9288576bc2a44b12f7e103050c5da8a3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270308T190000Z
+SUMMARY:Stefanie Boltz
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/stefanie-boltz-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a41e10b935970ce8d4f15571f0fcc11c99404f71@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270309T190000Z
+SUMMARY:ADHD
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/adhd-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd7c0fd447b1b6acab5e571f051a0892742bea1a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270309T191500Z
+SUMMARY:High Spirits\, Savage Master – Masters of Cassel – Tour 2027
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/masters-of-ca
+ ssel-tour-2027-high-spirits-savage-master-goldgrube-kassel-282229/
+END:VEVENT
+BEGIN:VEVENT
+UID:40287e5681e92c51d78f6e3c322aa6fd973e22e0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270310T183000Z
+SUMMARY:Girls Under Glass\, Pull Out Mind – Girls Under Glass + Pull Ou
+ t Mind
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/girls-under-g
+ lass-pull-out-mind-goldgrube-kassel-kassel-293812/
+END:VEVENT
+BEGIN:VEVENT
+UID:8deb425167dbcdc960663b50027ca63339caa054@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270310T190000Z
+SUMMARY:Camilla George
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/camilla-george-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:bad37923fda7394e426efd49426352b6353dbc73@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270311T190000Z
+SUMMARY:Bernd Begemann & Die Befreiung – 25 Jahre Jubiläumstour
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/25-jahre-jubi
+ laeumstour-bernd-begemann-die-befreiung-goldgrube-kassel-282230/
+END:VEVENT
+BEGIN:VEVENT
+UID:0196fcd72f8c6080d914625b0a98255ade118c78@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270311T190000Z
+SUMMARY:Cécile Verny Quartet
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/cecile-verny-quartet-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a52c001e4117534fe68e535a3719660042f92f0d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T190000Z
+SUMMARY:Pussy Riot
+LOCATION:INTERIM Staatstheater\, Kassel
+URL:https://www.theaterstuebchen.de/event/pussy-riot/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f0f8c615b1eaf6516053df16e271b797efb395f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T190000Z
+SUMMARY:Salomea – 18. Kasseler JazzFrühling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/salomea/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a4fd452e910e9643737faf5f32738aaedf2752@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270312T190000Z
+SUMMARY:TV Smith & The Bored Teenagers\, Helsinki Blockheads – TV Smith
+  & The Bored Teenagers + Helsinki Blockheads
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tv-smith-the-
+ bored-teenagers-helsinki-blockheads-goldgrube-kassel-kassel-293813/
+END:VEVENT
+BEGIN:VEVENT
+UID:dba378932afbbab024f746885efe9b4d08f568a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T160000Z
+SUMMARY:Burak Cebi – Eine Hommage an Ludovico Einaudi
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/eine-hommage-
+ an-ludovico-einaudi-burak-cebi-anthroposophisches-zentrum-kassel-ev-28821
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+UID:9726283f35d510a94d9d87f1297c2d0dfa8e92e4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T183000Z
+SUMMARY:Culcha Candela – Mit 25 durch die Nacht – Tour 2027
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/mit-25-durch-
+ die-nacht-tour-2027-culcha-candela-probonio-arena-283354/
+END:VEVENT
+BEGIN:VEVENT
+UID:39de6b190e4cada1b5667a9dfe2c739602ebed0f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T190000Z
+SUMMARY:Fliehende Stürme\, Die Bockwurschtbude – Fliehende Stürme + D
+ ie Bockwurschtbude
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/fliehende-stu
+ erme-die-bockwurschtbude-goldgrube-kassel-kassel-293814/
+END:VEVENT
+BEGIN:VEVENT
+UID:b1f2d1ba525fbceb08d787c86cb5a2af46666e07@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270313T191500Z
+SUMMARY:Frei.Wild
+LOCATION:Rothenbach-Halle\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:caf771d046b8016fea47adf0c39cf044b413dc3c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T140000Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275894/
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d3cd6ad52facb2458c94ebb56adb493c2bf24f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T154500Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275894/
+END:VEVENT
+BEGIN:VEVENT
+UID:12a0cdc4e2e72411cd77deb78641d1e00c9772f7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T150000Z
+SUMMARY:Kammersolisten Berlin – Vivaldi – Die Vier Jahreszeiten
+LOCATION:Martinskirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/vivaldi-die-v
+ ier-jahreszeiten-kammersolisten-berlin-martinskirche-290697/
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb110598470fc56316c008fa2a698f7ee0fd7a5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T170000Z
+SUMMARY:Simon & Garfunkel Revival Band – Feelin' Groovy
+LOCATION:Kassel Kreuzkirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/feelin-groovy
+ -simon-garfunkel-revival-band-ev-kreuzkirche-kassel-kassel-277651/
+END:VEVENT
+BEGIN:VEVENT
+UID:f30fd04c9406ffc941d8c64c1a55b43d3b4579a8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T190000Z
+SUMMARY:Girls In Airports
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/girls-in-airports/
+END:VEVENT
+BEGIN:VEVENT
+UID:79b1c26002d98a13c3096b2a62b58b3dec894b9f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270314T190000Z
+SUMMARY:Luicidal + Cold Haven
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/luicidal-cold-haven-goldgrub
+ e-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e89822ff1bc59b75ba173b39141ed113655dbd0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270315T081500Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275896/
+END:VEVENT
+BEGIN:VEVENT
+UID:380c2217fdb453e7facc48f22e3585874765d293@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270315T100000Z
+SUMMARY:2. Kinderkonzert - Tatort Klassik - Die Akte Bach
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/2-kinderkonze
+ rt-tatort-klassik-die-akte-bach-schauspielhaus-staatstheater-kassel-kasse
+ l-275896/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ef82a5aca79e1185fdade99a7866d3523f6c8c0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270315T190000Z
+SUMMARY:Susanne Vogt Trio - A Tribute to Woody Mann – 18. Kasseler Jazz
+ Frühling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/susanne-vogt-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:0db82246d3cf329b8af67bfe7f5f27d2ce9252f3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270316T190000Z
+SUMMARY:Kruse-Brown-Haberkamp-Schulte Quartett – 18. Kasseler JazzFrüh
+ ling
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kruse-brown-haberkamp-schulte-q
+ uartett/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2ddccd32f773bb410bf8aef104009a0cfbfb631@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270317T183000Z
+SUMMARY:JGS JazzClubNight
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/jgs-jazzclubnight/
+END:VEVENT
+BEGIN:VEVENT
+UID:97c608957ef5726e57a71cb55ab0f65e33884887@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270318T190000Z
+SUMMARY:Deadeye
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/deadeye/
+END:VEVENT
+BEGIN:VEVENT
+UID:855d6b6e12a2f1d84a6cb4b569c3b5271dce5377@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270319T190000Z
+SUMMARY:Caro Kiste Kontrabass – Songs für den bunten Menschenverstand
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/caro-kiste-kontrabass/
+END:VEVENT
+BEGIN:VEVENT
+UID:949fdbe0a3820f37cd7a4f477e9b7c7c372b625a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270319T190000Z
+SUMMARY:Erection – Plug It In Tour 2026
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/plug-it-in-to
+ ur-2026-erection-goldgrube-kassel-kassel-269498/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6d1eb3fcc508789827cd64d91196a8ed4702ff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T190000Z
+SUMMARY:Endgegner – Before the Moon Falls – A Live Game Music Concert
+LOCATION:Kulturhaus Dock 4\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/before-the-mo
+ on-falls-a-live-game-music-concert-endgegner-kulturhaus-dock-4-290655/
+END:VEVENT
+BEGIN:VEVENT
+UID:964d1b0c489d699d1422b76a95bfdeb885d6935d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270320T190000Z
+SUMMARY:Haggefugg – Wahnsinn\, Rock & Dudelsack Tour 2027
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/wahnsinn-rock
+ -dudelsack-tour-2027-haggefugg-goldgrube-kassel-kassel-269499/
+END:VEVENT
+BEGIN:VEVENT
+UID:18320b896b0e0affec51a9af76b901880059f22d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270321T190000Z
+SUMMARY:Die Sterne – Die Sterne - Wenn es Liebe ist 2027
+LOCATION:Kulturzentrum Schlachthof Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/wenn-es-liebe
+ -ist-2027-die-sterne-kulturzentrum-schlachthof-kassel-kassel-291823/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c69a39682d8aebd56f509921c4e619fa1e59016@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270322T180000Z
+SUMMARY:Staatsorchester Kassel – 5. Kammerkonzert
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/5-kammerkonze
+ rt-staatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-
+ 292171/
+END:VEVENT
+BEGIN:VEVENT
+UID:76473c9cf3d4b22bf23b042ba9c8842b6fa9283d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270322T190000Z
+SUMMARY:Castle – Evil Remains
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/evil-remains-
+ castle-goldgrube-kassel-kassel-285983/
+END:VEVENT
+BEGIN:VEVENT
+UID:a08f741621bc2419a815a9703f520855921788f4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270323T190000Z
+SUMMARY:Thulcandra + Yoth Iria + Vorga
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/thulcandra-yoth-iria-vorga-g
+ oldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:deb5ef0dc9f66d6d507fcd600f7c3532caee5044@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270324T190000Z
+SUMMARY:BEAT-Projekt – BEAT goes Stübchen
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/beat-goes-stuebchen-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:5644ff01970c3cd0df58a5316a7a20cc80a54e5e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270325T190000Z
+SUMMARY:Ramblin' Blue Jays – Bluesband aus Nordhessen
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/ramblin-blue-jays-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:b0d840675bf32fa4d3f077bd9c5caec2aa57d18c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270325T190000Z
+SUMMARY:Rummelsnuff & Maat Asbach
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/rummelsnuff-maat-asbach-gold
+ grube-kassel-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:777fe5187b8cdd9a756fdc6e2fc87791c62c90fb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270326T190000Z
+SUMMARY:Staatsorchester Kassel – 6. Sinfoniekonzert / Karfreitagskonzer
+ t – 525 Lumen ex silentio
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/6-sinfoniekon
+ zert-karfreitagskonzert-525-lumen-ex-silentio-staatsorchester-kassel-stad
+ thalle-kassel-kongress-palais-kassel-kassel-292372/
+END:VEVENT
+BEGIN:VEVENT
+UID:e182dcaf37fcf2ad9f7f490c5859fa3ca881d443@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270327T190000Z
+SUMMARY:Teluxe – Vor uns die Sinnfut Tour 2027
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/teluxe-vor-uns-die-sinnfut-t
+ our-2027-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4d3c0f412076b77e3d13a3bae45404ddf30d36@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270330T180000Z
+SUMMARY:Ausgestorben (Jens Rachut) + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/ausgestorben-jens-rachut-spe
+ cial-guest-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed5b516656efe6319a1b6df48e981f241f43c45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270330T180000Z
+SUMMARY:Contigo
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/contigo/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f1157325245f13649de602a822b14f75608e79@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270330T180000Z
+SUMMARY:The Music of Star Wars - Live in Concert (Cinema Festival Symphon
+ ics) – Cinema Festival Symphonics
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/the-music-of-
+ star-wars-stadthalle-kassel-kongress-palais-kassel-kassel-291628/
+END:VEVENT
+BEGIN:VEVENT
+UID:50bc804ca3f290e31342c96f2bc323b667f21c7f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270331T173000Z
+SUMMARY:Gerd Hartdegen – Lieder und Lyrik
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lieder-und-ly
+ rik-gerd-hartdegen-goethes-postamd-kassel-290698/
+END:VEVENT
+BEGIN:VEVENT
+UID:f75eeffd45ee56d37b4d24107aaec63e06c9492b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270331T180000Z
+SUMMARY:Kollektives Singen mit den Desperado Four
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kollektives-singen-mit-den-desp
+ erado-four/
+END:VEVENT
+BEGIN:VEVENT
+UID:23410029e4143b5504e5504c5c9920c550fb7c41@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270401T163000Z
+SUMMARY:Maël & Jonas – Halsschmerzen Tour 2027
+LOCATION:Goldgrube\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/halsschmerzen
+ -tour-2027-mal-jonas-goldgrube-kassel-282236/
+END:VEVENT
+BEGIN:VEVENT
+UID:6596564057f52b85bf5d2e13f016855503216777@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270401T180000Z
+SUMMARY:The Magic of Hans Zimmer - The Concert (Cinema Festival Symphonic
+ s) – Cinema Festival Symphonics
+LOCATION:Kassel Kongress Palais\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/the-magic-of-
+ hans-zimmer-stadthalle-kassel-kongress-palais-kassel-kassel-291623/
+END:VEVENT
+BEGIN:VEVENT
+UID:fa61eea98cd7ed2cccf9b6263795f8a80c845f9d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270402T180000Z
+SUMMARY:Chaosbay – Good UK / EU Tour 2027
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/good-uk-eu-to
+ ur-2027-chaosbay-kulturzentrum-faerberei-288215/
+END:VEVENT
+BEGIN:VEVENT
+UID:63b82b5bcd0410eba426ddeb2a2d7724c384f86b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270402T180000Z
+SUMMARY:Konzert: Carolina Lee (Dream Pop)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-carolina-lee-dream-pop/
+END:VEVENT
+BEGIN:VEVENT
+UID:b0cb0bbadc44dcd588dfeaff1a4f6e044eba5786@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270403T180000Z
+SUMMARY:Eric Fish & Friends – Frühlingsboten
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/fruehlingsbot
+ en-eric-fish-friends-goldgrube-kassel-kassel-282238/
+END:VEVENT
+BEGIN:VEVENT
+UID:e52bea49e2867bb6de3370f99b289105a1e15cd0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270404T180000Z
+SUMMARY:The Hamburg Blues Band & Friends feat. Dani Wilde & Krissy Matthe
+ ws
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/the-hamburg-blues-band-friends-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:76480477991721c1092fa92901340487dd223fd7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270405T170000Z
+SUMMARY:6. Kammerkonzert – Fantaisie Française
+LOCATION:Literaturhaus Kassel - Palais Bellevue\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/6-kammerkonze
+ rt-fantaisie-franaise-literaturhaus-kassel-palais-bellevue-292403/
+END:VEVENT
+BEGIN:VEVENT
+UID:e97c0e9f6a6d1340e700954fca8576630f606b9f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270406T180000Z
+SUMMARY:Skassapunka + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/skassapunka-special-guest-go
+ ldgrube-kassel-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2c2416bbe0f19e6f47d3fcda4238a2d6420f98@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270407T180000Z
+SUMMARY:Jam Session
+LOCATION:Kulturzentrum Schlachthof Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jam-session-k
+ ulturzentrum-schlachthof-kassel-291768/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f21b55368de7dcea02023f47d39e4a10bc13551@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270408T180000Z
+SUMMARY:Pfeffer & Likör
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pfeffer-likoer-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:b91b7f6463a8d58a5f4ab26e4bad7560726534de@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270409T173000Z
+SUMMARY:Power From Hell + Nocturnal Witch + Devastator
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/power-from-hell-nocturnal-wi
+ tch-devastator-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b4804ca3473c904ce4658d5b78ec60cf4c65b17@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270409T180000Z
+SUMMARY:Pfeffer & Likör
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pfeffer-likoer-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae3e7583f07693950e5466061ac0512f4f4502e9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270409T180000Z
+SUMMARY:Puka – Rock im folkigen Klangkorsett
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rock-im-folki
+ gen-klangkorsett-puka-goethes-postamd-kassel-281926/
+END:VEVENT
+BEGIN:VEVENT
+UID:aaef9ad9dde1134542007099c65644dbf5524808@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270410T170000Z
+SUMMARY:John Williams in Concert - The Revival
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-interim-des-staatstheater-kassel-kassel-275901/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b28dffc2dac8ae5d0e6af54a9713cfcabdeeb89@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270410T180000Z
+SUMMARY:Hi! Spencer - Immernie Tour 2027
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/hi-spencer-im
+ mernie-tour-2027-kulturzentrum-faerberei-kassel-290063/
+END:VEVENT
+BEGIN:VEVENT
+UID:2064d1049068d56496dec826b9a78c6365b09a7e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270410T180000Z
+SUMMARY:Skaos + Les Calcatoggios
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/skaos-special-guest-goldgrub
+ e-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2ba0c89396de90270a3f3c0322bbfc104fb040@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270411T130000Z
+SUMMARY:hr Bigband – Comicfilm-Hits für Kids
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/hr-bigband-co
+ micfilm-hits-fuer-kids-schauspielhaus-staatstheater-kassel-kassel-292147/
+END:VEVENT
+BEGIN:VEVENT
+UID:50ef16d373c26b54bc1d12cc9019c56ae3a17fd7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270411T150000Z
+SUMMARY:hr Bigband – Comicfilm-Hits für Kids
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/hr-bigband-co
+ micfilm-hits-fuer-kids-schauspielhaus-staatstheater-kassel-kassel-292147/
+END:VEVENT
+BEGIN:VEVENT
+UID:87af42638184d5998252dae5180d5e071199b348@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270411T160000Z
+SUMMARY:Field Commander C. – Leonard Cohen’s Early Works (The Roots o
+ f Hallelujah)
+LOCATION:Kreuzkirche\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/leonard-cohen
+ s-early-works-the-roots-of-hallelujah-field-commander-c-ev-kreuzkirche-ka
+ ssel-kassel-277652/
+END:VEVENT
+BEGIN:VEVENT
+UID:51c4fecacf19644c45b68b57b11cc547a16a07af@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270411T180000Z
+SUMMARY:Will Wilde – Wild Fire-Tour 2027
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/will-wilde/
+END:VEVENT
+BEGIN:VEVENT
+UID:83c8a7e0e221325c44bcee7b9bd339056043cc8e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270413T180000Z
+SUMMARY:Till Kersting & Helmut Krumminga
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/till-kersting-helmut-krumminga/
+END:VEVENT
+BEGIN:VEVENT
+UID:224b2349ed83ab2b5f7efc54c41f8e8f07fee301@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270414T180000Z
+SUMMARY:Dead on a Sunday – X Era UK/EU Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/x-era-uk-eu-t
+ our-dead-on-a-sunday-goldgrube-kassel-289096/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d93070df768d11159c8bd03be36335f16fc0edb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270415T170000Z
+SUMMARY:LÙISA – Call Me The Witch – Spring Tour 2027
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/call-me-the-w
+ itch-spring-tour-2027-lisa-kulturzentrum-faerberei-294162/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc6804b65745951ec52fb0a9c27586b084f32b45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270415T180000Z
+SUMMARY:Jazzkantine – Bang Bang! Tour 2027
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/jazzkantine/
+END:VEVENT
+BEGIN:VEVENT
+UID:f77f6688fc49da644a098e97b233c56d2e4bf299@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270415T180000Z
+SUMMARY:Uli Sailor – Uli Sailor + Lucas Rieger mit C
+LOCATION:Literaturhaus Kassel - Palais Bellevue\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/uli-sailor-lu
+ cas-rieger-mit-c-uli-sailor-literaturhaus-kassel-palais-bellevue-291979/
+END:VEVENT
+BEGIN:VEVENT
+UID:3364b1bce19387bd7aa0302c2ae121278c8ff2d1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T180000Z
+SUMMARY:Alex Mofa Gang - La Boum! Tour 2027
+LOCATION:Kulturzentrum Schlachthof Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/la-boum-2027-
+ alex-mofa-gang-kulturzentrum-schlachthof-kassel-kassel-276959/
+END:VEVENT
+BEGIN:VEVENT
+UID:09b913d3e43eedc9d929b708cd59803a2bdad8c8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T180000Z
+SUMMARY:Emils + Pifke
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/emils-pifke-goldgrube-kassel
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:54e27fe50b6a827da560fa09242a73bf2dadadd2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T180000Z
+SUMMARY:Konzert: Euroteuro + tba (New Wave / Art Pop / NDW)
+LOCATION:Sandershaus\, Kassel
+URL:https://www.die-dezentrale.net/events/konzert-euroteuro-tba-new-wave-
+ art-pop-ndw/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0b30e12252790c722b627e38614572f370a0717@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270416T180000Z
+SUMMARY:Purple Schulz – Die Jubiläumstour 2027
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/purple-schulz/
+END:VEVENT
+BEGIN:VEVENT
+UID:c9ebb945edb326adfc28683e001cc5f3d4bdadf5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270417T180000Z
+SUMMARY:Rumours of Fleetwood Mac – It's About Their Music
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/its-about-the
+ ir-music-rumours-of-fleetwood-mac-stadthalle-kassel-kongress-palais-kasse
+ l-kassel-273347/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b690e706a830ebf40e2afbc4b70a180260d40bf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270418T170000Z
+SUMMARY:The 12 Tenors – Legacy Tour
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/legacy-tour-t
+ he-12-tenors-stadthalle-kassel-kongress-palais-kassel-kassel-277641/
+END:VEVENT
+BEGIN:VEVENT
+UID:a25a916ad0de98d40fb81dbd4158a79890ced1d1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270418T170000Z
+SUMMARY:Ute Lemper – Paris Paris
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/ute-lemper/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2ebe9a1b837781ce2038910b9788e2c89d1d36@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270419T180000Z
+SUMMARY:Happy Monday BluesSession
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/happy-monday-bluessession-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd44407c13874936e7e8a66c14f3faf51088ef1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270420T180000Z
+SUMMARY:Horst Hansen Trio
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/27309/
+END:VEVENT
+BEGIN:VEVENT
+UID:60632651a2f22a8cd84981ff1b4119eccac37866@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T173000Z
+SUMMARY:HGich.T – 30 Jahre Tour – Zusatzshow mit Aftershow
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/30-jahre-tour
+ -zusatzshow-mit-aftershow-hgicht-goldgrube-kassel-282241/
+END:VEVENT
+BEGIN:VEVENT
+UID:f020aef6e806adf1bcf2c7543215c864712b7744@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T173000Z
+SUMMARY:Musicalhits Candle Concert
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/musicalhits-c
+ andle-concert-goethes-postamd-294175/
+END:VEVENT
+BEGIN:VEVENT
+UID:357e05c3c9f2b038c92abb7ada306f6ceb191543@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270422T180000Z
+SUMMARY:Monsters of Liedermaching – Monsters of Liedermaching in Kassel
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/monsters-of-l
+ iedermaching-in-kassel-monsters-of-liedermaching-kulturzentrum-faerberei-
+ 294176/
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b0f51612cfd255cf8f8774cb4394f1ba7ccac7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T173000Z
+SUMMARY:Gregor Meyle
+LOCATION:Anthroposophisches Zentrum Kassel\, Kassel
+URL:https://www.theaterstuebchen.de/event/gregor-meyle/
+END:VEVENT
+BEGIN:VEVENT
+UID:e81f92290492ed90c45598aa7106d018d0b69bd6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T180000Z
+SUMMARY:Abbey Lane – Helter Skelter\, Revolution oder was?
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/abbey-lane/
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa0ecd5c8c6166b856c9d633d4143e189ab9923@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270423T180000Z
+SUMMARY:The Offenders + Overpace
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/the-offenders-special-guest-
+ goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9477124702f5744d3697add3625032ea2c1b44@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270424T150000Z
+SUMMARY:Weser Metal Meeting
+LOCATION:Wesertalhalle\, Reinhardshagen
+URL:https://www.wesermetalmeeting.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:886e8a97164d13776367a8f7fe38c78845c1b13a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270425T160000Z
+SUMMARY:Staatsorchester Kassel – John Williams in Concert – The Reviv
+ al
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-staatsorchester-kassel-interim-des-staatstheater-
+ kassel-kassel-292157/
+END:VEVENT
+BEGIN:VEVENT
+UID:5346906f0008aee65143232383c28ed46216aa6f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270425T180000Z
+SUMMARY:Mariybu – FRECH Tour 2027
+LOCATION:Karo Café Kulturzentrum Schlachthof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/frech-tour-20
+ 27-mariybu-karo-caf-kulturzentrum-schlachthof-kassel-291989/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb140835509644a582147171b46fdc980b4d1bf1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270425T180000Z
+SUMMARY:music of Joe Jackson – Fools in Love
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/fools-in-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:db17447748b0350e5d3cccb35e731c489118f920@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270426T170000Z
+SUMMARY:Staatsorchester Kassel – 7. Kammerkonzert
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/7-kammerkonze
+ rt-staatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-
+ 292170/
+END:VEVENT
+BEGIN:VEVENT
+UID:179a0f19b9e960cf198a0f8628c2097fbe6d577d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270427T180000Z
+SUMMARY:Petros Klampanis – presents ' 96
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/petros-klampanis/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c0791d772c9518633ec283ba520de2b8869ae8e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270428T180000Z
+SUMMARY:BEAT-Projekt – BEAT goes Stübchen
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/beat-goes-stuebchen-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:47962d834d7a5ebe23158b6a8568f717c4b748b0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270429T180000Z
+SUMMARY:Pippo Pollina – Solo in Concerto
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pippo-pollina/
+END:VEVENT
+BEGIN:VEVENT
+UID:9965cbb362f4343cf539ea0260efd981b8101efe@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270429T180000Z
+SUMMARY:Tim Vantol
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/tim-vantol-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:798c8e17a62585ecba55097c441a1d96c63e20d4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270430T180000Z
+SUMMARY:Dvorák 9. Sinfonie (aus der neuen Welt) - Sinfonia Leipzig
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/dvork-9-sinfo
+ nie-aus-der-neuen-welt-sinfonia-leipzig-stadthalle-kassel-kongress-palais
+ -kassel-kassel-290071/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f8984c8318327689cdb64e24153641ec273cf96@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270503T180000Z
+SUMMARY:7. Sinfoniekonzert - 525 Zeit der Herzen - Brahms\, Copland\, Rac
+ hmaninov
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/7-sinfoniekon
+ zert-525-zeit-der-herzen-brahms-copland-rachmaninov-stadthalle-kassel-kon
+ gress-palais-kassel-kassel-275903/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe4520008f6715e80f805044ef90d6070f2959ea@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270503T180000Z
+SUMMARY:Blues Juice – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/blues-juice/
+END:VEVENT
+BEGIN:VEVENT
+UID:a68d5624b94e90439dfc081af960cf97c5977bb8@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270504T180000Z
+SUMMARY:Daniel Herskedal Trio
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/daniel-herskedal-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:b492abc7d1f024509cfdd0554ef20321e8deda89@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270505T180000Z
+SUMMARY:Jam Session
+LOCATION:Kulturzentrum Schlachthof Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/jam-session-k
+ ulturzentrum-schlachthof-kassel-291766/
+END:VEVENT
+BEGIN:VEVENT
+UID:855b16aa8e642f0fe01c07cd30dfe13a1882bd45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270506T170000Z
+SUMMARY:Staatsorchester Kassel – John Williams in Concert – The Reviv
+ al
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-staatsorchester-kassel-interim-des-staatstheater-
+ kassel-kassel-292149/
+END:VEVENT
+BEGIN:VEVENT
+UID:42f0fae9198183bd348925c064cfd95728bd3fa0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270506T180000Z
+SUMMARY:Made In Iron (The Tribute To The Beast)
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/made-in-iron-the-tribute-to-
+ the-beast-goldgrube-kassel-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2be6553f15a341067aa418375ef398fe89f60ba@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:Bizkit Park – Nu Metal Hymnen der Jahrtausendwende – Tour 202
+ 7
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/nu-metal-hymn
+ en-der-jahrtausendwende-tour-2027-bizkit-park-kulturzentrum-faerberei-kas
+ sel-292734/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b1749899caf352e5f25eadfc77c1abf1d3d97f7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270507T180000Z
+SUMMARY:Isabel Varell
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/isabel-varell-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:90a61beaad748a087d3343769bff0dceecb5e127@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270507T180000Z
+SUMMARY:Non Servium + Fontanelle
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/non-servium-fontanelle-goldg
+ rube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b90c633fbcf6be6e7651073879af08af90f02a9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270508T173000Z
+SUMMARY:The Greatest Show – This is The Greatest Show! - Die größten 
+ Musical Hits aller Zeiten
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/this-is-the-g
+ reatest-show-die-groessten-musical-hits-aller-zeiten-the-greatest-show-pr
+ obonio-arena-kassel-277649/
+END:VEVENT
+BEGIN:VEVENT
+UID:67b3e984b02b2d6df420ba2d9413207f7b919345@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270509T173000Z
+SUMMARY:Curtis Stigers
+LOCATION:Anthroposophisches Zentrum Kassel e.V.\, Kassel
+URL:https://www.theaterstuebchen.de/event/curtis-stigers/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ce73b0f56dd3fa70cefb6921af8ad13c817eb0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270509T180000Z
+SUMMARY:Pfeffer & Likör
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pfeffer-likoer-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba7d87be314ff14bd4804aca9a6976cc1a64950f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270509T180000Z
+SUMMARY:Phonophobia – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/10-kasseler-k
+ ulturelle-vielfalt-phonophobia-theaterstuebchen-kassel-292500/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e57d7f7b777176164484439292175b701d47741@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270510T180000Z
+SUMMARY:Kollektives Singen mit den Desperado Four
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kollektives-singen-mit-den-desp
+ erado-four-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3cb3878090f7809cf432c547bf8cec4bde9d4e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270511T180000Z
+SUMMARY:Zinken einer Gabel
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/zinken-einer-gabel/
+END:VEVENT
+BEGIN:VEVENT
+UID:790044a8341dbb6235385b59dc94cf71e311adeb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270513T180000Z
+SUMMARY:blueSand – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/bluesand/
+END:VEVENT
+BEGIN:VEVENT
+UID:385c4b719f37ba267e157b1cfbac4781bee99544@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270514T180000Z
+SUMMARY:Edith Piaf – Abend
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/edith-piaf-abend/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc61413b60fb0fbc2b6e4be1cc1610266c957449@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270514T180000Z
+SUMMARY:Nite\, hinfort – We’re Not Normal Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/were-not-norm
+ al-tour-nite-hinfort-goldgrube-kassel-kassel-276215/
+END:VEVENT
+BEGIN:VEVENT
+UID:3d332843f275d0e6c5c22246327f24a16a799f45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270515T170000Z
+SUMMARY:Charlotte Brandi – Tour zum schiefen Stern
+LOCATION:Kulturhaus Dock 4\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tour-zum-schi
+ efen-stern-charlotte-brandi-kulturhaus-dock-4-291997/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1b65e0f6a8cf7cfcb2e93d7346be6a2e56255bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270515T170000Z
+SUMMARY:Staatsorchester Kassel – Synth Happens
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/synth-happens
+ -staatsorchester-kassel-interim-des-staatstheater-kassel-kassel-292150/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc73023f171e230070923700fd038256394d953@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270515T180000Z
+SUMMARY:OHL + Materialschlacht
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/ohl-special-guest-goldgrube-
+ kassel-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:f77b9b299e1c8eebf40fbd15ce5eba7a70a49056@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270516T130000Z
+SUMMARY:Staatsorchester Kassel – Konzert-Café
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/konzert-caf-s
+ taatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-2814
+ 58/
+END:VEVENT
+BEGIN:VEVENT
+UID:dadfa7f66bcab7225e473b4e8ced6d070a39379e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270517T170000Z
+SUMMARY:Staatsorchester Kassel – Kammerkonzert der Orchesterakademie
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/kammerkonzert
+ -der-orchesterakademie-staatsorchester-kassel-foyer-interim-des-staatsthe
+ aters-kassel-kassel-292172/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a2bd92bfea6491f2afc1bcff66f41b8924ff7bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270520T180000Z
+SUMMARY:Simmerings – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/simmerings/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7b7b73bef4c46238c8d20c8066649681ba4f41e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270521T180000Z
+SUMMARY:Till Brönner\, SWR Big Band – ITALIA – Ancora!
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/italia-ancora
+ -till-broenner-swr-big-band-stadthalle-kassel-kongress-palais-kassel-2822
+ 47/
+END:VEVENT
+BEGIN:VEVENT
+UID:5bbce92afe3faec6f69d52db6c12aaabef85e341@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270522T170000Z
+SUMMARY:Staatsorchester Kassel – John Williams in Concert – The Reviv
+ al
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-staatsorchester-kassel-interim-des-staatstheater-
+ kassel-kassel-292208/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb8c4b96fd3c96fdf3c01bcde806866035c981e7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270522T180000Z
+SUMMARY:Absolva – Flames of Justice Tour 27
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/flames-of-jus
+ tice-tour-27-absolva-goldgrube-kassel-282248/
+END:VEVENT
+BEGIN:VEVENT
+UID:bde7dc028d62e3b2388257b06dd13ea9ded1ab42@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270523T140000Z
+SUMMARY:Staatsorchester Kassel – John Williams in Concert – The Reviv
+ al
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-staatsorchester-kassel-interim-des-staatstheater-
+ kassel-kassel-292167/
+END:VEVENT
+BEGIN:VEVENT
+UID:878b1857ba426e6ab6cebe17e04060db6c4a4cfa@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270523T150000Z
+SUMMARY:Dresdner Residenz Orchester – Rosen aus dem Süden
+LOCATION:Ev. Kreuzkirche Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rosen-aus-dem
+ -sueden-dresdner-residenz-orchester-ev-kreuzkirche-kassel-282249/
+END:VEVENT
+BEGIN:VEVENT
+UID:abc5c74e3b26433480014c905e1029c0f8545d21@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270523T180000Z
+SUMMARY:Dick Taylor & Tallyman – Pretty Things
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/dick-taylor-tallyman/
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa58209f5f6f04fc74ee1c7d223c3a541a98506@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270523T180000Z
+SUMMARY:No Fun At All + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/no-fun-at-all-special-guest-
+ goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc98d1b021306627d519acc2cc0ca9a266945e28@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270526T180000Z
+SUMMARY:BEAT-Projekt – BEAT goes Stübchen
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/beat-goes-stuebchen-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:568d38c619dbb6972f45c7e910b84644d8784c70@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270527
+SUMMARY:Keine Panik Festival 2027
+LOCATION:Dreschhalle Niedermeiser\, Liebenau
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/keine-panik-f
+ estival-2027-dreschhalle-niedermeiser-276286/
+END:VEVENT
+BEGIN:VEVENT
+UID:18a2bc87b9511d4d2de263724f0605d63f630c5c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270528
+SUMMARY:Keine Panik Festival 2027
+LOCATION:Dreschhalle Niedermeiser\, Liebenau
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/keine-panik-f
+ estival-2027-dreschhalle-niedermeiser-276287/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce04fb220bb35a5315d32b1b7b07216262ff8dd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270528T180000Z
+SUMMARY:soft cake & Friends – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/soft-cake-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:9919e598daa7ea6eb29b3e5ad7d10fe686dd38c9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:Keine Panik Festival 2027
+LOCATION:Dreschhalle Niedermeiser\, Liebenau
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/keine-panik-f
+ estival-2027-dreschhalle-niedermeiser-276288/
+END:VEVENT
+BEGIN:VEVENT
+UID:ada794b31291253ec93c3a6dd0c5bfc8927baf67@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270529T180000Z
+SUMMARY:Pöbel & Gesocks + Späti 24/7
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/poebel-gesocks-special-guest
+ -goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0ac1315e7ccb779e3275ad72ddc0f1869fdea71@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:Keine Panik Festival 2027
+LOCATION:Dreschhalle Niedermeiser\, Liebenau
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/keine-panik-f
+ estival-2027-dreschhalle-niedermeiser-276289/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e019059e70b378598f9b4a6edb7b73753171b64@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270530T130000Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281460/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2fe461fb87b603293ff31f87d9fdcf5ba3a66d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270530T144500Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281460/
+END:VEVENT
+BEGIN:VEVENT
+UID:0325dfe9d722a7ab497d8973425c95116b79e13c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270531T071500Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281462/
+END:VEVENT
+BEGIN:VEVENT
+UID:825a337bc2b2e437d6c0f1efdeb79bd16100fba2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270531T090000Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281462/
+END:VEVENT
+BEGIN:VEVENT
+UID:1eda2c4d70f1241a9201571c062bdf0de95053db@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270531T180000Z
+SUMMARY:Soulfood Strutters
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/soulfood-strutters/
+END:VEVENT
+BEGIN:VEVENT
+UID:b589aeb84e9cd69025fc673b599fae190db86839@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270601T071500Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281464/
+END:VEVENT
+BEGIN:VEVENT
+UID:20855c5a33ecfb1dd67fb0688fe1c4a58c4bab8d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270601T090000Z
+SUMMARY:Staatsorchester Kassel – 3. Kinderkonzert: Peter und der Wolf
+LOCATION:Schauspielhaus Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/3-kinderkonze
+ rt-peter-und-der-wolf-staatsorchester-kassel-schauspielhaus-staatstheater
+ -kassel-kassel-281464/
+END:VEVENT
+BEGIN:VEVENT
+UID:9354a5fa95a83b5c7f23fac6e5031e0cebac2f57@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270602T170000Z
+SUMMARY:Staatsorchester Kassel – Synth Happens
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/synth-happens
+ -staatsorchester-kassel-interim-des-staatstheater-kassel-kassel-292159/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a092513506eb428ff718947ef92c2a126d5299d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270603T180000Z
+SUMMARY:Su-Min – 10. Kasseler Kulturelle Vielfalt
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/su-min-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a36a2f3a6045ae8d33ddeadd3bd43aca297d1fa1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270604T173000Z
+SUMMARY:Dirty Triple – Dirty Triple – live aus Kassel
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/live-aus-kass
+ el-dirty-triple-goethes-postamd-kassel-290703/
+END:VEVENT
+BEGIN:VEVENT
+UID:7509f4e97b60a11195524c416703a9e64a55c822@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270604T173000Z
+SUMMARY:LEA Open Air Kassel – LEA
+LOCATION:Karlswiese / Hessenkampfbahn\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/lea-open-air-
+ kassel-lea-karlswiese-hessenkampfbahn-kassel-292674/
+END:VEVENT
+BEGIN:VEVENT
+UID:62a80c6f28af461c0f2d6ddf07676f13a8c2a1a2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270604T180000Z
+SUMMARY:Giant Crow
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/giant-crow/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7f1cd9979afbb793327ea97e06e7e6be6c35140@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270605T170000Z
+SUMMARY:PUR – Ein Sommer\, der bleibt – PUR Open Air 2027
+LOCATION:Karlswiese / Hessenkampfbahn\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/ein-sommer-de
+ r-bleibt-pur-open-air-2027-pur-karlswiese-hessenkampfbahn-kassel-288651/
+END:VEVENT
+BEGIN:VEVENT
+UID:34cb8590acde2a8d32b4edd51c2d631f0666ba81@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270605T180000Z
+SUMMARY:Der Fluch + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/der-fluch-special-guest-gold
+ grube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:e04bc303972de7d7984172efbbb9c15bc72fec45@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270607T170000Z
+SUMMARY:Staatsorchester Kassel – 8. Kammerkonzert
+LOCATION:Foyer Interim des Staatstheaters Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/8-kammerkonze
+ rt-staatsorchester-kassel-foyer-interim-des-staatstheaters-kassel-kassel-
+ 292160/
+END:VEVENT
+BEGIN:VEVENT
+UID:60909be76a9f42c82e99f18338c08e66cb6f47b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270609T180000Z
+SUMMARY:Sommer im Park (bis 27.06.)
+LOCATION:Vellmar\, Vellmar
+URL:https://frizz-kassel.de/kultur/buehne/vellmar-l%C3%A4dt-wieder-ein-%E
+ 2%80%9Esommer-im-park%E2%80%9C-9-27-6-2027-festpla/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab6e794b37f1e906484bf41613175d211f3719d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270611T180000Z
+SUMMARY:Zerre + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/zerre-special-guest-goldgrub
+ e-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b858bdc28e9acf98847280afa0dda72dbf73894@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270612T170000Z
+SUMMARY:Asenblut + My Cold Embrace + Fear Connection + July15th
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/asenblut-my-cold-embrace-fea
+ r-connection-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:7af363b5d9263e6007816a25c24b05820bb87ea1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270612T203000Z
+SUMMARY:Curse – Timberjacks Unplugged
+LOCATION:Timberjacks\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/timberjacks-u
+ nplugged-curse-timberjacks-kassel-289097/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4540fba22f84d844747a52d57583c63e080c50d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270616T180000Z
+SUMMARY:The Autocratics + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/the-autocratics-special-gues
+ t-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a44697162a61163e70239b9259b770b344f3918@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270617T170000Z
+SUMMARY:Sabine Kühlich\, Jörg Seidel\, Chris Hopkins\, Jean-Philip Wadl
+ e – Viva Valente! – A Swingin’ Tribute to Caterina Valente
+LOCATION:Augustinum Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/viva-valente-
+ a-swingin-tribute-to-caterina-valente-sabine-kuehlich-joerg-seidel-chris-
+ hopkins-jean-philip-wadle-augustinum-kassel-kassel-276202/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3502cf8ae30faac7bcc24e3f9404b7b711f098@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270618
+SUMMARY:Kulturzelt Kassel (bis 17.07.)
+LOCATION:Kassel\, Kassel
+URL:https://www.kulturzelt-kassel.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7c52f56f3b52f54835113ebaa4d86f7f01130f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270618
+SUMMARY:Rock for Tolerance Open Air (bis 20.06.)
+LOCATION:Hann. Münden\, Hann. Münden
+URL:https://www.pressure-magazine.de/konzerte/festivals/
+END:VEVENT
+BEGIN:VEVENT
+UID:87c70af1587103af77699c6df7608bf3f9524ada@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270618T170000Z
+SUMMARY:Staatsorchester Kassel – Synth Happens
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/synth-happens
+ -staatsorchester-kassel-interim-des-staatstheater-kassel-kassel-292153/
+END:VEVENT
+BEGIN:VEVENT
+UID:410d4618cda6e48722e6b3a1afc62a9ff5461cf1@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270618T180000Z
+SUMMARY:Tygers Of Pan Tang + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/tygers-of-pan-tang-special-g
+ uest-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:215d40653b43059fe47cd692ca1b7efd28b61fce@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270619T173000Z
+SUMMARY:Fäaschtbänkler – Tour 2027
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/tour-2027-fae
+ aschtbaenkler-probonio-arena-282250/
+END:VEVENT
+BEGIN:VEVENT
+UID:a2a922bca6b14bbb80c25dac75d925fd3fa1991d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270620T173000Z
+SUMMARY:The Slow Show – The Slow Show
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/the-slow-show
+ -kulturzelt-kassel-kassel-292806/
+END:VEVENT
+BEGIN:VEVENT
+UID:0365c7b49f192bc7795b4c25bad3eba4d57666b9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270621T180000Z
+SUMMARY:Staatsorchester Kassel – 8. Sinfoniekonzert – 525 Im Spiegel 
+ der Romantik
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/8-sinfoniekon
+ zert-525-im-spiegel-der-romantik-staatsorchester-kassel-stadthalle-kassel
+ -kongress-palais-kassel-kassel-292371/
+END:VEVENT
+BEGIN:VEVENT
+UID:c87fd6bd6a209a22664e2e0566de7eef65c946e2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270624T160000Z
+SUMMARY:Staatsorchester Kassel – Synth Happens
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/synth-happens
+ -staatsorchester-kassel-interim-des-staatstheater-kassel-kassel-292206/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd0fdac2cdffcea7a59f50a6a96ca05e892347ff@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270624T173000Z
+SUMMARY:Nouvelle Vague – Nouvelle Vague – Enjoy the Silence (A Date W
+ ith Depeche Mode)
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/enjoy-the-sil
+ ence-a-date-with-depeche-mode-nouvelle-vague-kulturzelt-kassel-kassel-292
+ 807/
+END:VEVENT
+BEGIN:VEVENT
+UID:289c3801d6ba4612d114919841702dcc408edcf5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270625
+SUMMARY:WILLOW Festival 2027
+LOCATION:Rinklin-Weidengarten\, Ahnatal
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/willow-festiv
+ al-2027-rinklin-weidengarten-ahnatal-276323/
+END:VEVENT
+BEGIN:VEVENT
+UID:56cd8e84e3673aa021811f55bc49237e88d90c88@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270626
+SUMMARY:WILLOW Festival 2027
+LOCATION:Rinklin-Weidengarten\, Ahnatal
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/willow-festiv
+ al-2027-rinklin-weidengarten-ahnatal-276324/
+END:VEVENT
+BEGIN:VEVENT
+UID:4490595042cb51759aee78a2f322882d19e4e88d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270626T173000Z
+SUMMARY:Black Sea Dahu – Black Sea Dahu
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/black-sea-dah
+ u-kulturzelt-kassel-kassel-291587/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc87426a98cadee7488beff7435ea54066b32645@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270627T170000Z
+SUMMARY:Staatsorchester Kassel – John Williams in Concert – The Reviv
+ al
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/john-williams
+ -in-concert-the-revival-staatsorchester-kassel-interim-des-staatstheater-
+ kassel-kassel-292155/
+END:VEVENT
+BEGIN:VEVENT
+UID:67d98b6d9c3008df53eacb64357d177f5a1153bd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270627T173000Z
+SUMMARY:Marlo Grosshardt – Marlo Grosshardt – Bildet Banden 2027
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/bildet-banden
+ -2027-marlo-grosshardt-kulturzelt-kassel-kassel-292808/
+END:VEVENT
+BEGIN:VEVENT
+UID:4694551d118221aabdb5e43ae6e79117c8f2d18d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270701T173000Z
+SUMMARY:Liedfett
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.kassel.de/veranstaltungskalender.php
+END:VEVENT
+BEGIN:VEVENT
+UID:c6fee9b2a1ad8722176c64ab11b86c641515dbf7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270701T180000Z
+SUMMARY:The Movement + The Mono Maniacs
+LOCATION:Goldgrube\, Kassel
+URL:https://www.kassel.de/veranstaltungskalender.php
+END:VEVENT
+BEGIN:VEVENT
+UID:6ea62d7eff99240f161b10c079553df1477a4942@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270706T173000Z
+SUMMARY:Candy Dulfer – Candy Dulfer – Queen of Sax Summer 2027 Tour
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/queen-of-sax-
+ summer-2027-tour-candy-dulfer-kulturzelt-kassel-kassel-291589/
+END:VEVENT
+BEGIN:VEVENT
+UID:a1539a0781dcf3e09f007d26f5f5ddc1a0688058@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270713T173000Z
+SUMMARY:Amistat\, Ryan Harris – Amistat plus Support Ryan Harris
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/amistat-plus-
+ support-ryan-harris-amistat-ryan-harris-kulturzelt-kassel-kassel-291590/
+END:VEVENT
+BEGIN:VEVENT
+UID:d43d8b40e276de93af56cad0c504b9d4d2119549@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270714
+SUMMARY:Haune-Rock (bis 18.07.)
+LOCATION:Haunetal\, Haunetal
+URL:https://www.haune-rock.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:61244c8f1e97196cbece2fc873af489e7f308de5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270715T173000Z
+SUMMARY:Les Yeux d’la Tête – Les Yeux d’la Tête
+LOCATION:Kulturzelt Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/les-yeux-dla-
+ tte-kulturzelt-kassel-kassel-291591/
+END:VEVENT
+BEGIN:VEVENT
+UID:626025aa85458afc5f996e99b97945f0ea2499ed@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270716T160000Z
+SUMMARY:MEGA 80er
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:2abf8c69d3d2730ac4f891b7cab2baa43d0a8ad0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270716T180000Z
+SUMMARY:MEGA 80er
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:e01150ea07757ede7bb7d5da09a99aa228ff5f8e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270716T180000Z
+SUMMARY:Breakdown of Sanity – Live in Kassel
+LOCATION:Kulturzentrum Färberei\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/live-in-kasse
+ l-breakdown-of-sanity-kulturzentrum-faerberei-279403/
+END:VEVENT
+BEGIN:VEVENT
+UID:09acdc0958b33083c9ca97618a9bfe8d56931dee@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270717T164500Z
+SUMMARY:Unheilig – Meilenweit Tour - Das Liebe Glaube Monster Finale
+LOCATION:Messe Kassel\, Kassel
+URL:https://www.messe-kassel.de/besucher/veranstaltungsuebersicht/
+END:VEVENT
+BEGIN:VEVENT
+UID:a56cf1e889962bcf79351f72ec2e4022406f1e55@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270721T180000Z
+SUMMARY:The Avengers + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/the-avengers-special-guest-g
+ oldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3ac70eca85de59bb3a191211f909105135dfc57@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270725T180000Z
+SUMMARY:Moscow Death Brigade + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/moscow-death-brigade-special
+ -guest-goldgrube-kassel-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:78922b6ea83aac552f0cbb75a1f01300080c8f3e@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270729
+SUMMARY:Herzberg Festival (bis 01.08.)
+LOCATION:Breitenbach am Herzberg\, Breitenbach am Herzberg
+URL:https://herzberg-festival.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5da2446cdafce030c022d797c79530a50516a2f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20270804
+SUMMARY:Open Flair (ausverkauft) (bis 08.08.)
+LOCATION:Eschwege\, Eschwege
+URL:https://www.open-flair.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:d26b99f33a948c8852f29061cc968487246fb35b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270827T180000Z
+SUMMARY:Knochenfabrik + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/knochenfabrik-special-guest-
+ goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:5293cd1b08edb34fd3cf7463b02ee43b5d2a64b7@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270828T100000Z
+SUMMARY:Solå Festival
+LOCATION:Kassel\, Kassel
+URL:https://sola-festival.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:0aae926889005aab3280de6b11643ef9fb96d4ab@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270916T180000Z
+SUMMARY:Kollektives Singen mit den Desperado Four
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kollektives-singen-mit-den-desp
+ erado-four-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:0724255a37d0e0bdc5ff0a6dd67af904a9cf120a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270919T180000Z
+SUMMARY:Next Chapter
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/next-chapter-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:997d5d186d2fb89c0b43a70dc6fa8d792e666502@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270919T180000Z
+SUMMARY:Protector + Special Guest
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/protector-special-guest-gold
+ grube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:794915d062a403e80063454d806301eea67c542c@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270921T180000Z
+SUMMARY:Popp.Roß.Dohrmann – Perspectives - wohltuend andere Kammermusi
+ k
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/popp-ross-dohrmann/
+END:VEVENT
+BEGIN:VEVENT
+UID:000ecc1df3021bb8d9bd8039a0137bd6fd19a2c3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270923T180000Z
+SUMMARY:Schwester Lilli – Lachen auf Rezept!
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/schwester-lilli/
+END:VEVENT
+BEGIN:VEVENT
+UID:a81d0821fb8f5c336fc6a17afed35060686111af@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270924T180000Z
+SUMMARY:Gruppa Karl-Marx-Stadt
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/gruppa-karl-marx-stadt-goldg
+ rube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:0a281764187d33b516e00091f2644e75e326674d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270929T180000Z
+SUMMARY:Jonathan Zelter – Auf das Leben! Auf die Liebe! Tour 2027
+LOCATION:Karo Café Kulturzentrum Schlachthof\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/auf-das-leben
+ -auf-die-liebe-tour-2027-jonathan-zelter-karo-caf-kulturzentrum-schlachth
+ of-292025/
+END:VEVENT
+BEGIN:VEVENT
+UID:1399878a63da25d652afa4fc4f083ab27c36d2f3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20270929T180000Z
+SUMMARY:Reinhard Mey Tribute Abend – Johannes Riemann
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/reinhard-mey-tribute-abend-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:780209ef9142d5a4582392c8505e013165eab1c3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271010T180000Z
+SUMMARY:Birth Control – 34. Rock & BluesWoche - Birth Control
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/birth-control/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a5cad423f94c82d0519bf0d966b188bbde0e819@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271011T180000Z
+SUMMARY:Nina Hoger & Ulla von Daelen – Der alte Klang & das Meer
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/nina-hoger-ulla-von-daelen/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9ddc3b830c66efdecfabfcfd9699e589752a5b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART;VALUE=DATE:20271013
+SUMMARY:Suzan Köcher’s Suprafon – Sunset Woman Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/sunset-woman-
+ tour-suzan-koechers-suprafon-goldgrube-kassel-kassel-292912/
+END:VEVENT
+BEGIN:VEVENT
+UID:26f8053632806ac03bca0bec094678984f8378a5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271014T180000Z
+SUMMARY:Andre Eisermann & Jakob Vinje – Goethe Werther Eisermann
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/andre-eisermann-jakob-vinje-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f589d0377c2ee670c4e4e08f6c7a1b805ebe566@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271015T180000Z
+SUMMARY:Chefdenker + Fornhorst
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/chefdenker-fornhorst-goldgru
+ be-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:d83f8037f86fab914382ba35cfcba990aea33caa@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271015T180000Z
+SUMMARY:Conor Mallon Band
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/conor-mallon-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:b86be26d5e7a88cd884e2566d3bf0dee5944ee12@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271016T180000Z
+SUMMARY:Night Fever – Nights on Broadway – Anniversary Tour ’27: 20
+  Jahre Night Fever
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/nights-on-bro
+ adway-anniversary-tour-27-20-jahre-night-fever-night-fever-stadthalle-kas
+ sel-kongress-palais-kassel-289099/
+END:VEVENT
+BEGIN:VEVENT
+UID:31244c21ad4841dae7b90db2ffc96d4aa8758865@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271017T170000Z
+SUMMARY:Philharmonie Leipzig – Filmmusik LIVE – von Hans Zimmer bis J
+ ohn Williams
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/filmmusik-liv
+ e-von-hans-zimmer-bis-john-williams-philharmonie-leipzig-stadthalle-kasse
+ l-kongress-palais-kassel-294248/
+END:VEVENT
+BEGIN:VEVENT
+UID:5bdf34c204847cf16bba4062a9f8082a2f6c8c74@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271017T180000Z
+SUMMARY:K-Man & The 45s
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/k-man-the-45s-goldgrube-kass
+ el/
+END:VEVENT
+BEGIN:VEVENT
+UID:be73594bb6f174ba94645b4bf94cf83086ab24b3@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271019T180000Z
+SUMMARY:Carrousel – L'Arrivée - Au Revoir Tour
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/carrousel/
+END:VEVENT
+BEGIN:VEVENT
+UID:2caf265b933828cc04351a7b3784155639e150e5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271022T180000Z
+SUMMARY:Lumbematz – Nächtelang Wach Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/naechtelang-w
+ ach-tour-lumbematz-goldgrube-kassel-294250/
+END:VEVENT
+BEGIN:VEVENT
+UID:bd359eab95194c8c53f4f16f4000cffe6a0ee6ba@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271024T180000Z
+SUMMARY:Lenge – In voller Lenge Tour
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/lenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:b282922848d9c1128e66d0d367bae858ced7078f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271025T180000Z
+SUMMARY:Nacht Der Gitarren – Alexandr Misko (DE/RU)\, Matheus Donato (B
+ razil)\, Pedro Jóia (Portugal)\, Kaki King (USA)
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/nacht-der-gitarren-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e5537703549b856e101b0b334f18b086f830c05@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271029T170000Z
+SUMMARY:Katerfahrt – Harrrte Maßnahmen Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/harrrte-massn
+ ahmen-tour-katerfahrt-goldgrube-kassel-292040/
+END:VEVENT
+BEGIN:VEVENT
+UID:c32e6b25fe798ecf61231269d695977eb931dbba@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271029T180000Z
+SUMMARY:10 Jahre Udomat! Die Jubiläumstour 2027 – UDOMAT & die Panikge
+ nossen
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/udomat/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a3d7d69069278885666bf6f55a43546b236bcaf@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271030T180000Z
+SUMMARY:RODEO 5000 - Trash Country Tour 2027
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/rodeo-5000-tr
+ ash-country-tour-2027-goldgrube-kassel-kassel-290123/
+END:VEVENT
+BEGIN:VEVENT
+UID:831105572bc0432315ee3f958ce795d843fce85b@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271030T180000Z
+SUMMARY:Till Lindemann – World Tour 2027
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/world-tour-20
+ 27-till-lindemann-probonio-arena-kassel-288558/
+END:VEVENT
+BEGIN:VEVENT
+UID:8efb27f4f774456cd34d69616bd388fccfdf6172@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271031T190000Z
+SUMMARY:Wille & The Bandits – The Best in Roots Rock
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/wille-the-bandits/
+END:VEVENT
+BEGIN:VEVENT
+UID:30adafd7c62dedd1bb79b9949d73658ac644f1b0@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271101T190000Z
+SUMMARY:Kollektives Singen mit den Desperado Four
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/kollektives-singen-mit-den-desp
+ erado-four-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:b66dfe437c65fe3d253f5fbcef06fc95c5a3cf44@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271104T190000Z
+SUMMARY:The Beauty of Gemina - 20th Anniversary Tour
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/20th-annivers
+ ary-tour-2027-the-beauty-of-gemina-goldgrube-kassel-kassel-274036/
+END:VEVENT
+BEGIN:VEVENT
+UID:b33cd1ae8ecd89cca878bd9409d9b5d47fccaf8f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271105T190000Z
+SUMMARY:Nena – Alles ist gut-Tour 2027
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/alles-ist-gut
+ -tour-2027-nena-probonio-arena-kassel-276216/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b73b30ff254de2a648ce336456367beba6d6ffd@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271105T190000Z
+SUMMARY:Wolfgang Haffner – The Magic Of Now - Tour 2027
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/wolfgang-haffner-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec5abfe38bd9f65e47d0409e432eecea27aea3d@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271106T190000Z
+SUMMARY:SKUPPIN – Musée Sentimental Tour 2027
+LOCATION:Goldgrube Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/muse-sentimen
+ tal-tour-2027-skuppin-goldgrube-kassel-288217/
+END:VEVENT
+BEGIN:VEVENT
+UID:4b8af6807a2cceb9dc3ec186b5fb6ae86bddc7b4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271109T190000Z
+SUMMARY:Emil Brandqvist Trio – Garden of Dreams
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/emil-brandqvist-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:a971604fe279a0aeab085ac0b65c2bca4d961c72@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271111T163000Z
+SUMMARY:SORA – ABBA Candle Concert
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/abba-candle-c
+ oncert-sora-goethes-postamd-294275/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9baeb5fe9fef44f5d1a7d61ed78b0935d033ef5@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271118T190000Z
+SUMMARY:Der Amy Winehouse - Abend – Miu sings Amy
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/miu-sings-amy/
+END:VEVENT
+BEGIN:VEVENT
+UID:15da60a493a079f2cf3da9c32c7c5b8ed6529b5a@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271119T190000Z
+SUMMARY:Marialy Pacheco – 7. FlügelWoche
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/marialy-pacheco/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9dcfa1391e02673929d677e14b6079cd72e520@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271125T163000Z
+SUMMARY:Disney Candle Concert
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/disney-candle
+ -concert-goethes-postamd-294302/
+END:VEVENT
+BEGIN:VEVENT
+UID:63294c002896a175992c4b44d2796155f196a943@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271126T190000Z
+SUMMARY:Matti Klein Soul Trio – Bouncin' In Bubbleverse
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/matti-klein-soul-trio-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a4a0b8301ee87d585cc05d87e8ecc72e82a5b8b2@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271129T190000Z
+SUMMARY:Pao
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/pao-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0417d056971c19f7e42d2e0e94d9e798ecbfc73@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271202T190000Z
+SUMMARY:Stina Holmquist & Band (All Is Well Tour 2027)
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/stina-holmquist-band-all-is-
+ well-tour-2027-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:efb37a8ba5c7dd2f9788ab999e8edf09a834f1fa@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271207T190000Z
+SUMMARY:Philipp Poisel – Adventskonzerte 2027
+LOCATION:Interim des Staatstheater Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/adventskonzer
+ te-2027-philipp-poisel-interim-des-staatstheater-kassel-294394/
+END:VEVENT
+BEGIN:VEVENT
+UID:982a3e22ab571c14fe7666ad55c3d3fe9d22298f@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271209T163000Z
+SUMMARY:Christmas Moments
+LOCATION:Goethes PostamD\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/christmas-mom
+ ents-goethes-postamd-294327/
+END:VEVENT
+BEGIN:VEVENT
+UID:28630699b8a0df8205e6acbf8485580b2b7d3cba@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271209T190000Z
+SUMMARY:Weihnachten mit Lilli – Stringeling...
+LOCATION:Theaterstübchen\, Kassel
+URL:https://www.theaterstuebchen.de/event/weihnachten-mit-lilli/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfefa7da371c45ce1905c48d3077c3d4cc5b51c9@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271210T190000Z
+SUMMARY:Red Bricks + Snob City Boys + Posterboiz
+LOCATION:Goldgrube\, Kassel
+URL:https://goldgrubekassel.de/veranstaltung/red-bricks-snob-city-boys-po
+ sterboiz-goldgrube-kassel/
+END:VEVENT
+BEGIN:VEVENT
+UID:3994b0b2fe7c9d306b5f8e3a93020498ab073d11@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271211T190000Z
+SUMMARY:Tom Gaebel & His Orchestra – A Swinging Christmas 2027
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/a-swinging-ch
+ ristmas-2027-tom-gaebel-his-orchestra-stadthalle-kassel-kongress-palais-k
+ assel-kassel-293467/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e3a17ad8125cd4dec1102b46aad40afb4c44ab4@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271218T190000Z
+SUMMARY:Maite Kelly – Unverschämt Kelly - Die Tour meines Lebens
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/unverschaemt-
+ die-tour-meines-lebens-maite-kelly-probonio-arena-kassel-275217/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d92115f197a30cc8b27a504a41229eaf6c0fffc@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20271218T190000Z
+SUMMARY:Max Raabe & Palast Orchester – Komm mal her
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/komm-mal-her-
+ max-raabe-palast-orchester-stadthalle-kassel-kongress-palais-kassel-28226
+ 5/
+END:VEVENT
+BEGIN:VEVENT
+UID:0680183258b91a25bc6721116756b72c0407def6@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280101T140000Z
+SUMMARY:Yusuf Güney – On Stage
+LOCATION:Gleis 1 Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/on-stage-yusu
+ f-gueney-gleis-1-kassel-283358/
+END:VEVENT
+BEGIN:VEVENT
+UID:5daeb99d0c0b51115c00afd2327bec4909d503cb@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280112T190000Z
+SUMMARY:SWR Big Band\, Max Mutzke – Noch viel mehr! Tour 2028
+LOCATION:Stadthalle Kassel / Kongress Palais Kassel\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/noch-viel-meh
+ r-tour-2028-swr-big-band-max-mutzke-stadthalle-kassel-kongress-palais-kas
+ sel-289101/
+END:VEVENT
+BEGIN:VEVENT
+UID:234b92addd41788c0824d16543fed1b6989f2184@kassel-was-los
+DTSTAMP:20261226T090544Z
+DTSTART:20280408T180000Z
+SUMMARY:Kerstin Ott – Herzen sind dumm Tour 2028
+LOCATION:Probonio Arena\, Kassel
+URL:https://www.wildwechsel.de/wildwechsel-terminator/event/herzen-sind-d
+ umm-tour-2028-kerstin-ott-probonio-arena-283356/
+END:VEVENT
+END:VCALENDAR
